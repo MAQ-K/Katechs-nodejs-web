@@ -16,6 +16,18 @@ _Updated 2026-11-19_
 - 2026-11-19: Current plan is L1st "Pages Finish" (2026-11-19 → 2026-11-26). The Claude designer delivered
   (`claude-designer/delivery/`); **the user is not satisfied with the result**. Parked: we work on it later
   (T-045). Start by finding out what's wrong with it before asking for a new round.
+- **2026-11-22 new direction for L1st (user, confirmed). Tasks get added only after we analyse each point:**
+  1. Design system = the **old email page** `/services/emails/` theme → analyse it, make it a reusable theme
+     (don't apply to pages yet), with the new ground `#F2F2F2` + the new typography (Almarai, weight by
+     level). First **collect all past design systems/try-outs, edit them, pick the one, make it ours**.
+  2. Homepage `/hp-new/`: each section looks good alone but the page isn't cohesive. No solution yet —
+     figure it out together.
+  3. Content ready for 3 of 6 services (SEO, email, web services); hosting, app, marketing still missing.
+  4. Each ready service came with final text + a prototype design; redesign the prototype, keep the text.
+  5. The user has more points to add — leave room, don't guess.
+  Tasks T-046…T-055 in the planner, in the user's order: email theme analysis → new bg/type → DS clean-up →
+  homepage → redesign 3 pages → Designer Brief (still on). No deadlines until the user assigns them.
+  T-045 closed (replaced).
 - Urgent and open: SendGrid key rotation (T-004),
   confirm the knoztech.com domain (T-039), server-side reCAPTCHA + escaping on the contact APIs (T-037, T-038).
 
@@ -28,7 +40,10 @@ _Updated 2026-11-19_
 ## Design update — decided 2026-11-19 (user answered the 8 questions)
 - An **update** of the current system, not a new one.
 - Ground `#F2F2F2` neutral grey · white panels OK · borderless panels for sibling items only ·
-  **no accent** (cyan retired) · headline weight by level (display light, section titles bold) ·
+  **no accent** (cyan retired) ·
+  **typography (approved 2026-11-22): every heading bold 700, hierarchy by size** (hero 54 / section 34 /
+  card 19 / body 15–16). Light hero and two-tone + 800 were tried and rejected as "not compatible" — the
+  email theme is one-weight; Almarai doesn't mix weights well ·
   titles centred for openers / right-aligned for content sections · navy pill + plain left arrow.
 - **Shadows still open**: user "doesn't know" — decide by eye from the Claude designer's versions.
 - Recorded in `new-design-system/claude-designer/01-design-direction.md` §4 and the lab page.
@@ -64,7 +79,23 @@ _Updated 2026-11-19_
 - 2026-11-19: The Manager is the default identity of every session in this repo, memory kept in the repo.
 - 2026-10-15: Web services split into a hub + one page per service. The consulting area on the hub
   stays untouched.
-- 2026-09-01: Design direction is monochrome (`.ds-new-*`, navy ink, no cyan). Rolling out page by page.
+- 2026-11-22: Design system rebuilt at `/lab/design-system/` (step 4, in review): email theme + #F2F2F2 +
+  bold-by-size + card fixes, real CSS scoped `.eds-*`. Old `.ds-*` page → `/lab/design-system-old/`.
+  2026-11-22 user edits: **cyan = primary button** (navy text, shine), no navy buttons; **images = borderless
+  screen** (no border/shadow, 6px radius, like inspo1); **mustard spice #E0A82E** (badge, marks, step numbers);
+  CTA rebuilt as a white tile (navy slab rejected). Open: Q3 icons, confirm shadows. Applying = step 5.
+- **2026-11-22: THE design system = `/lab/design-system/` (`app/pages/lab/design-system.js`, `.eds-*`).** User:
+  "this is our new design system". Every new page / redesign follows it. Step 5 moves it into style.scss.
+  Written spec: `new-design-system/DESIGN-SYSTEM.md` — keep it in sync with the lab page.
+- **2026-11-22: page-design workspace = `app/design-pages/`** (user chose "inside app, own folder"). Not the
+  live site. `system.js` = the one .eds CSS source (lab page imports it too); one folder per page
+  (design files + `NOTES.md`); viewed at `/lab/pages/<page>/` (iframe of
+  `/api/lab/design-pages/<page>/…`). Used for homepage now, then emails / SEO / web services.
+  **Homepage = the Claude Design export `KaTechs Homepage Draft-project`** copied to
+  `app/design-pages/homepage/Main.dc.html` (+assets). My React rebuild from the spec md was rejected
+  ("not the same") — use the user's draft files as-is and iterate on them.
+- 2026-11-22: The design system base is the old email page theme (`/services/emails/`). The 2026-09-01
+  monochrome `.ds-new-*` direction is no longer the target.
 
 ## Team
 - **Claude designer** — third-party AI designer (Claude Design), added 2026-11-19. Handoff folder

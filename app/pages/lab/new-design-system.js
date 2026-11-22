@@ -22,7 +22,11 @@ const DECISIONS = [
   { title: "Page ground: neutral light grey #F2F2F2", detail: "Replaces pure white. Alternate sections a touch darker (about #E9E9E9).", date: D },
   { title: "Borderless panels, white OK", detail: "Groups of sibling items sit in white #FFFFFF panels on the grey ground, radius 20px, no border lines anywhere. Text-only sections have no panel.", date: D },
   { title: "No accent colour", detail: "Navy ink and greys only; colour comes from photos and mockups. The cyan is retired.", date: D },
-  { title: "Headline weight depends on the level", detail: "Hero / display titles light (300–400) and large; section and panel titles bold (700). Two-tone where a heading splits naturally.", date: D },
+  { title: "Typography: one weight, hierarchy by size", detail: "Almarai. Every heading bold (700), hero included; levels differ by size: hero 54px, section 34px, card 19px, body 15–16px regular. Replaces 'display light' (2026-11-19) — light and mixed-weight titles were tried on /lab/email-theme/ and didn't fit the theme.", date: "2026-11-22" },
+  { title: "Buttons: cyan is the primary", detail: "Cyan #1DD3F8 with navy text + the shine on hover, everywhere (plans, forms, search, CTA). No navy buttons. Secondary = text link.", date: "2026-11-22" },
+  { title: "Images: borderless screen", detail: "No border, no shadow, 6px radius, full-bleed — like inspo1 (UX Creatives laptop). Every image slot.", date: "2026-11-22" },
+  { title: "Spice colour: mustard #E0A82E", detail: "Rare, for attention only — popular badge, a mark under a heading's key word, step numbers. Never for actions.", date: "2026-11-22" },
+  { title: "Base theme: the old email page", detail: "/services/emails/ theme (soft-emboss white cards, 16px radius, calm motion) with the new ground #F2F2F2 + the typography above. Lab: /lab/email-theme/. Analysis: new-design-system/email-theme-analysis.md.", date: "2026-11-22" },
   { title: "Section titles: centred or right-aligned by section", detail: "Centred for section openers with full-width content below; right-aligned and asymmetric where the title sits beside the content.", date: D },
   { title: "Buttons: navy pill with a plain arrow", detail: "Arrow after the label, pointing left (RTL), no circle. Secondary action = text link with an arrow. No outlined buttons.", date: D },
 ];

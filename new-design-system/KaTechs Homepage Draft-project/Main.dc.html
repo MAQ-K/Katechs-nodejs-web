@@ -1,0 +1,893 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--ds-ground:#f2f2f2;--ds-band:#e9e9e9;--ds-white:#ffffff;--ds-navy:#0a1f44;--ds-navy-hover:#0f2e68;--ds-heading:#0a1f44;--ds-quiet:#7d8693;--ds-body:#3a4454;--ds-muted:#5f6878;--ds-faint:#c9cdd3;--ds-on-navy:#ffffff;--ds-on-navy-quiet:#a2aab8;--ds-shadow-card:none;--ds-shadow-soft:0 12px 32px rgba(10,31,68,.05);--space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-5:48px;--space-6:64px;--space-7:96px;--space-8:128px;--ds-r-media:16px;--ds-r-card:20px;--ds-r-pill:100px;--ds-gap-section:clamp(20px, 5.5vh, 96px);--ds-gap-area:clamp(64px, 8vw, 140px);--ds-gap-panel:16px;--ds-pad-panel:28px;--kt-bar:90px;--kt-sub:82px;--font-sans:Almarai, system-ui, sans-serif;--text-display:300 64px/1.3 var(--font-sans);--text-h2:700 44px/1.3 var(--font-sans);--text-h3:700 20px/1.45 var(--font-sans);--text-price:800 44px/1.1 var(--font-sans);--text-lead:400 22px/1.75 var(--font-sans);--text-body:400 16px/1.7 var(--font-sans);--text-small:400 14px/1.75 var(--font-sans);--text-eyebrow:400 14px/1.5 var(--font-sans);--text-button:700 15px/1 var(--font-sans);}}</style>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>كاتكس — الصفحة الرئيسية</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="./assets/58be67e2108d0aa6fd9aa0a5525883c2.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F2F2F2}
+a{color:#0A1F44}a:hover{color:#0F2E68}
+@media (min-width:992px){
+  .kt-page .kt-sec{height:auto;min-height:728px}
+}
+.hp-img{display:block;width:100%;height:auto;object-fit:cover;border-radius:16px}
+.hp-marquee{overflow:hidden}
+.hp-track{display:flex;width:max-content;direction:ltr;animation:hp-scroll 48s linear infinite}
+.hp-marquee:hover .hp-track{animation-play-state:paused}
+.hp-work{margin:0 16px 0 0;width:340px;direction:rtl}
+.hp-work img{width:340px;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block;background:#E9E9E9}
+.hp-work figcaption{margin-top:8px}
+@keyframes hp-scroll{to{transform:translateX(-50%)}}
+.hp-mail-visual{display:grid;place-items:center;padding:48px}
+.hp-mail-img{width:min(220px,55%);height:auto;animation:hp-pop .45s ease both}
+@keyframes hp-pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.hp-store-img{width:100%;aspect-ratio:16/10;object-fit:contain;border-radius:16px;background:#F2F2F2;margin-top:auto}
+.hp-store-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.hp-store-pair img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:14px;background:#fff}
+.hp-why-media{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:#E9E9E9}
+.hp-why-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
+.hp-why-media img.is-on{opacity:1}
+.hp-why{border:0;text-align:right;font:inherit;cursor:pointer;color:inherit;transition:background-color .25s,color .25s}
+.hp-why.is-on{background:#0A1F44}
+.hp-why.is-on .kt-h3{color:#fff}
+.hp-why.is-on p{color:#A2AAB8}
+.hp-why.is-on .kt-num{color:rgba(255,255,255,.22)}
+.hp-logos img{width:100%;height:56px;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
+.hp-logos img:hover{filter:none;opacity:1}
+.hp-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* ---------- app section (original Katechs design, kept) ---------- */
+.hp-app{position:relative;width:100%;padding-block:clamp(80px,10vw,140px);background:#040d20;overflow:hidden;isolation:isolate;color:#fff}
+.hp-app-fade{position:absolute;inset-inline:0;height:clamp(80px,12vw,160px);z-index:1;pointer-events:none}
+.hp-app-fade.is-top{top:0;background:linear-gradient(to bottom,#E9E9E9,transparent)}
+.hp-app-fade.is-bottom{bottom:0;background:linear-gradient(to top,#E9E9E9,transparent)}
+.hp-app-bg{position:absolute;inset:0;pointer-events:none;background:#000306;overflow:hidden}
+.hp-app-streak{position:absolute;inset-block-start:-55%;height:210%;transform:rotate(34deg);transform-origin:50% 50%;overflow:visible}
+.hp-app-streak span{position:absolute;inset-inline:0;inset-block-start:0;border-radius:999px;animation-name:appStreak;animation-timing-function:linear;animation-iteration-count:infinite}
+@keyframes appStreak{0%{transform:translate3d(0,-130%,0);opacity:0}12%{opacity:1}70%{opacity:.9}100%{transform:translate3d(0,260%,0);opacity:0}}
+.hp-app-haze{position:absolute;inset:0;background:radial-gradient(70% 60% at 2% 20%,rgba(29,211,248,.2),transparent 65%),radial-gradient(70% 60% at 98% 80%,rgba(124,92,255,.22),transparent 65%)}
+.hp-app-vignette{position:absolute;inset:0;background:radial-gradient(55% 45% at 50% 50%,rgba(0,3,6,.85),rgba(0,3,6,.35) 60%,transparent 100%)}
+.hp-app-inner{position:relative;z-index:2;width:min(1320px,calc(100% - 48px));margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(24px,3vw,48px)}
+.hp-app-stage{position:relative;height:540px}
+.hp-app-ring{position:absolute;top:50%;left:50%;width:330px;height:330px;margin:-165px 0 0 -165px;border-radius:999px;background:radial-gradient(circle,rgba(124,92,255,.35),rgba(29,211,248,.12) 55%,transparent 72%);filter:blur(10px)}
+.hp-orbit{position:relative;z-index:1;height:100%;display:flex;align-items:center;justify-content:center;perspective:1000px;perspective-origin:50% 45%}
+.hp-orbit-ring{position:relative;width:212px;height:430px;transform-style:preserve-3d;animation:hp-orbit 30s linear infinite}
+.hp-app-stage:hover .hp-orbit-ring{animation-play-state:paused}
+@keyframes hp-orbit{from{transform:rotateY(-25deg)}to{transform:rotateY(-385deg)}}
+.hp-phone{position:absolute;inset:0;display:flex;flex-direction:column;padding:3px;border-radius:32px;backface-visibility:hidden;background:linear-gradient(145deg,#e4e7ec 0%,#6b7079 22%,#2b2e34 50%,#8d939c 78%,#3c4047 100%);box-shadow:0 50px 70px -28px rgba(0,0,0,.95),0 0 0 1px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.25)}
+.hp-phone::before,.hp-phone::after{content:"";position:absolute;width:3px;border-radius:2px;background:linear-gradient(90deg,#4a4e55,#a7acb4)}
+.hp-phone::before{left:-3px;top:64px;height:38px;box-shadow:0 48px 0 0 #7d828a}
+.hp-phone::after{right:-3px;top:86px;height:52px}
+.hp-notch{position:absolute;top:13px;left:50%;transform:translateX(-50%);width:46px;height:13px;border-radius:99px;background:#000;z-index:2}
+.hp-screen{position:relative;flex:1 1 auto;padding:5px;border-radius:29px;background:#000;overflow:hidden}
+.hp-screen::after{content:"";position:absolute;inset:5px;border-radius:24px;background:linear-gradient(325deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.05) 32%,transparent 45%);pointer-events:none}
+.hp-screen img{width:100%;height:100%;object-fit:cover;border-radius:24px;display:block}
+.hp-app-eyebrow{display:inline-block;font-size:14px;font-weight:700;color:rgba(255,255,255,.62);margin-bottom:12px}
+.hp-app-text h2{font-size:clamp(24px,3.2vw,40px);font-weight:700;line-height:1.35;color:#fff;margin:0 0 16px}
+.hp-app-text p{font-size:clamp(15px,1.5vw,17px);line-height:2;color:rgba(255,255,255,.72);margin:0 0 24px}
+.hp-app-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hp-app-btn{display:inline-block;padding:13px 30px;border-radius:10px;border:1px solid #fff;background:#fff;color:#0a1628;font:700 15px Almarai,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:opacity .25s ease,background .25s ease;min-height:44px}
+.hp-app-btn:hover{opacity:.86;color:#0a1628}
+.hp-app-btn.is-ghost{background:transparent;color:#fff}
+.hp-app-btn.is-ghost:hover{background:rgba(255,255,255,.1);color:#fff;opacity:1}
+.hp-app-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hp-app-features{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.hp-app-features li{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(6px);transition:background .25s,border-color .25s}
+.hp-app-features li:hover{background:rgba(255,255,255,.09);border-color:rgba(29,211,248,.45)}
+.hp-app-features i{flex:0 0 auto;width:48px;height:48px;display:grid;place-items:center;border-radius:12px;color:#fff;background:linear-gradient(135deg,rgba(29,211,248,.35),rgba(124,92,255,.5))}
+.hp-app-features h3{font-size:17px;font-weight:700;line-height:1.6;color:#fff;margin:0}
+@media (max-width:991px){
+  .hp-app-inner{grid-template-columns:1fr}
+  .hp-app-text{order:-1}
+  .hp-app-stage{height:480px}
+}
+@media (prefers-reduced-motion:reduce){.hp-app-streak span,.hp-orbit-ring,.hp-track{animation:none}}
+.hp-row{display:flex;gap:16px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;scroll-snap-type:x mandatory}
+.hp-row > *{flex:0 0 380px;scroll-snap-align:start}
+.hp-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.kt-bar{background:#050C1A}
+.kt-bar .kt-btn{border:0}
+
+/* ---------- hero (original Katechs hero, kept) ---------- */
+.hp-hero{position:relative;min-height:732px;background:#050C1A;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hp-hero-bg{position:absolute;inset:0;background:#050C1A}
+.hp-hero-overlay{position:absolute;inset:0;background:linear-gradient(to left,rgba(5,12,26,.92) 0%,rgba(5,12,26,.55) 55%,rgba(5,12,26,.35) 100%)}
+.hp-hero-inner{position:relative;z-index:1}
+.hp-slides{display:grid}
+.hp-slide{grid-area:1/1;max-width:720px;display:flex;flex-direction:column;gap:24px;transition:opacity .6s ease,transform .6s ease}
+.hp-slide.is-off{opacity:0;transform:translateY(12px);visibility:hidden}
+.hp-slide h1{margin:0;font-size:clamp(36px,4.8vw,72px);font-weight:800;line-height:1.25;color:#fff}
+.hp-slide p{margin:0;font-size:clamp(17px,1.4vw,21px);line-height:1.75;color:#C9CDD3}
+.hp-hero-rail{position:absolute;z-index:1;inset-block-end:32px;inset-inline:0}
+.hp-dots{display:flex;gap:10px}
+.hp-dots button{width:40px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center}
+.hp-dots button span{display:block;width:100%;height:3px;border-radius:3px;background:rgba(255,255,255,.22);overflow:hidden}
+.hp-dots button span i{display:block;height:100%;width:0;background:#fff}
+.hp-dots button.is-active{width:72px}
+.hp-dots button.is-active span i{animation:hp-fill 6s linear forwards}
+.hp-dots button.is-done span i{width:100%}
+@keyframes hp-fill{from{width:0}to{width:100%}}
+.hp-domain{background:#060F21;padding:20px 0;border-top:1px solid rgba(255,255,255,.06)}
+.hp-domain form{display:flex;gap:12px;align-items:center}
+.hp-domain-field{position:relative;flex:1 1 auto;border-radius:100px}
+.hp-domain-field::after{content:"";position:absolute;inset:-1px;border-radius:100px;padding:1px;background:conic-gradient(from var(--hp-a,0deg),transparent 0 70%,rgba(255,255,255,.55) 80%,transparent 90%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:hp-spin 6s linear infinite;pointer-events:none}
+@property --hp-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes hp-spin{to{--hp-a:360deg}}
+.hp-domain input{width:100%;height:54px;border:0;border-radius:100px;background:#0B1730;color:#fff;padding:0 1.4em;font:400 16px Almarai,system-ui,sans-serif;text-align:right}
+.hp-domain input::placeholder{color:#A2AAB8}
+.hp-domain input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* ---------- prototype bits ---------- */
+.kt-switch a{cursor:pointer}
+.hp-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,12,26,.6)}
+.hp-modal-card{width:min(560px,100%);max-height:calc(100vh - 40px);overflow:auto;background:#fff;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.hp-close{align-self:flex-start;border:0;background:#E9E9E9;color:#0A1F44;border-radius:100px;padding:.5em 1.2em;font:700 14px Almarai,system-ui,sans-serif;cursor:pointer;min-height:44px}
+.hp-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:991px){
+  .hp-work,.hp-work img{width:260px}
+  .hp-logos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hp-row > *{flex-basis:300px}
+  .hp-hero{min-height:620px}
+  .hp-two{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.hp-domain-field::after{animation:none}.hp-dots button.is-active span i{animation:none;width:100%}}
+
+/* ================= Katechs design system (eds, approved 2026-11-22) ================= */
+.kt-page{
+  --eds-ground:#F2F2F2;--eds-band:#E9E9E9;--eds-surface:#FFFFFF;--eds-navy:#0A1F44;--eds-navy-hover:#0F2E68;--eds-header:#060C4A;
+  --eds-cyan:#1DD3F8;--eds-cyan-hover:#12C4E8;--eds-spice:#E0A82E;--eds-tint:#EAFCFF;--eds-tint-2:#D8F6FC;
+  --eds-heading:#212121;--eds-body:#4D4D4D;--eds-disabled:#9CA3AF;
+  --eds-raise:0 7.77px 16px rgba(15,23,42,.06),0 3px 3px rgba(15,23,42,.08),inset 0 -8px 0 rgba(0,0,0,.03),inset 0 4px 0 rgba(255,255,255,.6);
+  --eds-raise-hover:0 18px 30px -12px rgba(15,23,42,.14),0 3px 3px rgba(15,23,42,.08),inset 0 -8px 0 rgba(0,0,0,.03),inset 0 4px 0 rgba(255,255,255,.6);
+  --eds-raise-light:0 5px 11px rgba(15,23,42,.055),0 2px 2px rgba(15,23,42,.09),inset 0 -5px 0 rgba(0,0,0,.03),inset 0 2.5px 0 rgba(255,255,255,.55);
+  --eds-pressed:inset 0 2px 4px rgba(15,23,42,.08),inset 0 -1px 0 rgba(255,255,255,.7);
+  --eds-ease:cubic-bezier(.22,1,.36,1);
+  --ds-heading:#212121;--ds-body:#4D4D4D;--ds-muted:#4D4D4D;--ds-r-card:16px;--ds-r-media:6px;--ds-r-btn:10px;--ds-gap-panel:24px;--ds-pad-panel:32px;
+  color:var(--eds-body);
+}
+/* type: every heading 700, hierarchy by size */
+.kt-page .kt-display{font-size:54px;font-weight:700;line-height:1.3;color:var(--eds-heading)}
+.kt-page .kt-h2{font-size:34px;font-weight:700;line-height:1.4;color:var(--eds-heading)}
+.kt-page .kt-h3{font-size:20px;font-weight:700;line-height:1.5;color:var(--eds-heading)}
+.kt-page .kt-lead,.kt-page p{color:var(--eds-body)}
+.kt-page .kt-lead{font-size:16px;line-height:1.8}
+.kt-page .kt-small{font-size:14px;line-height:1.7;color:var(--eds-body)}
+.kt-page .kt-q{color:inherit;background:linear-gradient(transparent 62%,rgba(224,168,46,.55) 62%);padding:0 2px}
+.kt-page .kt-eyebrow{background:none!important;padding:0;border-radius:0;color:var(--eds-cyan);font-size:14px;font-weight:700}
+.kt-page .kt-head--center{max-width:640px}
+.kt-page .kt-head--center .kt-lead{max-width:640px}
+/* buttons: cyan primary, navy text, shine */
+.kt-page .kt-btn,.kt-page .kt-btn--light,.kt-page .kt-bar .kt-btn,.kt-page .kt-on-navy .kt-btn,.kt-page .kt-plan.is-featured .kt-btn,.kt-page .kt-on-navy .kt-panel .kt-btn{
+  position:relative;overflow:hidden;height:auto;min-height:48px;padding:16px 30px;border:0;border-radius:10px;background:var(--eds-cyan);color:var(--eds-navy);font:700 15px/1 Almarai,system-ui,sans-serif;transition:background-color .35s var(--eds-ease),transform .25s var(--eds-ease)}
+.kt-page .kt-btn::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-30px;width:12px;background:rgba(255,255,255,.55);transform:rotate(35deg) translateX(0);transition:none;opacity:0}
+.kt-page .kt-btn:hover{background:var(--eds-cyan-hover)!important;color:var(--eds-navy)}
+.kt-page .kt-btn:hover::after{opacity:1;transform:rotate(35deg);animation:eds-shine .6s var(--eds-ease) forwards}
+@keyframes eds-shine{from{left:-30px}to{left:calc(100% + 30px)}}
+.kt-page .kt-btn:active{transform:scale(.97)}
+.kt-page .kt-btn:focus-visible{outline:2px solid var(--eds-navy);outline-offset:3px}
+.kt-page .kt-bar .kt-btn{min-height:44px;padding:12px 24px}
+.kt-page .kt-link{color:var(--eds-heading);font-weight:700}
+.kt-page .kt-on-navy .kt-link{color:#fff}
+/* tiles: soft emboss, radius 16, no borders */
+.kt-page .kt-panel{border-radius:16px;box-shadow:var(--eds-raise);padding:32px 28px}
+.kt-page .kt-on-navy.kt-panel{box-shadow:0 7.77px 16px rgba(15,23,42,.12),inset 0 -8px 0 rgba(0,0,0,.12)}
+.kt-page .kt-sec--band .kt-panel:not(.kt-on-navy):not(.is-on){background:var(--eds-surface)}
+/* pill tabs: white, light raise, active cyan */
+.kt-page .kt-switch{background:none!important;padding:4px;gap:10px;overflow:visible}
+.kt-page .kt-switch button,.kt-page .kt-switch a{background:#fff;box-shadow:var(--eds-raise-light);color:var(--eds-heading);font-weight:700;padding:.7em 1.4em;transition:background-color .4s var(--eds-ease),color .4s var(--eds-ease)}
+.kt-page .kt-switch [aria-selected="true"],.kt-page .kt-switch .is-active{background:var(--eds-cyan);color:var(--eds-navy)}
+.kt-page .kt-subnav .kt-switch{overflow-x:auto;padding:8px 4px 12px}
+.kt-page .kt-tag{background:#fff;box-shadow:var(--eds-raise-light);font-size:12px;padding:6px 13px}
+.kt-page .kt-tag b{color:var(--eds-heading)}
+/* images: borderless screen, 6px */
+.kt-page .hp-img,.kt-page .hp-work img,.kt-page .hp-why-media,.kt-page .hp-store-img,.kt-page .hp-store-pair img{border-radius:6px;box-shadow:none}
+/* nav */
+.kt-page .kt-bar{background:var(--eds-header)}
+/* plans */
+.kt-page #plans .kt-grid{isolation:isolate;align-items:stretch}
+.kt-page .kt-plan{padding:32px 26px;transition:box-shadow .35s var(--eds-ease),transform .35s var(--eds-ease)}
+.kt-page .kt-plan:hover{box-shadow:var(--eds-raise-hover);transform:translateY(-6px)}
+.kt-page .kt-plan .kt-badge{position:static;align-self:flex-start;background:var(--eds-spice);color:var(--eds-navy);font-size:11.5px;font-weight:700;padding:5px 12px}
+.kt-page .kt-plan.is-featured .kt-badge{background:var(--eds-spice);color:var(--eds-navy)}
+.kt-page .kt-price strong{font-size:32px;font-weight:700;line-height:1.2}
+.kt-page .kt-plan .kt-list{border-top:1px solid rgba(15,23,42,.08);padding-top:16px;margin-top:4px}
+.kt-page .kt-plan.is-featured .kt-list{border-top-color:rgba(255,255,255,.15)}
+.kt-page .kt-plan .kt-list li{padding-inline-start:30px;color:var(--eds-heading);font-size:14px}
+.kt-page .kt-plan .kt-list li+li{margin-top:10px}
+.kt-page .kt-plan .kt-list li::before{content:"✓";top:.1em;width:20px;height:20px;border-radius:50%;background:rgba(10,31,68,.08);color:var(--eds-navy);font-size:11px;font-weight:700;display:grid;place-items:center;inset-inline-start:0}
+.kt-page .kt-plan.is-featured .kt-list li{color:#fff}
+.kt-page .kt-plan.is-featured .kt-list li::before{background:rgba(255,255,255,.16);color:#fff}
+.kt-page .kt-plan.is-featured{background:var(--eds-navy)}
+.kt-page .kt-plan.is-featured::before{content:"";position:absolute;inset:-2px;border-radius:18px;background:conic-gradient(from var(--eds-a),#1DD3F8,#5CE1C9,#FFFFFF,#1DD3F8);z-index:-1;animation:eds-ring 7s linear infinite}
+.kt-page .kt-plan.is-featured:hover::before{animation-duration:2.2s}
+@property --eds-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes eds-ring{to{--eds-a:360deg}}
+.kt-page .kt-plan-foot{height:auto;flex-direction:column-reverse;align-items:stretch;gap:12px;margin-top:16px}
+.kt-page .kt-plan-foot .kt-btn{width:100%}
+.kt-page .kt-plan-foot .kt-more{text-align:center}
+.kt-page .kt-more .kt-more-body{inset:0 0 auto 0;bottom:120px}
+/* FAQ: white tiles, one column, max 800 */
+.kt-page .kt-faqs{grid-template-columns:1fr;max-width:800px;margin-inline:auto;width:100%;gap:14px}
+.kt-page .kt-faq-col{gap:14px}
+.kt-page .kt-faq{background:#fff;border-radius:16px;box-shadow:var(--eds-raise);overflow:hidden}
+.kt-page .kt-faq summary{padding:22px 26px;font-size:16px;color:var(--eds-heading)}
+.kt-page .kt-faq summary::after{content:"+";width:32px;height:32px;border-radius:50%;background:rgba(29,211,248,.16);color:var(--eds-navy);display:grid;place-items:center;font-size:20px;transition:transform .35s var(--eds-ease)}
+.kt-page .kt-faq[open] summary::after{content:"+";transform:rotate(45deg)}
+.kt-page .kt-faq p{padding:0 26px 22px;font-size:15px;animation:eds-rise .35s var(--eds-ease)}
+@keyframes eds-rise{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+/* inputs: pressed */
+.kt-page .kt-input{background:var(--eds-ground);box-shadow:var(--eds-pressed);border-radius:10px;height:auto;padding:14px 16px;font-size:15px}
+.kt-page .kt-input::placeholder{color:var(--eds-disabled)}
+.kt-page .kt-input:focus-visible{outline:2px solid var(--eds-navy);outline-offset:0}
+.kt-page .kt-field{font-size:14px;color:var(--eds-heading)}
+/* hero (theirs) — DS type + cyan action */
+.kt-page .hp-slide h1{font-size:54px;font-weight:700}
+.kt-page .hp-domain input{border-radius:10px;box-shadow:inset 0 2px 4px rgba(0,0,0,.3)}
+.kt-page .hp-domain-field,.kt-page .hp-domain-field::after{border-radius:10px}
+/* app section: numbered steps in mustard instead of icons, cyan primary */
+.hp-app-n{flex:0 0 auto;min-width:48px;font-size:40px;line-height:1;font-weight:800;color:var(--eds-spice);font-variant-numeric:tabular-nums}
+.kt-page .hp-app-btn:not(.is-ghost){background:var(--eds-cyan);border-color:var(--eds-cyan);color:var(--eds-navy)}
+.kt-page .hp-app-btn:not(.is-ghost):hover{background:var(--eds-cyan-hover);opacity:1}
+.hp-app-features li:hover{border-color:rgba(224,168,46,.45)}
+/* dark marketing section */
+.kt-page .hp-dark{background:var(--eds-navy)}
+.kt-page .hp-dark .kt-h2,.kt-page .hp-dark .kt-statement b{color:#fff}
+.kt-page .hp-dark p,.kt-page .hp-dark .kt-list,.kt-page .hp-dark .kt-statement{color:rgba(255,255,255,.7)}
+.kt-page .hp-dark .kt-list li{color:#fff}
+.kt-page .hp-dark .kt-list li::before{background:var(--eds-cyan)}
+.kt-page .hp-dark .kt-q{color:#fff}
+/* stores */
+.kt-page .kt-expand > .kt-panel{transition:flex-grow .45s var(--eds-ease),box-shadow .35s var(--eds-ease)}
+/* why us: selected = tint, numbers mustard */
+.kt-page .hp-why{box-shadow:var(--eds-raise);transition:box-shadow .35s var(--eds-ease),transform .35s var(--eds-ease)}
+.kt-page .hp-why:hover{box-shadow:var(--eds-raise-hover);transform:translateY(-6px)}
+.kt-page .hp-why.is-on{background:linear-gradient(160deg,var(--eds-tint),var(--eds-tint-2))}
+.kt-page .hp-why.is-on .kt-h3{color:var(--eds-heading)}
+.kt-page .hp-why.is-on p{color:var(--eds-body)}
+.kt-page .hp-why .kt-num,.kt-page .hp-why.is-on .kt-num{font-size:40px;font-weight:800;color:var(--eds-spice)}
+/* testimonials */
+.kt-page .hp-row{padding:8px 4px 20px}
+.kt-page .hp-row .kt-dash{display:none}
+.kt-page .hp-quote{font-size:18px!important;line-height:1.8;color:var(--eds-heading)!important}
+.kt-page .hp-row figure{justify-content:space-between;gap:20px!important}
+.hp-who{display:flex;align-items:center;gap:12px}
+.hp-who b{display:block;color:var(--eds-heading)}
+.hp-av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--eds-navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px}
+/* modal */
+.kt-page .hp-modal{background:rgba(10,31,68,.35)}
+.kt-page .hp-modal-card{border-radius:20px;box-shadow:0 30px 60px -20px rgba(10,31,68,.45),inset 0 -8px 0 rgba(0,0,0,.03)}
+.kt-page .hp-close{background:transparent;border-radius:10px}
+@media (max-width:991px){
+  .kt-page .kt-display,.kt-page .hp-slide h1{font-size:40px}
+  .kt-page .kt-h2{font-size:27px}
+  .kt-page .kt-plan{padding:26px 22px}
+}
+@media (prefers-reduced-motion:reduce){.kt-page .kt-plan.is-featured::before{animation:none}.kt-page .kt-btn:hover::after{animation:none}}
+</style>
+</helmet>
+<div class="kt-page has-subnav" dir="rtl" style="font-family: Almarai, system-ui, sans-serif">
+
+<header class="{{barCls}}">
+  <div class="kt-wrap">
+    <a class="kt-logo" href="#top"><img src="./assets/d066e9cf5cb5b8e8c94c57d32d69f280.png" alt="كنوز الجيل للتكنولوجيا المتطورة"></a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul class="kt-menu">
+        <li><a href="#about" onClick="{{closeMenu}}">عن الشركة</a></li>
+        <li><a href="#domain" onClick="{{closeMenu}}">دومين و استضافة</a></li>
+        <li><a href="#mail" onClick="{{closeMenu}}">بريد إلكتروني</a></li>
+        <li><a href="#web-services" onClick="{{closeMenu}}">مواقع ويب</a></li>
+        <li><a href="#app-dev" onClick="{{closeMenu}}">تطبيقات الموبايل</a></li>
+        <li><a href="#marketing" onClick="{{closeMenu}}">سيو</a></li>
+        <li><a href="#marketing" onClick="{{closeMenu}}">تسويق إلكتروني</a></li>
+        <li><a href="#faq" onClick="{{closeMenu}}">المدونة</a></li>
+      </ul>
+    </nav>
+    <button class="kt-btn" type="button" onClick="{{qSupport}}">الدعم الفني</button>
+    <button class="kt-burger" type="button" aria-label="فتح القائمة" aria-expanded="{{menuOpen}}" onClick="{{toggleMenu}}"><span></span></button>
+  </div>
+</header>
+
+<!-- 1. Hero — the original Katechs hero: dark video ground, slides, progress rail -->
+<section class="hp-hero" id="top" aria-roledescription="carousel" aria-label="شرائح الصفحة الرئيسية">
+  <div class="hp-hero-bg" aria-hidden="true">
+    <video class="hp-hero-video" autoplay="" muted="" loop="" playsinline="" preload="auto" poster="./assets/0f458ffc6ae496ff47862dcb1324727d.webp" src="./assets/18acf16b974c3c16435c4829f86631ee.mp4"></video>
+    <div class="hp-hero-overlay"></div>
+  </div>
+  <div class="kt-wrap hp-hero-inner">
+    <div class="hp-slides">
+      <sc-for list="{{slides}}" as="s" hint-placeholder-count="3">
+        <div class="{{s.cls}}" aria-hidden="{{s.hidden}}">
+          <h1>{{s.title}}</h1>
+          <p>{{s.lead}}</p>
+          <div class="kt-actions"><a class="kt-btn kt-btn--light" href="{{s.href}}">{{s.btn}}</a></div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div class="hp-hero-rail">
+    <div class="kt-wrap">
+      <div class="hp-dots">
+        <sc-for list="{{slides}}" as="s" hint-placeholder-count="3">
+          <button type="button" class="{{s.dotCls}}" aria-label="{{s.label}}" aria-current="{{s.current}}" onClick="{{s.go}}"><span aria-hidden="true"><i></i></span></button>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hp-domain" id="domain">
+  <div class="kt-wrap">
+    <form method="get" action="https://clients.knoztech.com/client/cart.php" target="_blank" rel="noopener noreferrer">
+      <input type="hidden" name="a" value="add">
+      <input type="hidden" name="domain" value="register">
+      <label for="hp-domain-input" class="kt-sr">ابحث عن اسم النطاق</label>
+      <div class="hp-domain-field">
+        <input id="hp-domain-input" type="text" name="query" required="" autocomplete="off" spellcheck="false" placeholder="اكتب اسم النطاق الذي تريده">
+      </div>
+      <button class="kt-btn kt-btn--light" type="submit">بحث</button>
+    </form>
+  </div>
+</section>
+
+<nav class="kt-subnav" aria-label="أقسام الصفحة">
+  <div class="kt-wrap">
+    <div class="kt-switch">
+      <sc-for list="{{subnav}}" as="n" hint-placeholder-count="5">
+        <a class="{{n.cls}}" href="{{n.href}}" onClick="{{n.go}}">{{n.label}}</a>
+      </sc-for>
+    </div>
+  </div>
+</nav>
+
+<!-- 2. Web services -->
+<section class="kt-sec" id="web-services">
+  <div class="kt-wrap">
+    <div class="kt-split">
+      <img class="kt-media-first hp-img" src="./assets/e8f79ce69faa60127eb263f9b335c872.webp" alt="موقع شركة من تصميم كاتكس على لابتوب وجوال" style="aspect-ratio: 16/10">
+      <div class="kt-head" style="gap: 20px">
+        <span class="kt-eyebrow">تصميم وتطوير المواقع</span>
+        <h2 class="kt-h2">موقع يعكس هوية شركتك، <span class="kt-q">لا قالباً يشبه غيره</span></h2>
+        <p>نصمم موقعك ونبرمجه من الصفر حول نشاطك وجمهورك، ليكون سريعاً وواضحاً ويقود الزائر إلى التواصل معك.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px">
+          <span class="kt-tag"><b>بنية ومحتوى نجهّزهما معك</b></span>
+          <span class="kt-tag"><b>سريع على الجوال</b></span>
+          <span class="kt-tag"><b>مهيّأ لمحركات البحث</b></span>
+        </div>
+        <div class="kt-actions"><a class="kt-btn" href="#plans">باقات تصميم موقع إلكتروني</a></div>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 16px">
+      <h3 class="kt-h3">من أعمالنا</h3>
+      <div class="hp-marquee" aria-label="من أعمالنا">
+        <div class="hp-track">
+          <sc-for list="{{works}}" as="w" hint-placeholder-count="12">
+            <figure class="hp-work" aria-hidden="{{w.dup}}"><img src="{{w.src}}" alt="{{w.alt}}" loading="lazy"><figcaption class="kt-small">{{w.name}}</figcaption></figure>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Plans -->
+<section class="kt-sec kt-sec--band" id="plans">
+  <div class="kt-wrap">
+    <div class="kt-head kt-head--center">
+      <div class="kt-switch" role="tablist" aria-label="نوع الموقع">
+        <sc-for list="{{planTabs}}" as="t" hint-placeholder-count="3">
+          <button type="button" role="tab" class="{{t.cls}}" aria-selected="{{t.sel}}" onClick="{{t.go}}">{{t.label}}</button>
+        </sc-for>
+      </div>
+      <h2 class="kt-h2">اختر ما يناسب <span class="kt-q">حجم شركتك</span></h2>
+      <p class="kt-lead">كل باقة تشمل التصميم والتطوير والإطلاق. نتفق على النطاق والجدول الزمني قبل بدء العمل، بلا مفاجآت.</p>
+    </div>
+    <div class="kt-grid kt-g3">
+      <article class="kt-panel kt-plan">
+        <h3 class="kt-h3">موقع تعريفي</h3>
+        <p class="kt-plan-for">شركة تريد حضوراً واضحاً على الإنترنت</p>
+        <div class="kt-price"><strong><span class="kt-fill">[السعر]</span></strong><small>[المدة]</small></div>
+        <ul class="kt-list">
+          <li>حتى 5 صفحات</li>
+          <li>تصميم مخصّص يعكس هويتك</li>
+          <li>نموذج تواصل وربط بواتساب</li>
+        </ul>
+        <div class="kt-plan-foot">
+          <details class="kt-more"><summary>المزيد</summary><div class="kt-more-body"><span class="kt-fill">[المواصفات الكاملة للباقة]</span></div></details>
+          <button class="kt-btn" type="button" onClick="{{qPlan1}}">اطلب عرض سعر</button>
+        </div>
+      </article>
+      <article class="kt-panel kt-plan is-featured kt-on-navy">
+        <span class="kt-badge">الأكثر طلبًا</span>
+        <h3 class="kt-h3">موقع شركة كامل</h3>
+        <p class="kt-plan-for">شركة لديها خدمات وأعمال تريد عرضها بشكل احترافي</p>
+        <div class="kt-price"><strong><span class="kt-fill">[السعر]</span></strong><small>[المدة]</small></div>
+        <ul class="kt-list">
+          <li>كل ما في الباقة التعريفية</li>
+          <li>صفحات خدمات ومعرض أعمال</li>
+          <li>مدوّنة تحدّثها بنفسك</li>
+        </ul>
+        <div class="kt-plan-foot">
+          <details class="kt-more"><summary>المزيد</summary><div class="kt-more-body"><span class="kt-fill">[المواصفات الكاملة للباقة]</span></div></details>
+          <button class="kt-btn" type="button" onClick="{{qPlan2}}">اطلب عرض سعر</button>
+        </div>
+      </article>
+      <article class="kt-panel kt-plan">
+        <h3 class="kt-h3">موقع + متجر</h3>
+        <p class="kt-plan-for">شركة تبيع منتجاتها أونلاين إلى جانب التعريف بها</p>
+        <div class="kt-price"><strong><span class="kt-fill">[السعر]</span></strong><small>[المدة]</small></div>
+        <ul class="kt-list">
+          <li>كل ما في باقة موقع الشركة</li>
+          <li>متجر إلكتروني كامل</li>
+          <li>بوابات دفع وشحن مربوطة</li>
+        </ul>
+        <div class="kt-plan-foot">
+          <details class="kt-more"><summary>المزيد</summary><div class="kt-more-body"><span class="kt-fill">[المواصفات الكاملة للباقة]</span></div></details>
+          <button class="kt-btn" type="button" onClick="{{qPlan3}}">اطلب عرض سعر</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Apps — original Katechs app section (dark, light streaks, 3D phone orbit) -->
+<section id="app-dev" class="hp-app">
+  <div class="hp-app-bg" aria-hidden="true">
+    <sc-for list="{{streaks}}" as="k" hint-placeholder-count="20">
+      <div class="hp-app-streak" style="{{k.box}}"><span style="{{k.line}}"></span></div>
+    </sc-for>
+    <div class="hp-app-haze"></div>
+    <div class="hp-app-vignette"></div>
+  </div>
+  <div class="hp-app-inner">
+    <div class="hp-app-stage">
+      <span class="hp-app-ring" aria-hidden="true"></span>
+      <div class="hp-orbit" aria-hidden="true">
+        <div class="hp-orbit-ring">
+          <sc-for list="{{phones}}" as="ph" hint-placeholder-count="6">
+            <div class="hp-phone" style="{{ph.pos}}">
+              <span class="hp-notch"></span>
+              <span class="hp-screen"><img src="{{ph.src}}" alt=""></span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+    <div class="hp-app-text">
+      <span class="hp-app-eyebrow">تطبيقات الجوال</span>
+      <h2>تطبيق جوال يليق بعملك، على iOS وأندرويد</h2>
+      <p>من الفكرة إلى المتجر: نصمّم تجربة الاستخدام، نبني التطبيق بأداء عالٍ، وننشره على المتجرين — ثم نبقى معك بعد الإطلاق.</p>
+      <div class="hp-app-cta">
+        <button class="hp-app-btn" type="button" onClick="{{qApp}}">اطلب تطبيقك الآن</button>
+        <a class="hp-app-btn is-ghost" href="https://wa.me/201555085828" target="_blank" rel="noopener noreferrer">تحدث معنا أولاً</a>
+      </div>
+    </div>
+    <ul class="hp-app-features">
+      <li>
+        <span class="hp-app-n">01</span>
+        <div><h3>تطبيق واحد يعمل على iOS وأندرويد بنفس الجودة</h3></div>
+      </li>
+      <li>
+        <span class="hp-app-n">02</span>
+        <div><h3>لوحة تحكم تدير منها المحتوى والطلبات والإشعارات</h3></div>
+      </li>
+      <li>
+        <span class="hp-app-n">03</span>
+        <div><h3>نشر على App Store و Google Play، ومتابعة بعد الإطلاق</h3></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. Mail -->
+<section class="kt-sec kt-sec--band" id="mail">
+  <div class="kt-wrap">
+    <div class="kt-head kt-head--split">
+      <div class="kt-head">
+        <span class="kt-eyebrow">البريد الإلكتروني</span>
+        <h2 class="kt-h2">بريد باسم شركتك، <span class="kt-q">لا بريد مجاني</span></h2>
+      </div>
+      <div class="kt-switch" role="tablist" aria-label="نوع البريد">
+        <sc-for list="{{mailTabs}}" as="t" hint-placeholder-count="3">
+          <button type="button" role="tab" class="{{t.cls}}" aria-selected="{{t.sel}}" onClick="{{t.go}}" style="display: inline-flex; align-items: center; gap: 8px"><img src="{{t.icon}}" alt="" width="20" height="20" style="width: 20px; height: 20px">{{t.label}}</button>
+        </sc-for>
+      </div>
+    </div>
+    <div class="kt-split">
+      <div class="kt-panel kt-media-first hp-mail-visual" style="aspect-ratio: 16/10"><img class="hp-mail-img" src="{{mailImg}}" alt="بريد إلكتروني احترافي على النطاق الخاص بشركتك"></div>
+      <div class="kt-head" style="gap: 20px">
+        <h3 class="kt-h3" style="font-size: 26px">{{mailTitle}}</h3>
+        <p>بريد إلكتروني احترافي يمكنك استخدامه من خلال اي متصفح انترنت أو ربطه بالأوت لوك و الجوال للاتصال ببريدك الالكتروني</p>
+        <ul class="kt-list">
+          <li>ضمان تشغيل 99.9%</li>
+          <li>مكافحة الفيروسات و البريد العشوائي</li>
+          <li><span class="kt-latin">email@your-domain.com</span></li>
+          <li>حجم صندوق الوارد</li>
+        </ul>
+        <div class="kt-actions"><button class="kt-btn" type="button" onClick="{{qMail}}">تصفّح باقات البريد</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Stores -->
+<section class="kt-sec" id="stores">
+  <div class="kt-wrap">
+    <div class="kt-head kt-head--center">
+      <span class="kt-eyebrow">متجر إلكتروني مخصص</span>
+      <h2 class="kt-h2">متجر يُبنى <span class="kt-q">حول طريقة بيعك</span></h2>
+    </div>
+    <div class="kt-expand">
+      <article class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <span class="kt-small">الإطلاق</span>
+        <h3 class="kt-h3">نبني متجرك</h3>
+        <p>من الصفر إلى متجر جاهز للبيع: التصميم، رفع المنتجات، بوابات الدفع والشحن، والدومين — تستلمه شغّالاً.</p>
+        <img class="hp-store-img" src="./assets/1c02ed90561bcba3a2fe1ceeb0b6c472.webp" alt="" loading="lazy">
+      </article>
+      <article class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <span class="kt-small">التشغيل</span>
+        <h3 class="kt-h3">تدير متجرك</h3>
+        <p>لوحة تحكم عربية تتابع منها الطلبات والمخزون والمدفوعات، مع تدريب عملي ودعم بعد الإطلاق.</p>
+        <img class="hp-store-img" src="./assets/d0c1c6e7f8e7f1efbe456befd0978e39.webp" alt="" loading="lazy">
+      </article>
+      <article class="kt-panel kt-on-navy is-open" style="display: flex; flex-direction: column; gap: 8px; background: #0A1F44">
+        <span class="kt-small" style="color: #A2AAB8">الباقة الكاملة</span>
+        <h3 class="kt-h3">نبني ونشغّل الاثنين</h3>
+        <p>بلا فجوة بين التسليم والمتابعة: نبني متجرك من الصفر ثم نستمر في تشغيله معك — نفس الفريق، من أول يوم إلى ما بعد الإطلاق.</p>
+        <div class="hp-store-pair"><img src="./assets/1c02ed90561bcba3a2fe1ceeb0b6c472.webp" alt="" loading="lazy"><img src="./assets/d0c1c6e7f8e7f1efbe456befd0978e39.webp" alt="" loading="lazy"></div>
+      </article>
+    </div>
+    <article class="kt-panel" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <span class="kt-small">الإطلاق السريع</span>
+        <h3 class="kt-h3">نبني لك صفحة هبوط</h3>
+        <p>لعرض واحد أو منتج واحد أو حملة إعلانية — صفحة مخصصة لهدف واحد، بلا تشتيت وبلا الحاجة لمتجر كامل.</p>
+      </div>
+      <img class="hp-img" src="./assets/3daa62249060d1f32a17d80f89d3370b.webp" alt="" loading="lazy" style="aspect-ratio: 3/2; object-fit: contain; background: #F2F2F2">
+    </article>
+  </div>
+</section>
+
+<!-- 7. Marketing -->
+<section class="kt-sec hp-dark kt-on-navy" id="marketing">
+  <div class="kt-wrap">
+    <div class="kt-split">
+      <img class="kt-media-first hp-img" src="./assets/6d5319201c98262c6310093c34b5715a.webp" alt="خدمة تحسين محركات البحث والسيو - KaTechs" style="aspect-ratio: 16/9">
+      <div class="kt-head" style="gap: 20px">
+        <span class="kt-eyebrow">التسويق الرقمي والسيو</span>
+        <h2 class="kt-h2">تصدّر نتائج البحث، <span class="kt-q">يوميًا وباستمرار</span></h2>
+        <p>تحليل الكلمات المفتاحية، تحسين السيو الفني، وتقارير أداء شهرية — كل ما يلزم لتصدر نتائج جوجل والبقاء هناك.</p>
+        <ul class="kt-list">
+          <li>تحليل الكلمات المفتاحية</li>
+          <li>تحسين السيو الفني</li>
+          <li>تقارير أداء شهرية</li>
+        </ul>
+        <div class="kt-actions"><button class="kt-btn" type="button" onClick="{{qSeo}}">تصفّح خدمات السيو</button></div>
+        <p class="kt-statement"><b>مهمتنا نوصّلك لصدارة جوجل...</b> بنتائج فعلية، مش كلام</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Why us -->
+
+
+<!-- 9. Trust -->
+<section class="kt-sec kt-sec--band" id="why-us">
+  <div class="kt-wrap">
+    <div class="kt-split">
+      <div class="kt-media-first hp-why-media">
+        <sc-for list="{{whys}}" as="w" hint-placeholder-count="4">
+          <img class="{{w.imgCls}}" src="{{w.src}}" alt="{{w.alt}}" loading="lazy">
+        </sc-for>
+      </div>
+      <div class="kt-head" style="gap: 20px">
+        <span class="kt-eyebrow">لماذا كاتكس</span>
+        <h2 class="kt-h2">لماذا تختار <span class="kt-q">كاتكس؟</span></h2>
+        <p>أربعة أسباب تسمعها من كل عميل تعامل معنا — والشغل نفسه معروض بجانبها.</p>
+        <div class="kt-grid kt-g2">
+          <sc-for list="{{whys}}" as="w" hint-placeholder-count="4">
+            <button type="button" class="{{w.cls}}" aria-pressed="{{w.on}}" onClick="{{w.go}}"><span class="kt-num">{{w.n}}</span><h3 class="kt-h3" style="margin-top: 12px">{{w.title}}</h3><p>{{w.text}}</p></button>
+          </sc-for>
+        </div>
+        <div class="kt-actions"><a class="kt-link" href="#about">تعرّف علينا أكثر</a></div>
+      </div>
+    </div>
+  </div>
+</section><section class="kt-sec" id="clients">
+  <div class="kt-wrap">
+    <div class="kt-head kt-head--center">
+      <span class="kt-eyebrow">ثقة بُنيت على مدار سنوات</span>
+      <h2 class="kt-h2">علاقات استمرت <span class="kt-q">لعقد أو عقدين من الزمن</span></h2>
+    </div>
+    <div class="hp-row" tabindex="0" aria-label="آراء العملاء — مرّر أفقياً">
+      <figure class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <blockquote><p class="hp-quote">من 2011 وإحنا معاهم، وما شفنا داعي نغيّر لين اليوم. الاستضافة ثابتة والإيميل شغال زي ما هو من غير ما نحتاج نتابعه كل شوي</p></blockquote>
+        <span class="kt-dash"></span>
+        <figcaption class="hp-who"><span class="hp-av kt-latin" aria-hidden="true">AK</span><span><b class="kt-latin">Italian Ansaldo KSA</b><span class="kt-small">استضافة+ايميل - 15 سنة</span></span></figcaption>
+      </figure>
+      <figure class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <blockquote><p class="hp-quote">صمموا لنا الموقع وطورناه أكثر من مرة معاهم، مع خدمة الاستضافة والإيميل ثابتين مع كاتكس. 15 سنة معهم فعلاً يستاهلون الثقة.</p></blockquote>
+        <span class="kt-dash"></span>
+        <figcaption class="hp-who"><span class="hp-av kt-latin" aria-hidden="true">EE</span><span><b class="kt-latin">Erdevel Europa Saudi Arabia</b><span class="kt-small">ويب+استضافة+ايميل - 13 سنة</span></span></figcaption>
+      </figure>
+      <figure class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <blockquote><p class="hp-quote">إحنا شركة قديمة ومتعاملين مع كاتكس من فترة طويلة، من الموقع للإيميل للاستضافة كله عندهم، وما صار عندنا مشكلة تخلينا نفكر نروح لمكان ثاني.</p></blockquote>
+        <span class="kt-dash"></span>
+        <figcaption class="hp-who"><span class="hp-av kt-latin" aria-hidden="true">AC</span><span><b class="kt-latin">Alboayz Company</b><span class="kt-small">ويب+استضافة+ايميل - منذ 12 سنة</span></span></figcaption>
+      </figure>
+      <figure class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <blockquote><p class="hp-quote">شركة نقليات لازم موقعها يكون شغال طول الوقت، وهذا بالضبط اللي وفروه لنا من 2013. الدعم سريع لو احتجنا شي، والإيميل الاحترافي رفع صورتنا قدام عملائنا كثير.</p></blockquote>
+        <span class="kt-dash"></span>
+        <figcaption class="hp-who"><span class="hp-av kt-latin" aria-hidden="true">AY</span><span><b class="kt-latin">Alayed Company</b><span class="kt-small">استضافة+ويب+ايميل - 8 سنين</span></span></figcaption>
+      </figure>
+      <figure class="kt-panel" style="display: flex; flex-direction: column; gap: 8px">
+        <blockquote><p class="hp-quote">أول حاجة عجبتنا فيهم إنهم فهموا طبيعة شغلنا في النقل المبرد وعملولنا موقع يعرض خدماتنا صح. والاستضافة لحد دلوقتي معندناش فيها أي مشكلة، وحتى لو حصل أي استفسار بسيط بيردوا بسرعة.</p></blockquote>
+        <span class="kt-dash"></span>
+        <figcaption class="hp-who"><span class="hp-av" aria-hidden="true">ز</span><span><b>الزياد للنقل المبرد</b><span class="kt-small">ويب و ايميل واستضافة - منذ 2018</span></span></figcaption>
+      </figure>
+    </div>
+    <div class="hp-logos">
+      <img src="./assets/6976577a66959d37bc005278cca0810e.webp" alt="Google Cloud" loading="lazy">
+      <img src="./assets/0e0d193a2d3635c7a21aeb6a9072c5e2.webp" alt="Elementor" loading="lazy">
+      <img src="./assets/19ba30e2e2d0ff40af0f6c9435aa725d.webp" alt="Insightly" loading="lazy">
+      <img src="./assets/ba57e062f182262efe93a7ec25e9dabb.webp" alt="Laravel" loading="lazy">
+      <img src="./assets/b3fc9056ac46b26a563b0a8188a8c030.webp" alt="WooCommerce" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQ — one question open at a time (native details name) -->
+<section class="kt-sec kt-sec--band" id="faq">
+  <div class="kt-wrap">
+    <div class="kt-head kt-head--center">
+      <span class="kt-eyebrow">الأسئلة الشائعة</span>
+      <h2 class="kt-h2">عندك سؤال؟ <span class="kt-q">يمكن نكون جاوبنا عليه هنا</span></h2>
+    </div>
+    <div class="kt-faqs">
+      <div class="kt-faq-col">
+        <details class="kt-faq" name="faq" open="">
+          <summary>كم تستغرق مدة تنفيذ الموقع أو المتجر الإلكتروني؟</summary>
+          <p>بصراحة بيختلف حسب حجم الموقع. موقع تعريفي بسيط ممكن يخلص في أسبوعين، لكن متجر إلكتروني فيه بوابات دفع وربط مخزون وتفاصيل كتير، ده طبيعي ياخد شهر أو أكتر شوية عشان نطلعه بالشكل الصح.</p>
+        </details>
+        <details class="kt-faq" name="faq">
+          <summary>هل توفرون الدومين والاستضافة مع الموقع؟</summary>
+          <p>أيوه، بنسجل الدومين ونجهز الاستضافة كمان، وبتكون الخدمة جاهزة خلال 24 ساعة من وقت الدفع، وبنتابعها معاك مش بس نسلمك ونمشي — لو حصلت أي مشكلة تقنية إحنا موجودين.</p>
+        </details>
+        <details class="kt-faq" name="faq">
+          <summary>ما الفرق بين الويب ميل (cPanel) والبريد الاحترافي (زوهو/جوجل/مايكروسوفت)؟</summary>
+          <p>الويب ميل بييجي مجاناً مع باقة الاستضافة وبيكفي للاستخدام البسيط، لكن لو شركتك محتاجة مساحة تخزين أكبر، حماية أقوى من السبام، وتكامل مع أدوات زي التقويم والمستندات المشتركة، هنا بننصحك بالبريد الاحترافي زي زوهو أو جوجل ورك سبيس أو مايكروسوفت.</p>
+        </details>
+      </div>
+      <div class="kt-faq-col">
+        <details class="kt-faq" name="faq">
+          <summary>كم تستغرق نتائج السيو لتظهر فعلياً في جوجل؟</summary>
+          <p>السيو مش سحر بيشتغل بين يوم وليلة، أول نتائج بتبان بعد شهر لشهرين تقريباً، لكن عشان تتصدر فعلاً على كلمات مهمة، محتاج من 3 لـ 6 شهور صبر واستمرارية. إحنا بنبعتلك تقارير بشكل دوري عشان تتابع التقدم بنفسك.</p>
+        </details>
+        <details class="kt-faq" name="faq">
+          <summary>هل تشمل إدارة حسابات التواصل الاجتماعي إنشاء المحتوى والتصميم؟</summary>
+          <p>أيوه، مش بس نشر. بنخطط المحتوى الشهري، نصمم البوستات، وننشر ونتفاعل مع المتابعين. يعني حساباتك بتتاخد بجدية زي ما لو عندك فريق داخلي شغال عليها.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="kt-foot" id="about">
+  <div class="kt-wrap">
+    <div class="kt-foot-grid">
+      <div>
+        <p>نحن شركة مصريه رسمية بالقاهره نقدم حلولًا رقمية متكاملة تساعدك على الوصول إلى أهدافك بكل احترافية. نحن متخصصون في تصميم مواقع إلكترونية مبتكرة تلبي جميع احتياجاتك</p>
+        <p style="margin-top: 12px"><b style="color: #0A1F44">الرقم الضريبي: 107-241-769</b></p>
+      </div>
+      <div>
+        <h3>الخدمات</h3>
+        <ul>
+          <li><a href="#domain">دومين و استضافة</a></li>
+          <li><a href="#mail">بريد إلكتروني</a></li>
+          <li><a href="#web-services">مواقع ويب</a></li>
+          <li><a href="#marketing">تحسين محركات البحث سيو</a></li>
+          <li><a href="#app-dev">تطبيقات الجوال</a></li>
+          <li><a href="#marketing">تسويق إلكتروني</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط هامة</h3>
+        <ul>
+          <li><a href="#top">الرئيسيه</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="https://wa.me/201555085828" target="_blank" rel="noopener noreferrer">اتصل بنا</a></li>
+          <li><a href="#about">الشروط والاحكام</a></li>
+          <li><a href="#about">التوظيف</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <ul>
+          <li><span class="kt-k">واتساب</span><a class="kt-latin" href="https://wa.me/201555085828" target="_blank" rel="noopener noreferrer">201555085828+</a></li>
+          <li><span class="kt-k">مبيعات</span><a class="kt-latin" href="mailto:sales@katechs.com">sales@katechs.com</a></li>
+          <li><span class="kt-k">العنوان</span>مصر - القاهره - التجمع الخامس - بلس مول المستثمرين - مكتب RO1</li>
+        </ul>
+      </div>
+    </div>
+    <p class="kt-foot-bottom">جميع الحقوق محفوظة لـ كنوز الجيل للتكنولوجيا المتطورة (KATECHS) © 2025-2011</p>
+  </div>
+</footer>
+
+<a class="kt-wa" href="https://wa.me/201555085828" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا على واتساب"><img src="./assets/c3e887ca8f88bc3066e79d2ad680463d.png" alt=""></a>
+
+<!-- Quote request flow -->
+<sc-if value="{{quoteOpen}}" hint-placeholder-val="{{ false }}">
+  <div class="hp-modal" onClick="{{closeQuote}}">
+    <div class="hp-modal-card" role="dialog" aria-modal="true" aria-label="طلب عرض سعر" onClick="{{stop}}">
+      <button class="hp-close" type="button" onClick="{{closeQuote}}">إغلاق</button>
+      <sc-if value="{{formView}}" hint-placeholder-val="{{ true }}">
+        <span class="kt-eyebrow">{{quoteService}}</span>
+        <h2 class="kt-h2" style="font-size: 32px">اطلب عرض سعر</h2>
+        <sc-if value="{{hasPlan}}" hint-placeholder-val="{{ false }}"><p class="kt-small">الباقة: <b style="color: #0A1F44">{{quotePlan}}</b></p></sc-if>
+        <form class="kt-form" onSubmit="{{sendQuote}}">
+          <div class="hp-two">
+            <label class="kt-field">الاسم<input class="kt-input" type="text" name="name" required="" autocomplete="name"></label>
+            <label class="kt-field">رقم الجوال أو واتساب<input class="kt-input kt-latin" type="tel" name="phone" required="" autocomplete="tel" style="text-align: right"></label>
+          </div>
+          <label class="kt-field">اسم الشركة<input class="kt-input" type="text" name="company" autocomplete="organization"></label>
+          <label class="kt-field">الخدمة
+            <select class="kt-input" name="service" value="{{quoteService}}" onChange="{{setService}}">
+              <sc-for list="{{services}}" as="o" hint-placeholder-count="7"><option value="{{o}}">{{o}}</option></sc-for>
+            </select>
+          </label>
+          <label class="kt-field">تفاصيل إضافية<textarea class="kt-input" name="message" rows="3"></textarea></label>
+          <button class="kt-btn kt-btn--block" type="submit">أرسل الطلب</button>
+        </form>
+      </sc-if>
+      <sc-if value="{{sentView}}" hint-placeholder-val="{{ false }}">
+        <h2 class="kt-h2" style="font-size: 32px">وصلنا طلبك <span class="kt-q">وهنتواصل معاك قريب</span></h2>
+        <p>فريق المبيعات هيرد عليك على الرقم اللي كتبته. لو حابب تسرّع، كلمنا على واتساب.</p>
+        <div class="kt-actions">
+          <a class="kt-btn" href="https://wa.me/201555085828" target="_blank" rel="noopener noreferrer">كلمنا على واتساب</a>
+          <button class="kt-link" type="button" style="border: 0; background: none; cursor: pointer; font-family: inherit" onClick="{{closeQuote}}">رجوع للصفحة</button>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"autoplay":{"editor":"boolean","default":true,"section":"Hero"},"$preview":{"width":1440,"height":10600}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { why: 0, slide: 0, mail: 0, plan: 0, nav: 0, menu: false, quote: false, sent: false, service: '', planName: '' };
+    this.timer = null;
+  }
+  componentDidMount() {
+    var self = this;
+    this.timer = setInterval(function () {
+      if (self.props.autoplay === false || self.state.quote) return;
+      self.setState({ slide: (self.state.slide + 1) % 3, why: (self.state.why + 1) % 4 });
+    }, 6000);
+  }
+  componentWillUnmount() { clearInterval(this.timer); }
+  goSlide(i) {
+    var self = this;
+    clearInterval(this.timer);
+    this.setState({ slide: i });
+    this.timer = setInterval(function () {
+      if (self.props.autoplay === false || self.state.quote) return;
+      self.setState({ slide: (self.state.slide + 1) % 3 });
+    }, 6000);
+  }
+  openQuote(service, plan) {
+    this.setState({ quote: true, sent: false, service: service, planName: plan || '', menu: false });
+  }
+  renderVals() {
+    var self = this, st = this.state;
+    var slideData = [
+      { title: 'موقع يليق باسم عملك', lead: 'تصميم وتطوير مواقع بمعايير احترافية، مع أداء سريع وتجربة استخدام مدروسة.', btn: 'تصفّح خدمات الويب', href: '#web-services' },
+      { title: 'تطبيق جوال يليق بعملك، على iOS وأندرويد', lead: 'من الفكرة إلى المتجر: نصمّم تجربة الاستخدام، نبني التطبيق بأداء عالٍ، وننشره على المتجرين — ثم نبقى معك بعد الإطلاق.', btn: 'اطلب تطبيقك الآن', href: '#app-dev' },
+      { title: 'بريد باسم شركتك، لا بريد مجاني', lead: 'بريد إلكتروني احترافي يمكنك استخدامه من خلال اي متصفح انترنت أو ربطه بالأوت لوك و الجوال للاتصال ببريدك الالكتروني', btn: 'تصفّح باقات البريد', href: '#mail' }
+    ];
+    var slides = slideData.map(function (s, i) {
+      var on = i === st.slide;
+      return {
+        title: s.title, lead: s.lead, btn: s.btn, href: s.href,
+        cls: on ? 'hp-slide' : 'hp-slide is-off',
+        hidden: on ? 'false' : 'true',
+        dotCls: on ? 'is-active' : (i < st.slide ? 'is-done' : ''),
+        current: on ? 'true' : 'false',
+        label: 'الشريحة ' + (i + 1),
+        go: function () { self.goSlide(i); }
+      };
+    });
+    var tabs = function (labels, key) {
+      return labels.map(function (l, i) {
+        var o = {}; o[key] = i;
+        return { label: l, cls: st[key] === i ? 'is-active' : '', sel: st[key] === i ? 'true' : 'false', go: function () { self.setState(o); } };
+      });
+    };
+    var mailLabels = ['بريد إلكتروني احترافي', 'بريد إلكتروني Google Workspace', 'بريد إلكتروني ميكروسوفت 365'];
+    var mailIcons = ['./assets/3a09cbad8ecc67c227fb3dc255001277.webp', './assets/fb4be1b53d453ebb8a1c97c7e6fdbf75.webp', './assets/2f58e7d3e3ab73bd0c3b33b27bf312f6.webp'];
+    var mailImgs = ['./assets/5810048fdc9d2c1eda786ead9593521c.webp', './assets/fb4be1b53d453ebb8a1c97c7e6fdbf75.webp', './assets/2f58e7d3e3ab73bd0c3b33b27bf312f6.webp'];
+    var proj = [
+      ['فوار بوتيك', './assets/ea5cd19ae16d7119f1d036d0a742872f.webp'], ['ريزا سولت', './assets/33fa2fdab9e10e9d3518b4b0e27179a1.webp'],
+      ['العمودي', './assets/c16a1d02b8ab3b550ad3c850435e950f.webp'], ['آفاق التعليمية', './assets/fe7a6853691c0f61601fa2c9bac164c2.webp'],
+      ['دفو', './assets/2ea8b972edd26acbb1a4da51042c3d81.webp'], ['طبقات', './assets/fcc99d0af01f69e4e97d93c3b48ba189.webp']
+    ];
+    var works = proj.concat(proj).map(function (p, i) { return { name: p[0], alt: i < 6 ? p[0] : '', src: p[1], dup: i < 6 ? 'false' : 'true' }; });
+    var colors = ['#1dd3f8', '#7c5cff', '#3b82f6', '#a855f7', '#22d3ee', '#6366f1'];
+    var sx = [-4, 2, 6, 9, 12, 16, 20, 26, 33, 41, 50, 58, 66, 73, 78, 83, 87, 91, 95, 99, 103];
+    var streaks = sx.map(function (x, i) {
+      var faint = x >= 33 && x <= 66, c = colors[i % 6];
+      var h = faint ? [24, 16, 20][i % 3] : [26, 33, 40, 47, 54][i % 5];
+      var dur = faint ? 13 + (i % 4) : 7 + (i % 6);
+      return {
+        box: 'inset-inline-start:' + x + '%;width:' + (faint ? 1 : (i % 3 === 0 ? 2 : 1.5)) + 'px',
+        line: 'height:' + h + '%;opacity:' + (faint ? .25 : .9) + ';background:linear-gradient(to bottom,' + c + '00 0%,' + c + '00 28%,' + c + ' 92%,#ffffff 100%);box-shadow:0 0 ' + (faint ? 6 : 15) + 'px ' + c + ';animation-duration:' + dur + 's;animation-delay:' + ((i * 1.13) % 8).toFixed(2) + 's'
+      };
+    });
+    var shots = ['./assets/6b99d5008f31c33266a9024448c38ee8.webp', './assets/c1410db8903fe0e4da234e0e848da11c.webp', './assets/1c56b27c63605a76d63f7cfcc9882852.webp', './assets/c1410db8903fe0e4da234e0e848da11c.webp', './assets/2cb1f4dfe47511f89d91abbca9e0e9d8.webp', './assets/f9a210cfdc2ccc3419c8f36c40312048.webp'];
+    var phones = shots.map(function (src, i) { return { src: src, pos: 'transform:rotateY(' + (i * 60) + 'deg) translateZ(150px)' }; });
+    var whyData = [
+      ['الخبرة', 'فريق متخصص ذو خبرة عالية في الحلول الرقمية داخل مصر ودول الخليج العربي', 2],
+      ['الدعم', 'دعم متواصل وتعاون شفاف مع العميل، مع فريق جاهز لمساعدتك في كل خطوة', 5],
+      ['الحلول المتكاملة', 'كل ما يحتاجه بيزنسك تحت سقف واحد: تصميم، استضافة، تسويق، وحماية', 1],
+      ['جودة التزام وضمان استرداد', 'أعلى معايير الجودة و الالتزام بالمواعيد وضمان استرداد 14 يوم', 0]
+    ];
+    var whys = whyData.map(function (w, i) {
+      var on = st.why === i;
+      return { n: '0' + (i + 1), title: w[0], text: w[1], src: proj[w[2]][1], alt: on ? proj[w[2]][0] : '', on: on ? 'true' : 'false',
+        cls: on ? 'kt-panel hp-why is-on' : 'kt-panel hp-why', imgCls: on ? 'is-on' : '',
+        go: function () { self.setState({ why: i }); } };
+    });
+    var navItems = [['النطاقات', '#domain'], ['خدمات الويب', '#web-services'], ['تطبيقات الجوال', '#app-dev'], ['البريد الإلكتروني', '#mail'], ['التسويق', '#marketing']];
+    var q = function (s, p) { return function () { self.openQuote(s, p); }; };
+    return {
+      slides: slides,
+      barCls: st.menu ? 'kt-bar is-open' : 'kt-bar',
+      menuOpen: st.menu ? 'true' : 'false',
+      toggleMenu: function () { self.setState({ menu: !st.menu }); },
+      closeMenu: function () { if (st.menu) self.setState({ menu: false }); },
+      subnav: navItems.map(function (n, i) {
+        return { label: n[0], href: n[1], cls: st.nav === i ? 'is-active' : '', go: function () { self.setState({ nav: i }); } };
+      }),
+      planTabs: tabs(['مواقع الشركات', 'ووردبريس', 'تطوير مخصّص'], 'plan'),
+      mailTabs: tabs(mailLabels, 'mail').map(function (t, i) { t.icon = mailIcons[i]; return t; }),
+      mailImg: mailImgs[st.mail],
+      works: works,
+      streaks: streaks,
+      phones: phones,
+      whys: whys,
+      mailTitle: mailLabels[st.mail],
+      services: ['تصميم موقع إلكتروني', 'متجر إلكتروني', 'تطبيق جوال', 'بريد إلكتروني', 'سيو وتسويق رقمي', 'دومين و استضافة', 'الدعم الفني'],
+      qPlan1: q('تصميم موقع إلكتروني', 'موقع تعريفي'),
+      qPlan2: q('تصميم موقع إلكتروني', 'موقع شركة كامل'),
+      qPlan3: q('متجر إلكتروني', 'موقع + متجر'),
+      qApp: q('تطبيق جوال'),
+      qMail: q('بريد إلكتروني', mailLabels[st.mail]),
+      qSeo: q('سيو وتسويق رقمي'),
+      qSupport: q('الدعم الفني'),
+      quoteOpen: st.quote,
+      formView: !st.sent,
+      sentView: st.sent,
+      quoteService: st.service,
+      quotePlan: st.planName,
+      hasPlan: !!st.planName,
+      setService: function (e) { self.setState({ service: e.target.value }); },
+      sendQuote: function (e) { e.preventDefault(); self.setState({ sent: true }); },
+      closeQuote: function () { self.setState({ quote: false, sent: false }); },
+      stop: function (e) { e.stopPropagation(); }
+    };
+  }
+}
+</script>
+</body>
+</html>

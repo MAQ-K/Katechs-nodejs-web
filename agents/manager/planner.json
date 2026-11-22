@@ -801,22 +801,167 @@
     },
     "T-045": {
       "title": "Rework the Claude designer's design result (user not satisfied)",
-      "status": "todo",
+      "status": "done",
       "priority": "high",
       "plan": "qs41u8zpugmwngldiz",
       "agent": "claude-designer",
       "due": "2026-11-26",
-      "notes": "2026-11-19: user reviewed the delivery in new-design-system/claude-designer/delivery/ and is not satisfied. Work on it later together: first pin down what is wrong before asking for a new round."
+      "notes": "2026-11-19: user reviewed the delivery in new-design-system/claude-designer/delivery/ and is not satisfied. Work on it later together: first pin down what is wrong before asking for a new round. Replaced 2026-11-22 by T-046 to T-052."
+    },
+    "T-046": {
+      "title": "1 · Analyse the old email page theme",
+      "status": "done",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "/services/emails/. Write it down as a theme: colours, type, spacing, panels, buttons, section patterns. Analysis: new-design-system/email-theme-analysis.md (2026-11-22). 4 questions for the user in §9.",
+      "updated": "2026-11-22T11:53:55.951Z"
+    },
+    "T-047": {
+      "title": "2 · Apply the new background + typography to that theme",
+      "status": "done",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "Ground #F2F2F2; Almarai, weight by level (display light, section titles bold). Shown on a lab page only, not applied to pages. Built 2026-11-22: /lab/email-theme/ (app/pages/lab/email-theme.js) renders the real email components with an Original / New toggle. Ground #F2F2F2, band #E9E9E9, hero H1 300 @56px, section H2 700 @34px. Nothing else changed. 2026-11-22 approved by the user after revision: all headings bold 700, hierarchy by size (hero 54px, section 34px, card 19px). Light / two-tone tried and rejected.",
+      "updated": "2026-11-22T10:55:41.318Z"
+    },
+    "T-048": {
+      "title": "3 · Design system: collect every past system and try-out",
+      "status": "done",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "One inventory: legacy cyan, .ds-*, .ds-new-*, /lab/ pages, docs/design-system/, new-design-system/, the Claude designer delivery, the email theme (T-046/T-047). Where each lives, what it looks like, which pages use it. 2026-11-22: collected 39 items in 7 categories at /lab/ds-inventory/ (app/pages/lab/ds-inventory.js), shown in Planner → Design → Everything collected.",
+      "updated": "2026-11-22T11:54:07.302Z"
+    },
+    "T-049": {
+      "title": "6 · Homepage: finish the design (one page, not separate sections)",
+      "status": "doing",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "/hp-new/ section by section (backgrounds, type, spacing, widths, motion). Bring options; no solution decided yet. 2026-11-22: workspace app/design-pages/ created (README, system.js = shared .eds CSS). Homepage round 1 built from new-design-system/KaTechs Homepage — Final Design Spec.md at /lab/pages/homepage/ (notes: app/design-pages/homepage/NOTES.md)."
+    },
+    "T-050": {
+      "title": "7 · Redesign the new email page",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "/services/emails-new/. Keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme."
+    },
+    "T-051": {
+      "title": "8 · Redesign the new SEO page",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "/seo-new/. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme."
+    },
+    "T-052": {
+      "title": "9 · Redesign the new web services page(s)",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme."
+    },
+    "T-053": {
+      "title": "10 · Designer Brief: list every visual needed, page by page",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "art-director",
+      "due": "",
+      "notes": "Edited photos + device mockups, section by section."
+    },
+    "T-054": {
+      "title": "11 · Designer Brief: what the human designer needs",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "Ask the user: designer's tools, file formats, how files reach us."
+    },
+    "T-055": {
+      "title": "12 · Designer Brief: write it",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "art-director",
+      "due": "",
+      "notes": "docs/designer-brief/BRIEF.md, English. Built from T-053 + T-054 + the design system."
+    },
+    "T-056": {
+      "title": "4 · Design system: edit them and pick the one we follow",
+      "status": "done",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "From the T-048 inventory. The user picks; the email theme + new ground/type is the starting candidate. 2026-11-22: rebuilt /lab/design-system/ (app/pages/lab/design-system.js) — main = email theme + #F2F2F2 + bold-by-size + 6 card fixes; real CSS scoped .eds-*. Old .ds-* page moved to /lab/design-system-old/. Open: Q1 cyan, Q2 button, Q3 icons, confirm shadows. 2026-11-22: user approved — /lab/design-system/ is THE new design system (cyan primary, borderless images, mustard spice, rebuilt CTA). Q3 icons still open.",
+      "updated": "2026-11-22T12:33:23.605Z"
+    },
+    "T-057": {
+      "title": "5 · Design system: make it ours",
+      "status": "done",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "Turn the picked one into THE design system (tokens + components, /lab/new-design-system/), archive the rest. Not applied to pages yet.",
+      "updated": "2026-11-22T12:33:24.549Z"
     }
   },
   "notes": {
     "fg6sjd42fpmwnhodur": {
-      "text": "",
+      "text": "take email page theme ,analysis it ,make it a theme \napply it to all pages  ",
       "color": "yellow",
-      "x": 0.015577459432048682,
-      "y": 0.059482758620689656,
-      "z": 2,
+      "x": 0.008462221095334685,
+      "y": 0.04827586206896552,
+      "z": 31,
       "created": "2026-11-19T11:50:58.083Z"
+    },
+    "3swp6cqvzlmwrnfhw9": {
+      "text": "apply new background and new typography ",
+      "color": "yellow",
+      "x": 0.008550352087194537,
+      "y": 0.36039267108065803,
+      "z": 35,
+      "created": "2026-11-22T09:43:05.817Z"
+    },
+    "e2z00flhj8mwrng5ah": {
+      "text": "take each page alone and finish the design ",
+      "color": "yellow",
+      "x": 0.00041539945936626166,
+      "y": 1,
+      "z": 42,
+      "created": "2026-11-22T09:43:36.137Z"
+    },
+    "arl4irla1fmwrngkxm": {
+      "text": "clean all the design stuff \ncollect them \nedit them \nspecify \napply",
+      "color": "yellow",
+      "x": 0.0015156435162892244,
+      "y": 0.5999672791775018,
+      "z": 40,
+      "created": "2026-11-22T09:43:56.410Z"
+    },
+    "3a6n2nh9qzmwrtg38l": {
+      "text": "Visuals ! ",
+      "color": "yellow",
+      "x": 0.33962981744421905,
+      "y": 0.21670258620689656,
+      "z": 44,
+      "created": "2026-11-22T12:31:31.173Z"
     }
   },
   "agents": {

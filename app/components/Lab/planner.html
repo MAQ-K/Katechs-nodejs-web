@@ -448,8 +448,8 @@ main.wrap { padding-block: 22px 72px; display: grid; gap: 18px; }
   // ---------- DESIGN ----------
   // "New" and "Current" embed the real lab pages, which use the site's own stylesheet, so what shows
   // here is the actual design system and can't drift from the site.
-  const DSUB = [["new", "New design system"], ["current", "Current system"], ["motion", "Motion"], ["components", "Components"], ["lab", "Design lab"], ["rules", "Rules"]];
-  const FRAMES = { new: ["/lab/new-design-system/", "New design system"], current: ["/lab/design-system/", "Current design system"] };
+  const DSUB = [["new", "New design system"], ["emailtheme", "Email theme analysis"], ["inventory", "Everything collected"], ["current", "Design system (rebuilt)"], ["motion", "Motion"], ["components", "Components"], ["lab", "Design lab"], ["rules", "Rules"]];
+  const FRAMES = { new: ["/lab/new-design-system/", "New design system"], emailtheme: ["/lab/email-theme-analysis/", "Email theme analysis"], inventory: ["/lab/ds-inventory/", "Everything collected"], current: ["/lab/design-system/", "Design system (rebuilt)"] };
   const LIBCAT = { motion: ["Motion"], components: ["Sections & components", "Homepage"], lab: ["Design lab"], rules: ["Rules & decisions", "Design system"] };
   const dsub = (sub) => (DSUB.some(([k]) => k === sub) ? sub : "new");
   function vDesign(sub) {
