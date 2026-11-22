@@ -1,7 +1,13 @@
 # Manager memory
 
 ## Where we left off
-_Updated 2026-11-19_
+_Updated 2026-11-22_
+- **Resume here:** homepage (step 6) at `/lab/pages/homepage/`. The user asked to replace the new page's
+  first 100vh (hero + search bar) with the old `/hp-new/` one, and my port was "bad — I told you to EXACTLY
+  replace". Next session: confirm the scope first (most likely the old transparent nav over the video too,
+  identical heights), then copy it 1:1. Details: `app/design-pages/homepage/NOTES.md` R3.
+- When the user says "exactly replace / make it the same", match pixel for pixel (structure, nav,
+  heights), never a restyled port. Ask about the scope if there's any doubt (2026-11-22 correction).
 - Manager created today. Next step: **build the rest of the team together**, one agent at a time.
 - 2026-11-19: app moved to `app/` and verified (all main routes 200 on port 3001). Leftover: an empty
   `Web\Backup\ar` folder held open by an old dev server (node pid 7892 under cmd 7044, started 10:42 from

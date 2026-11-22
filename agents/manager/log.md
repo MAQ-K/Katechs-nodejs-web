@@ -2,6 +2,38 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-11-22
+- New direction for plan L1st, tasks T-046…T-057 in the user's order (no deadlines).
+- Step 1: analysed the old email page theme (revised after the user asked to check how the cards are
+  made). Step 2: ground #F2F2F2 + typography; the bold-by-size version was approved after two rejected
+  tries.
+- Step 3: collected every past design system and try-out (39 items) in Planner → Design → Everything
+  collected.
+- Step 4: rebuilt `/lab/design-system/` with the email theme as the base, plus common components and
+  the user's edits (cyan primary, borderless images, mustard, new CTA). **Approved as THE design
+  system.** Wrote `new-design-system/DESIGN-SYSTEM.md`.
+- Step 6 (homepage):
+  - created the `app/design-pages/` workspace
+  - my rebuild from the spec was rejected; the user's Claude Design export is now the homepage
+  - the Art Director joined (page map, part 1 critique)
+  - first screen swapped for the old one, but the user says "bad — must be an EXACT replacement".
+    Parked.
+- Files:
+  - `app/pages/lab/`: design-system.js (rebuilt), design-system-old.js, ds-inventory.js,
+    email-theme.js, email-theme-analysis.js, new-design-system.js, pages/homepage.js
+  - `app/pages/api/lab/design-pages/[...path].js`
+  - `app/design-pages/**`
+  - `app/components/Lab/planner.html`
+  - `new-design-system/`: DESIGN-SYSTEM.md, email-theme-analysis.md
+  - `agents/manager/`: MEMORY.md, planner.json, log.md
+  - `agents/art-director/NOTES.md`
+- Open:
+  - homepage first screen (exact replacement)
+  - icons and shadows confirmation
+  - step 5 (apply the system to the site)
+  - Designer Brief
+  - old urgent items (T-004, T-037/38, T-039)
+
 ## 2026-11-19
 - Reviewed the project: production build broken (`offers.js`), contact API gaps, knoztech.com domain,
   19,500-line `style.scss`, 17 unused component folders.

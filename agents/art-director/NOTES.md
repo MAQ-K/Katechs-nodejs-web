@@ -71,3 +71,15 @@ Written into `claude-designer/01-design-direction.md` §4 and README. Use these 
 - Existing inspiration images: `docs/homepage/inspirations/`, `docs/design-system/inspirations/`,
   `app/public/images/*inspiration*`
 - Pages with the ready content: `/web-design-new/**`, `/services/emails-new/`, `/seo-new/*`
+
+## 2026-11-22 — Joined the homepage review (part by part, with the owner + Manager)
+- Design under review: `app/design-pages/homepage/Main.dc.html` (Claude Design export the owner chose).
+- Mapped the page (nav, hero `#top`, domain strip `#domain`, sticky subnav, 9 content sections, footer `#about`).
+- Part 1 (nav + hero slider + domain strip) analysed. Main findings: the first screen overflows 900px
+  by about 17px; the stock "data line over keyboard" video is the AI/HUD cliché the owner dislikes and
+  is the same under all 3 slides; the domain field has a looping spinning border; 3 cyan buttons on the
+  first screen. Recommended a light hero on #F2F2F2 with one device mockup per slide (4:3, borderless
+  screen). Waiting for the owner: keep the dark video hero or not.
+- Visuals this part needs (if recommended option): HP-01..03 device mockups, 4:3, 1200×900 delivered.
+  Add to the Designer Brief inventory once the owner picks an option.
+- Screenshots: scratchpad `review/ad-s1.png`, `ad-s2.png`, `ad-phone.png`.
