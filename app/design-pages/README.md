@@ -24,6 +24,7 @@ later).
 | Page | Status | View |
 |---|---|---|
 | Homepage | Round 2: the "KaTechs Homepage Draft" export (`homepage/Main.dc.html`) | `/lab/pages/homepage/` |
-| Email services | not started | |
+| **Homepage (original + changes)** | R1, 2026-11-30: `/hp-new/` exactly + grey backgrounds, raised cards, cyan buttons, mustard marks, plans section | `/lab/pages/homepage-original/` |
+| **Email services (new)** | R1, 2026-11-30: the original `/services/emails-new/` + the design system | `/lab/pages/emails-new/` |
 | SEO | not started | |
 | Web services | not started | |

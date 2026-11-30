@@ -42,7 +42,8 @@ function MyApp({ Component, pageProps }) {
   const pageOwnsScroll =
     router.pathname === "/services" ||
     router.pathname === "/services/old-web-services" ||
-    router.pathname === "/hp-new";
+    router.pathname === "/hp-new" ||
+    router.pathname === "/lab/pages/homepage-original"; // design copy of /hp-new (app/design-pages)
 
   React.useEffect(() => {
     AOS.init();

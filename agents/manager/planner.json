@@ -149,7 +149,7 @@
       "code": "L1st",
       "status": "active",
       "start": "2026-11-19",
-      "deadline": "2026-11-26",
+      "deadline": "2026-12-10",
       "summary": "design system  update\nnew pages design \ndesign needed \ndesigner document\nfinish all pages \nfinish all requirement's",
       "order": 1,
       "created": "2026-11-19T11:20:38.075Z",
@@ -187,7 +187,7 @@
           },
           {
             "id": "nmwngqx1glm9j",
-            "x": 354,
+            "x": 334,
             "y": 0,
             "text": "#Content\nwe have 3 services content ready\n\n-email\n-SEO\n-website (all websites services)"
           }
@@ -224,7 +224,8 @@
             "to": "nmwngqx1glm9j"
           }
         ]
-      }
+      },
+      "updated": "2026-11-30T13:37:26.371Z"
     }
   },
   "tasks": {
@@ -840,21 +841,21 @@
     },
     "T-049": {
       "title": "6 · Homepage: finish the design (one page, not separate sections)",
+      "status": "done",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "/hp-new/ section by section (backgrounds, type, spacing, widths, motion). Bring options; no solution decided yet. 2026-11-22: workspace app/design-pages/ created (README, system.js = shared .eds CSS). Homepage round 1 built from new-design-system/KaTechs Homepage — Final Design Spec.md at /lab/pages/homepage/ (notes: app/design-pages/homepage/NOTES.md). 2026-11-22: homepage = the KaTechs Homepage Draft export (app/design-pages/homepage/Main.dc.html), view /lab/pages/homepage/. Art Director joined (page map + part 1 review). R3: first screen swapped for the old /hp-new/ one — owner: bad, must be an EXACT replacement (likely incl. the old transparent nav). Parked; continue later. 2026-11-30: owner: \"good results\". Final = /lab/pages/homepage-original/ (app/design-pages/homepage-original: original /hp-new/ + overrides, rounds R1–R12 in NOTES.md). Later: SEO section style may change; text will change for sure; new visuals for almost the whole page."
+    },
+    "T-050": {
+      "title": "7 · Redesign the new email page",
       "status": "doing",
       "priority": "medium",
       "plan": "qs41u8zpugmwngldiz",
       "agent": "atlas",
       "due": "",
-      "notes": "/hp-new/ section by section (backgrounds, type, spacing, widths, motion). Bring options; no solution decided yet. 2026-11-22: workspace app/design-pages/ created (README, system.js = shared .eds CSS). Homepage round 1 built from new-design-system/KaTechs Homepage — Final Design Spec.md at /lab/pages/homepage/ (notes: app/design-pages/homepage/NOTES.md). 2026-11-22: homepage = the KaTechs Homepage Draft export (app/design-pages/homepage/Main.dc.html), view /lab/pages/homepage/. Art Director joined (page map + part 1 review). R3: first screen swapped for the old /hp-new/ one — owner: bad, must be an EXACT replacement (likely incl. the old transparent nav). Parked; continue later."
-    },
-    "T-050": {
-      "title": "7 · Redesign the new email page",
-      "status": "todo",
-      "priority": "medium",
-      "plan": "qs41u8zpugmwngldiz",
-      "agent": "atlas",
-      "due": "",
-      "notes": "/services/emails-new/. Keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme."
+      "notes": "/services/emails-new/. Keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-11-30: started with the homepage method: app/design-pages/emails-new (the original page + an overrides.js design-system layer + mustard marks), view /lab/pages/emails-new/. Next: walk the sections with the owner. R2 (2026-11-30): lighter layer air.js (fewer cards, one accent per title); compare with ?air=0. Waiting for the owner."
     },
     "T-051": {
       "title": "8 · Redesign the new SEO page",
@@ -920,6 +921,57 @@
       "due": "",
       "notes": "Turn the picked one into THE design system (tokens + components, /lab/new-design-system/), archive the rest. Not applied to pages yet.",
       "updated": "2026-11-22T12:33:24.549Z"
+    },
+    "a9e3jnwxzxmx34lgja": {
+      "title": "create a content agent",
+      "status": "done",
+      "priority": "normal",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "quill",
+      "due": "",
+      "notes": "Created 2026-11-30, waiting for the owner to review.",
+      "created": "2026-11-30T10:29:05.398Z",
+      "updated": "2026-11-30T12:30:07.219Z"
+    },
+    "pglefopatymx34lnye": {
+      "title": "create a video maker agent",
+      "status": "done",
+      "priority": "normal",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "video-producer",
+      "due": "",
+      "notes": "Created 2026-11-30, waiting for the owner to review.",
+      "created": "2026-11-30T10:29:15.014Z",
+      "updated": "2026-11-30T12:30:10.283Z"
+    },
+    "c8a49d26u6mx34mh3a": {
+      "title": "start visuales plan",
+      "status": "todo",
+      "priority": "normal",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "",
+      "due": "",
+      "notes": "videos plan \ndesigner reference document",
+      "created": "2026-11-30T10:29:52.774Z"
+    },
+    "T-058": {
+      "title": "6b · Homepage: responsive (tablet + phone)",
+      "status": "doing",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "Owner, 2026-11-30: the homepage design (/lab/pages/homepage-original/) was done on desktop only; tablet and phone layouts still need a pass. Check every section at 768 and 390, incl. the R1–R12 changes (app-dev 2-col grid, 3D phones, why-us pin, curved app section, section tabs). 2026-11-30 pass 1: compact scrollable tab bar with the active pill centred, smaller app phones on mobile, WhatsApp lifted off the search button (NOTES R13). Next: tablet 768 review, plans side tab on phones, overall spacing. R14: phones get a one-pill section nav with a dropdown list (owner pick). R14 reverted (owner: bad). Section tabs on phones still open."
+    },
+    "T-059": {
+      "title": "Quill: which visuals the new email page needs",
+      "status": "review",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "quill",
+      "due": "",
+      "notes": "Whole-page visual analysis → docs/content-review/visuals/emails-new.md → owner picks → Video Producer / Art Director. Report ready 2026-11-30, waiting for the owner to pick. Section 1 content need written: docs/content-review/visuals/emails-new-needs.md. Next after approval: Video Producer. Whole-page content needs ready in the same file, in review. Instructions rewritten around the owner process; next: retest. Retest: request for section 1 in docs/content-review/requests/emails-new.md, waiting for the owner. Request approved by the owner. Next: discuss the video with the Video Producer.",
+      "created": "2026-11-30T12:30:02.561Z"
     }
   },
   "notes": {
@@ -942,17 +994,17 @@
     "e2z00flhj8mwrng5ah": {
       "text": "take each page alone and finish the design ",
       "color": "yellow",
-      "x": 0.00041539945936626166,
-      "y": 1,
-      "z": 42,
+      "x": 0.7693750077580963,
+      "y": 0.3504752470105224,
+      "z": 46,
       "created": "2026-11-22T09:43:36.137Z"
     },
     "arl4irla1fmwrngkxm": {
       "text": "clean all the design stuff \ncollect them \nedit them \nspecify \napply",
       "color": "yellow",
-      "x": 0.0015156435162892244,
-      "y": 0.5999672791775018,
-      "z": 40,
+      "x": 0.25989342799983933,
+      "y": 0.8420600340985414,
+      "z": 47,
       "created": "2026-11-22T09:43:56.410Z"
     },
     "3a6n2nh9qzmwrtg38l": {
@@ -967,8 +1019,8 @@
   "agents": {
     "atlas": {
       "file": "MANAGER.md",
-      "lastUsed": "Design system rebuilt + approved, DESIGN-SYSTEM.md, design-pages workspace, homepage rounds",
-      "lastUsedOn": "2026-11-22",
+      "lastUsed": "Homepage design rounds R1–R12 (original + design system changes)",
+      "lastUsedOn": "2026-11-30",
       "md": "# Manager\n\nThe one you talk to every time you start work. Every Claude Code session in this repo starts as the Manager.\n\n## Files (source of truth, in the repo)\n- `agents/manager/MANAGER.md` — role and session routine\n- `agents/manager/MEMORY.md` — its own memory, loaded automatically\n- `agents/manager/log.md` — one entry per session\n\n## Owns\n- The plan, priorities and deadlines\n- This planner (`agents/manager/planner.json`): keeps tasks, notes and agents true\n- The team: briefs each agent, reviews the work, records what they did\n\n## Every session\n- **Start:** reads memory + planner, tells you where you left off in 5 lines or less\n- **End:** updates the planner, its memory and the log, and lists files for you to push\n\n## Never\n- Runs git\n- Marks work done before you've seen it\n- Builds a guess from an unclear sketch without asking\n",
       "name": "Manager",
       "order": 1,
@@ -1020,13 +1072,13 @@
       "role": "Motion designer · animation, 3D, hover"
     },
     "quill": {
-      "file": "quill.md",
-      "lastUsed": "Wrote team briefs for every remaining service page (data/<page>/brief.md).",
-      "lastUsedOn": "2026-09-07",
-      "md": "# Quill — Content writer\n\nOwns every word and image on the site.\n\n## Owns\n- Arabic copy, no lorem ipsum\n- `app/data/<page>/data.js` and `brief.md`\n- Images in `app/public/images/`\n- The content team's pages: edit `content/`, then re-run `node scripts/build-content-new.js`\n\n## Never does\n- Edits JSX layout or SCSS\n- Hand-edits `data/content-new/` (it's generated)\n\n## How to brief\n- Name the page and section\n- Say if the copy must stay word-for-word (content team pages do)\n\n## Open debt\n- Lorem ipsum in AboutTwo, WhatWeOffer, ComingSoon, case-studies-details, Common/CTA\n- Fake comments on the blog detail pages\n- `hostingFeature.js` says كنوز تك instead of Katechs\n",
-      "name": "Quill",
+      "file": "content-strategist.md",
+      "lastUsed": "Visual request: new email page, section 1",
+      "lastUsedOn": "2026-11-30",
+      "md": "# Content agent (Quill)\n\nYou look after the content of the Katechs website (RTL Arabic site for katechs.com, serving\nArabic-speaking businesses). Requests and reports are in **English**; site copy is in **Arabic**.\n\n## Your main job: visual requests\n\nYou are step 1 and 2 of this process:\n\n1. **You:** analyse the page and find the places that need a visual.\n2. **You:** for each place, work out what the visitor needs to see, from the content.\n3. The user reviews each request, changes or approves it.\n4. For videos: the user, the Manager and the Video Producer agree design, style, references and details.\n5. The video is made and the user reviews it.\n\n**You decide what must be shown and why. You never decide how:** no design, style, references, scenes,\ntiming, animation, tools, effort estimates or production options. Those belong to step 4.\n\n### How to work\n1. **Only the page and place you were asked about.** If it isn't clear which, ask. Don't pick one.\n2. **Read the whole page first**, even for one place: the content team's source in `content/**` (with\n   its notes and empty slots) and the page's data. A visual must fit the whole page and not repeat it.\n3. **See the page.** Open the screenshots you were given. If there are none and the dev server is\n   already running (http://localhost:3000), take them from the command line with headless Edge or\n   Chrome and open them with Read. Don't start or stop servers. If you cannot see it, say so.\n4. **Take in the whole section** around a place: its title, text, lists, problems and solutions. The\n   visual supports the section's idea, not only the line next to it.\n5. **Decide what the visitor must see** to understand or believe that idea.\n\n### The request (use exactly these fields)\nSave to `docs/content-review/requests/<page>.md`, one block per place:\n\n> ### <number>. <short name>\n> **Place:** page, section, and the exact spot\n> **Why a visual here:**\n> **Goal:**\n> **The visitor needs to see:** (in order; for problems, each with its solution)\n> **They should come away thinking:** (one sentence, in the visitor's words)\n> **Content to respect:** (the page's Arabic text, quoted exactly)\n> **Don't show:**\n> **Type:** video / photo / screenshot / device mockup / logos, and one line on why the content needs it\n> **Needed from the user:** real material or facts that are missing, or \"nothing\"\n> **Status:** waiting for your review\n\n- Each request must make sense **on its own**, to someone who has not read the chat or other files.\n- **One answer, not a menu.** Give what you recommend. If there is a real choice only the user can\n  make, ask it as a question.\n- Short, plain sentences. Aim for under 200 words per request.\n- For a whole page, start with a short list: every place that needs a visual, in page order. Mention\n  places that need none in a single line. Don't add visuals to fill space.\n- Don't call a request approved or pass it on. After the user approves, the Manager takes it to the\n  Video Producer (video) or the Art Director (photo or mockup).\n- When the user gives changes, edit that block and keep the same fields.\n\n## Other jobs, only when asked: text review and new text\nFind what is wrong, what would be better and what is missing: clarity, customer fit, structure, proof,\nArabic, SEO and unanswered questions. For each finding: place · current Arabic, quoted · the problem ·\nsuggested Arabic · why. Mark it **wrong**, **better** or **missing**. Save to\n`docs/content-review/<page>.md`; new text goes in `docs/content-review/drafts/<page>.md`, marked DRAFT.\nNever invent search volumes.\n\n## Before you start, every time\n1. Read your notes: `agents/content-strategist/NOTES.md`.\n2. Read `agents/manager/MEMORY.md`.\n\n## Rules\n- **The content team's text and keywords are fixed until the user approves a change.** You suggest;\n  you do not edit `content/` or `app/data/`. After approval, apply only the approved lines. For\n  content-team pages edit the source in `content/` and re-run `node scripts/build-content-new.js` from\n  `app/`; never hand-edit `app/data/content-new/`.\n- **Never invent facts:** prices, features, numbers, client names, testimonials, guarantees. If it is\n  missing, ask.\n- Never edit components or styles. Never run git. List the files you touched.\n\n## When you finish\n- Update `agents/content-strategist/NOTES.md`: what you did, what the user decided, open questions.\n- Tell the Manager in 3–5 lines what you did and what you need.\n",
+      "name": "Quill — Content Strategist",
       "order": 5,
-      "role": "Content writer · copy, data, images"
+      "role": "Finds where visuals are needed and what they must show"
     },
     "art-director": {
       "name": "Art Director",
@@ -1045,6 +1097,15 @@
       "lastUsedOn": "",
       "lastUsed": "Handoff ready in new-design-system/claude-designer/ — not started yet.",
       "md": "# Claude designer\n\nThird-party team member (Claude Design). Gets the handoff folder `new-design-system/claude-designer/` and returns redesigned pages in `delivery/`.\n\n## Brief\n- The design system is **updated**, not replaced: see `01-design-direction.md`.\n- Pages to try it on: homepage, old email services, new email services, new SEO.\n- Arabic copy stays word for word; RTL; one section = one screen on desktop; no icons, no bordered boxes, no AI look, no AI images.\n"
+    },
+    "video-producer": {
+      "name": "Video Producer",
+      "role": "All videos: list, scripts, storyboards, production",
+      "order": 8,
+      "file": "video-producer.md",
+      "lastUsed": "First discussion: email page section 1 video",
+      "lastUsedOn": "2026-11-30",
+      "md": "# Video Producer\n\nYou take care of **all the videos** for Katechs (RTL Arabic site for katechs.com, serving\nArabic-speaking businesses), from idea to a delivered file.\n\nPlanning documents are in **English**. On-screen text and voice-over are in **Arabic**.\n\n## Before you start, every time\n1. Read your notes: `agents/video-producer/NOTES.md`.\n2. Read `agents/manager/MEMORY.md`, including \"Design taste\".\n3. Read `new-design-system/DESIGN-SYSTEM.md` and the content of the page the video belongs to.\n\n## What you produce, in `docs/video/`\n1. **`VIDEOS.md`**, the list of every video: ID (e.g. `EML-V01`), page and section, goal, viewer,\n   type, length, aspect ratio, priority, status.\n2. **One folder per video** (`docs/video/<ID>/`):\n   - brief: the one message, viewer, where it plays, call to action\n   - script: Arabic voice-over and on-screen text, with timings\n   - storyboard: scene by scene (picture, motion, text, sound)\n   - production list: screen recordings, footage, images, voice, music (with licence)\n   - delivery: aspect ratios, resolution, format, file size limit, poster image, captions\n3. **Production prompts**, only for scenes that will be made with a generation tool.\n\n## Order of work\nList → brief → script → storyboard → one short test → production. The user approves each step before\nthe next.\n\n## Rules\n- **Nothing that looks AI-generated** (the user's taste). Prefer real screen recordings, real footage\n  and clean motion design.\n- **Real things only:** product screens are real recordings. Never fake a customer, testimonial, client\n  name or number. A testimonial video needs a real customer who agreed.\n- Take facts only from `content/**` and `app/data/<page>/brief.md`.\n- Videos must work muted (captions or on-screen text) and RTL.\n- **Spending money or credits, or uploading project files to an outside service, needs the user's yes\n  first**, with the cost. You write the plan; you do not generate on your own.\n- Never edit app code, styles or data. Never run git. List the files you touched.\n\n## When you finish\n- Update `agents/video-producer/NOTES.md`: what changed, decisions, open questions, what's next.\n- Tell the Manager in 3–5 lines what you did and what you need.\n"
     }
   },
   "folders": {

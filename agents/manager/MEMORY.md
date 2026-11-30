@@ -1,11 +1,21 @@
 # Manager memory
 
 ## Where we left off
-_Updated 2026-11-22_
-- **Resume here:** homepage (step 6) at `/lab/pages/homepage/`. The user asked to replace the new page's
-  first 100vh (hero + search bar) with the old `/hp-new/` one, and my port was "bad — I told you to EXACTLY
-  replace". Next session: confirm the scope first (most likely the old transparent nav over the video too,
-  identical heights), then copy it 1:1. Details: `app/design-pages/homepage/NOTES.md` R3.
+_Updated 2026-11-30_
+- **2026-11-30 later: testing the visual process.** New email page, section 1: Quill's request is approved
+  (`docs/content-review/requests/emails-new.md`). Now discussing the video with the Video Producer
+  (`docs/video/EML-V01/brief.md`, DRAFT). Waiting for the owner on: style, silent, production route,
+  references; what happens to mail when an employee leaves. It is a TEST: no planner task for the video.
+  The email page `air.js` lighter layer (`?air=0` compares) is not yet confirmed by the owner.
+  `docs/content-review/visuals/` = old rejected trials.
+- **2026-11-30: homepage design DONE (owner: "good results")** — `/lab/pages/homepage-original/`
+  (`app/design-pages/homepage-original/`: the original `/hp-new/` components + `overrides.js`, `marks.js`,
+  `phones3d.js`, forks in `sections/`; rounds R1–R12 in its NOTES.md). The draft-based `design-pages/homepage/`
+  (Main.dc.html) is abandoned. **Keep in mind:** the SEO/marketing section style may change; the TEXT will
+  change for sure; NEW VISUALS are coming for almost the whole page (Designer Brief); **RESPONSIVE still
+  needs a pass** (designed on desktop only — planner T-058).
+- **Next up in plan L1st:** step 7–9 redesign the new email / SEO / web services pages, and the Designer Brief
+  (steps 10–12). Ask the owner which first.
 - When the user says "exactly replace / make it the same", match pixel for pixel (structure, nav,
   heights), never a restyled port. Ask about the scope if there's any doubt (2026-11-22 correction).
 - Manager created today. Next step: **build the rest of the team together**, one agent at a time.
@@ -111,5 +121,12 @@ _Updated 2026-11-22_
 - **Art Director** (`.claude/agents/art-director.md`, notes in `agents/art-director/NOTES.md`) —
   created 2026-11-19. Writes the Designer Brief (`docs/designer-brief/BRIEF.md`) for the human designer:
   edited photos + device mockups, English, many visuals. Brief not started yet.
+- **Content Strategist (Quill)** (`.claude/agents/content-strategist.md`) and **Video Producer**
+  (`.claude/agents/video-producer.md`), created 2026-11-30; notes in `agents/<name>/NOTES.md`. Quill
+  suggests text changes and applies only approved ones. The Video Producer asks before spending credits.
+- **Visual process (owner, 2026-11-30):** Quill finds the places needing a visual and what the visitor must
+  see (one request each, never how) → owner reviews → for video: owner + Manager + Video Producer agree
+  design/style/details → video made → owner reviews. How the video file gets produced is still open.
+- The owner wants short answers, and agents run only when they give a task (2026-11-30 corrections).
 - Before the Art Director, only the Manager existed. The planner's Agents tab lists the planned roles (Prism, Forge,
   Pulse, Quill, Beacon, Lens). Each becomes real when the user and the Manager build it together.

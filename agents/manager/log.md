@@ -2,6 +2,15 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-11-30
+- Email page: design copy `app/design-pages/emails-new`, plus a lighter layer `air.js` (not confirmed).
+- Created two agents: Content agent (Quill) and Video Producer. Quill rewritten around the owner's
+  visual process.
+- Test: section 1 visual request approved; video discussion opened.
+- Owner corrections: short answers; run agents only on a task they give; no planner task for tests.
+- Owner asked the Manager to push to git (one-off; the no-git rule stays).
+- Open: video style/route/references, homepage responsive (T-058), email page sections.
+
 ## 2026-11-22
 - New direction for plan L1st, tasks T-046…T-057 in the user's order (no deadlines).
 - Step 1: analysed the old email page theme (revised after the user asked to check how the cards are

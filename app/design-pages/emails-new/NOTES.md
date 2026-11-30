@@ -1,0 +1,31 @@
+# New email page: design notes
+
+**What this is:** the new email page `/services/emails-new/`, the content team's text and markup,
+**exactly**, with the design system on top. View it at `http://localhost:3000/lab/pages/emails-new/`
+(dev only).
+
+## How it's built
+- `index.js` renders the **original** `ContentPage` with the team's data
+  (`data/content-new/emails`) and the original emails theme. Nothing in them is edited.
+- `overrides.js` holds the design-system CSS, scoped under `.epo`.
+- `../marks.js` is the shared mustard highlight; the key words are listed in `index.js`.
+
+## Changes (same set as the homepage)
+1. **Grey / light-grey backgrounds**, alternating:
+   - `#F2F2F2`: s0, plans, s4, s6
+   - `#E9E9E9`: s1, s3, s5, the quote form
+
+   The hero keeps its photo, and the tab bar is grey-tinted with no border line.
+2. **Raised white cards**, no borders. The popular plan keeps a 2px cyan ring, drawn as a shadow. The
+   bordered boxes inside the feature cards become grey wells. Form fields are pressed in, with no
+   border, and get a navy focus ring.
+3. **Cyan buttons with navy text**, and the active tab is cyan. The hero's outline button
+   "تحدث معنا على واتساب" stays outlined.
+4. **Mustard highlight** under the key words of the 7 section titles.
+
+## Rounds
+- **R1, 2026-11-30:** built. Full-page screenshots were compared with the original: same structure,
+  the changes only.
+- **R2, 2026-11-30:** the page felt full (owner: "try, but no heavy change"). `air.js`: the 3 problems, 4 steps
+  and FAQ are open items with thin dividers; no cyan bar or small label above titles (text stays in the
+  markup); a little more room under intros. Compare with `/lab/pages/emails-new/?air=0`. Waiting for the owner.
