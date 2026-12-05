@@ -1,0 +1,67 @@
+/* Shared wireframe style: greyscale, layout only. Used by every page in wireframes/. */
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=swap');
+
+:root{
+  --ground:#F2F2F2; --panel:#FFFFFF; --ink:#1E1E1E; --ink2:#5E5E5E; --ink3:#9A9A9A;
+  --ph:#DCDCDC; --ph2:#CFCFCF; --line:#D6D6D6; --note:#2B2B2B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Almarai',Tahoma,sans-serif;background:var(--ground);color:var(--ink);font-size:16px;line-height:1.7}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;position:relative}
+
+/* type: bold everywhere, hierarchy by size (design system) */
+h1{font-size:54px;line-height:1.25;font-weight:700}
+h2{font-size:34px;line-height:1.35;font-weight:700}
+h3{font-size:19px;line-height:1.45;font-weight:700}
+.lead{font-size:18px;color:var(--ink2);margin-top:14px}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--ink2);margin-bottom:10px}
+.small{font-size:14px;color:var(--ink2)}
+.center{text-align:center}
+.muted{color:var(--ink2)}
+
+/* blocks */
+.sec{padding:96px 0;position:relative}
+.sec.alt{background:#E9E9E9}
+.panel{background:var(--panel);border-radius:8px;padding:28px}
+.ph{background:var(--ph);border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;
+    color:var(--ink2);font-size:14px;padding:16px;position:relative;
+    background-image:linear-gradient(to top left,transparent calc(50% - 1px),var(--ph2) 50%,transparent calc(50% + 1px)),
+                     linear-gradient(to top right,transparent calc(50% - 1px),var(--ph2) 50%,transparent calc(50% + 1px))}
+.ph span{background:var(--ph);padding:4px 10px;border-radius:4px;position:relative}
+.ph.play::after{content:"▶";position:absolute;width:64px;height:64px;border-radius:50%;background:#fff;display:flex;
+    align-items:center;justify-content:center;font-size:20px;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;
+     font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--ink)}
+.btn.pri{background:var(--ink);color:#fff}
+.btn.sec2{background:transparent;color:var(--ink)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)} .g5{grid-template-columns:repeat(5,1fr)}
+
+/* page chrome */
+.top{background:#fff;height:72px;display:flex;align-items:center;position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;width:100%}
+.logo{font-weight:700;letter-spacing:1px}
+.nav{display:flex;gap:22px;font-size:14px;color:var(--ink2)} .nav b{color:var(--ink)}
+footer{background:#2A2A2A;color:#cfcfcf;padding:56px 0 24px;font-size:14px}
+footer h4{color:#fff;margin-bottom:10px;font-size:15px} footer li{list-style:none;margin:4px 0}
+footer .copy{border-top:1px solid #444;margin-top:32px;padding-top:16px;grid-column:1/-1}
+.wa{position:fixed;bottom:24px;left:24px;width:56px;height:56px;border-radius:50%;background:#bdbdbd;z-index:30;
+    display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+
+/* annotations (toggle) */
+.ann{position:absolute;top:18px;left:18px;max-width:300px;background:var(--note);color:#fff;font-size:12.5px;line-height:1.55;
+     padding:10px 12px;border-radius:6px;direction:ltr;text-align:left;font-family:Segoe UI,Arial,sans-serif;z-index:10}
+.ann b{display:block;font-size:13px;margin-bottom:2px;color:#ffd36a}
+body.no-ann .ann{display:none}
+.ann-toggle{position:fixed;bottom:24px;right:24px;z-index:40;background:var(--note);color:#fff;border:0;border-radius:999px;
+            padding:12px 18px;font:600 13px Segoe UI,Arial,sans-serif;cursor:pointer}
+.ver{position:fixed;top:84px;right:16px;z-index:40;background:#ffd36a;color:#000;font:700 12px Segoe UI,Arial,sans-serif;
+     padding:6px 10px;border-radius:4px;direction:ltr}
+
+@media (max-width:900px){
+  h1{font-size:34px} h2{font-size:26px} .sec{padding:64px 0}
+  .g2,.g3,.g4,.g5{grid-template-columns:1fr} .nav{display:none} .ann{position:static;margin:0 0 16px;max-width:none}
+}

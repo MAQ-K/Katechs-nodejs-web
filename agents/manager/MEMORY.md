@@ -1,7 +1,14 @@
 # Manager memory
 
 ## Where we left off
-_Updated 2026-11-30_
+_Updated 2026-12-05_
+- **REMIND THE OWNER AT THE START OF THE NEXT SESSION (owner asked, 2026-12-05):** use the **wireframe
+  method** (see "How we work") for the other pages, and tell them we already did the SEO page with it.
+- **2026-12-05: SEO page R1 + R2 done with the wireframe method (owner: "good result").** Content =
+  quote V2. Wireframes `new-design-system/wireframes/seo/`; page `app/design-pages/seo/`, view
+  `/lab/pages/seo/`. Next: finish the other pages' designs with the same method (email T-050, web
+  services T-052), and continue the SEO page (open items in its NOTES.md: hero visual, missing case /
+  testimonial / screenshot material, form endpoint, phones review).
 - **2026-11-30 later: testing the visual process.** New email page, section 1: Quill's request is approved
   (`docs/content-review/requests/emails-new.md`). Now discussing the video with the Video Producer
   (`docs/video/EML-V01/brief.md`, DRAFT). Waiting for the owner on: style, silent, production route,
@@ -79,6 +86,15 @@ _Updated 2026-11-30_
   part of plan L1st.
 
 ## How we work
+- **Wireframe method for page redesigns (owner approved 2026-12-05, "we will use this method again"):**
+  1. Owner names the content reference (e.g. SEO quote V2).
+  2. Greyscale wireframes in `new-design-system/wireframes/<page>/`: `01-current.html` (today's layout)
+     + `02-proposal.html` (new layout). Same text word for word, same section order and headings;
+     verify text by script against the content source. English notes per section, toggleable.
+  3. Owner picks → build fully on the design system in `app/design-pages/<page>/` (`data.js` text,
+     one file per section, `styles.js` scoped), view `/lab/pages/<page>/`.
+  4. Round 2: interactions + drawn visuals (no invented copy, no fake numbers, no icons, reduced motion).
+  5. Check by screenshots at 1440 and 390 + text script; log rounds in the page's NOTES.md.
 - **Think with the user, don't jump to execution** (2026-11-19, user correction). When they share a plan
   or a problem, help figure out the solution: ask, lay out options and trade-offs, point out gaps. Don't
   answer with a schedule or start building unless they ask for that.

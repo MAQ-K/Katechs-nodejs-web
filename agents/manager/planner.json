@@ -157,14 +157,14 @@
         "nodes": [
           {
             "id": "nmwnglfdvupb9",
-            "x": 36,
+            "x": 28,
             "y": 6,
             "text": "#what need to be done\n\ndesign system  update\nnew pages design \ndesigns needed \ndesigner document\nfinish all pages \nfinish all requirement's"
           },
           {
             "id": "nmwngnclngg3o",
-            "x": 580,
-            "y": 77,
+            "x": 388,
+            "y": 191,
             "text": "#design system\n\nwe gonna recreate the design system\nwe have a white problem ,the white color very annoying to the eye we need a solution\nthe design direction\ni don't like boxes and borders\ni don't like icons\ni don't AI slops"
           },
           {
@@ -181,13 +181,13 @@
           },
           {
             "id": "nmwngq71p5vrj",
-            "x": 171,
-            "y": 268,
+            "x": 191,
+            "y": 267,
             "text": "designer document"
           },
           {
             "id": "nmwngqx1glm9j",
-            "x": 334,
+            "x": 387,
             "y": 0,
             "text": "#Content\nwe have 3 services content ready\n\n-email\n-SEO\n-website (all websites services)"
           }
@@ -859,12 +859,13 @@
     },
     "T-051": {
       "title": "8 · Redesign the new SEO page",
-      "status": "todo",
+      "status": "review",
+      "updated": "2026-12-05T10:00:00.000Z",
       "priority": "medium",
       "plan": "qs41u8zpugmwngldiz",
       "agent": "atlas",
       "due": "",
-      "notes": "/seo-new/. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme."
+      "notes": "/seo-new/. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-12-05: owner picked quote V2 as the content reference. Layout first, as wireframes: new-design-system/wireframes/seo/ (01-current = today's layout, 02-proposal = new layout, same text + order; NOTES.md has 3 open questions). Waiting for the owner. Owner liked the proposal → R1 built on the design system: app/design-pages/seo, view /lab/pages/seo/ (NOTES.md there). R2: interactions + drawn visuals (hero search illustration, SEO-vs-ads lines, scroll timeline, slider hint, reveal, progress bar). Waiting for the owner's review."
     },
     "T-052": {
       "title": "9 · Redesign the new web services page(s)",
@@ -978,17 +979,17 @@
     "fg6sjd42fpmwnhodur": {
       "text": "take email page theme ,analysis it ,make it a theme \napply it to all pages  ",
       "color": "yellow",
-      "x": 0.008462221095334685,
-      "y": 0.04827586206896552,
-      "z": 31,
+      "x": 0.022661004056795133,
+      "y": 0.05862068965517241,
+      "z": 52,
       "created": "2026-11-19T11:50:58.083Z"
     },
     "3swp6cqvzlmwrnfhw9": {
       "text": "apply new background and new typography ",
       "color": "yellow",
-      "x": 0.008550352087194537,
-      "y": 0.36039267108065803,
-      "z": 35,
+      "x": 0.018051722539228345,
+      "y": 0.4706835579051243,
+      "z": 55,
       "created": "2026-11-22T09:43:05.817Z"
     },
     "e2z00flhj8mwrng5ah": {
@@ -1002,25 +1003,25 @@
     "arl4irla1fmwrngkxm": {
       "text": "clean all the design stuff \ncollect them \nedit them \nspecify \napply",
       "color": "yellow",
-      "x": 0.25989342799983933,
-      "y": 0.8420600340985414,
-      "z": 47,
+      "x": 0.3176381760333008,
+      "y": 0.9427437270738974,
+      "z": 58,
       "created": "2026-11-22T09:43:56.410Z"
     },
     "3a6n2nh9qzmwrtg38l": {
       "text": "Visuals ! ",
       "color": "yellow",
-      "x": 0.33962981744421905,
-      "y": 0.21670258620689656,
-      "z": 44,
+      "x": 0.2726926977687627,
+      "y": 0.17877155172413794,
+      "z": 56,
       "created": "2026-11-22T12:31:31.173Z"
     }
   },
   "agents": {
     "atlas": {
       "file": "MANAGER.md",
-      "lastUsed": "Homepage design rounds R1–R12 (original + design system changes)",
-      "lastUsedOn": "2026-11-30",
+      "lastUsed": "SEO page: wireframes + design-system build R1–R2 (wireframe method)",
+      "lastUsedOn": "2026-12-05",
       "md": "# Manager\n\nThe one you talk to every time you start work. Every Claude Code session in this repo starts as the Manager.\n\n## Files (source of truth, in the repo)\n- `agents/manager/MANAGER.md` — role and session routine\n- `agents/manager/MEMORY.md` — its own memory, loaded automatically\n- `agents/manager/log.md` — one entry per session\n\n## Owns\n- The plan, priorities and deadlines\n- This planner (`agents/manager/planner.json`): keeps tasks, notes and agents true\n- The team: briefs each agent, reviews the work, records what they did\n\n## Every session\n- **Start:** reads memory + planner, tells you where you left off in 5 lines or less\n- **End:** updates the planner, its memory and the log, and lists files for you to push\n\n## Never\n- Runs git\n- Marks work done before you've seen it\n- Builds a guess from an unclear sketch without asking\n",
       "name": "Manager",
       "order": 1,

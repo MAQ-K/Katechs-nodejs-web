@@ -2,6 +2,17 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-12-05
+- Confirmed this machine was up to date with GitHub; listed the working and next page links.
+- SEO page with the new **wireframe method**: content reference = quote V2. Wireframes (current +
+  proposal) in `new-design-system/wireframes/`; owner liked the proposal → built `app/design-pages/seo/`
+  (R1), then interactions + drawn visuals (R2). Owner: "good result", use this method again.
+- Owner asked the Manager to push to git (one-off again; the no-git rule stays).
+- Files: `new-design-system/wireframes/**`, `app/design-pages/seo/**`, `app/pages/lab/pages/seo.js`,
+  `app/design-pages/README.md`, `agents/manager/{MEMORY.md,log.md,planner.json}`.
+- Open: other pages with the method (email T-050, web services T-052); SEO open items (hero visual,
+  missing material, form endpoint); homepage responsive T-058.
+
 ## 2026-11-30
 - Email page: design copy `app/design-pages/emails-new`, plus a lighter layer `air.js` (not confirmed).
 - Created two agents: Content agent (Quill) and Video Producer. Quill rewritten around the owner's

@@ -26,5 +26,5 @@ later).
 | Homepage | Round 2: the "KaTechs Homepage Draft" export (`homepage/Main.dc.html`) | `/lab/pages/homepage/` |
 | **Homepage (original + changes)** | R1, 2026-11-30: `/hp-new/` exactly + grey backgrounds, raised cards, cyan buttons, mustard marks, plans section | `/lab/pages/homepage-original/` |
 | **Email services (new)** | R1, 2026-11-30: the original `/services/emails-new/` + the design system | `/lab/pages/emails-new/` |
-| SEO | not started | |
+| **SEO** | R1, 2026-12-05: quote V2 content on the wireframe layout (`new-design-system/wireframes/seo/`), built fresh on the design system | `/lab/pages/seo/` |
 | Web services | not started | |
