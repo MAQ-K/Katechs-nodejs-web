@@ -5,10 +5,10 @@ import { Size, Panel } from "./Draw";
 
 // S5 packages: one currency (ج.م). 3 fixed-price plans side by side, Plus raised with the badge; each draws its
 // size (one page / a stack / a stack with products). The 4th plan (price on request) = a wide strip with a panel.
-export default function Packages({ data = packages, band = true }) {
+export default function Packages({ data = packages, band = true, pattern = "pat pat-cross" }) {
   const p = data;
   return (
-    <section id="packages" className={"hub-sec cw-packages" + (band ? " band" : "")}>
+    <section id="packages" className={"hub-sec cw-packages " + pattern + (band ? " band" : "")}>
       <div className="hub-wrap">
         <div className="hub-head center">
           <span className="eds-eyebrow">{p.eyebrow}</span>

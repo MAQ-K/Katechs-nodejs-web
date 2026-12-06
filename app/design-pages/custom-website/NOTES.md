@@ -40,3 +40,12 @@ Checked: text script (all 192 data strings render), screenshots 1440×900 per se
   [المتوسط] / [العدد] rating, the Google profile link, the 2 blog links (/blog/[رابط المقال]).
 - The form needs an endpoint (same as the SEO form). Owner to confirm the draft labels.
 - Visuals needed: `docs/visuals/NEEDED.md` → "Custom website".
+
+## R2 · 2026-12-06 (owner edits)
+- Backgrounds were too plain (both pages): `pat-bold` on `<main>` draws the patterns stronger (`../patterns.js`), and
+  more sections carry one: S2 dots, S3 grid, S4 navy dashed, S5 plus marks, S6 dots, S7 plus marks, S9 squares.
+  The carousel, FAQ and quote stay plain.
+- Example chips (S3): rectangles (8px corners) instead of pills.
+- S4: the slot grid is replaced by a drawn booking app (navy window bar, client list, a week of appointments; a new
+  cyan appointment drops in on view).
+- S6 standards: each one is a tile with a light simple border.

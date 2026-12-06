@@ -47,7 +47,7 @@ export default function WordpressDesign() {
       <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + WP_CSS }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds hub cw wp" dir="rtl">
+      <main className="eds hub cw wp pat-bold" dir="rtl">
         <Hero data={hero} />
         <ServiceSubNav sections="main.cw > section" eyebrow=".eds-eyebrow" />
         <Reasons />

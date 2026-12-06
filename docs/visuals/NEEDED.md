@@ -35,6 +35,30 @@ Status: `needed` · `requested` (brief written) · `in work` · `delivered` · `
 | C7 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link (from the owner) | needed |
 | C8 | أعمالنا | Already real: the project carousel | — | — | placed |
 
+## WordPress — `/lab/pages/wordpress/` (design done 2026-12-06, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| W1 | لماذا ووردبريس | The real Arabic WordPress dashboard of a client site: adding a page takes a minute, no technical skill | Drawn control panel, a new page slides in | Screenshot or short screen recording | needed |
+| W2 | ماذا نبني لك | Three real WordPress projects: a company site with a blog, a news site, a WooCommerce store | 3 drawn pages | 3 screenshots of real projects | needed |
+| W3 | الباقات — الاحترافية | One site in Arabic and English side by side | Two drawn pages | Screenshot pair of a real bilingual site | needed |
+| W4 | معاييرنا | Few, trusted plugins (a clean plugin list) | Drawn plugin switches | Keep drawn, or a real plugins screen | needed (owner: keep drawn?) |
+| W5 | طريقة العمل — step 4 | Training the client on the control panel | Drawn panel + cursor | Keep drawn, or a photo of a training session | needed (owner: keep drawn?) |
+| W6 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
+| W7 | أعمالنا | Already real: the project carousel | — | — | placed |
+
+## Custom online store — `/lab/pages/online-store/` (design done 2026-12-06, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| O1 | قبل أن تختار | Three ways to sell: our own store / a store on Salla / a WordPress store | 3 small drawn stores | Keep drawn, or 3 real store screenshots | needed (owner: keep drawn?) |
+| O2 | ماذا نبني لك — station 1 | A real store front we built: a product page that leads to buying | Drawn product page + buy button | Screenshot of a real project (desktop or phone) | needed |
+| O3 | ماذا نبني لك — station 2 | The store's admin panel: a new order arriving in the orders list | Drawn orders list | Screenshot or short screen recording of a real admin | needed |
+| O4 | ماذا نبني لك — station 3 | The store linked to payment, shipping and stock | Drawn links around the store | Keep drawn, or a diagram with real gateway / courier logos | needed (owner: keep drawn? logos allowed?) |
+| O5 | معاييرنا | A short checkout: few fields, one pay button, no forced sign-up | Drawn phone checkout | Screenshot of a real checkout on a phone | needed |
+| O6 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
+| O7 | أعمالنا | Already real: the project carousel (store projects to be added) | — | — | placed |
+
 ## SEO — `/lab/pages/seo/` (design done 2026-12-05)
 
 | # | Section | The visual must express | Now (stand-in) | Kind | Status |

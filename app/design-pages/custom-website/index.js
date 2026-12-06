@@ -47,7 +47,7 @@ export default function CustomWebsiteDesign() {
       <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds hub cw" dir="rtl">
+      <main className="eds hub cw pat-bold" dir="rtl">
         <Hero />
         <ServiceSubNav sections="main.cw > section" eyebrow=".eds-eyebrow" />
         <Compare />

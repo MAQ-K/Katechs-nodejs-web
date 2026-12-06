@@ -19,13 +19,21 @@ export function useReveal(rootSel, targets) {
       { rootMargin: "0px 0px -12% 0px" }
     );
     els.forEach((el) => {
-      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      // Already on screen: show it. (Also clears a "seo-rv" left by an earlier run of this effect — a hot reload
+      // or React's double effect in dev — which otherwise kept that element hidden for good.)
+      if (el.getBoundingClientRect().top < window.innerHeight) {
+        if (el.classList.contains("seo-rv")) el.classList.add("seo-in");
+        return;
+      }
       const sibs = Array.from(el.parentElement.children).filter((c) => c.matches(targets));
       el.style.setProperty("--i", Math.min(sibs.indexOf(el), 8));
       el.classList.add("seo-rv");
       io.observe(el);
     });
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      els.forEach((el) => el.classList.contains("seo-rv") && !el.classList.contains("seo-in") && el.classList.remove("seo-rv"));
+    };
   }, [rootSel, targets]);
 }
 

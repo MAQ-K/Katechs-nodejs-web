@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · Online store · 01 current layout</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  .hero{padding:100px 0 80px;text-align:center;background:#D0D0D0}
+  .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid var(--ink3);border-radius:999px;margin-bottom:18px}
+  .ctas{display:flex;gap:14px;justify-content:center;margin-top:28px}
+  .trust{display:flex;gap:28px;justify-content:center;margin-top:22px;font-size:14px;color:var(--ink2)} .trust span::before{content:"✓ "}
+  .head{max-width:800px;margin:0 auto 40px;text-align:center}
+  .note-line{text-align:center;margin-top:24px;color:var(--ink2)}
+  .card{background:#fff;border-radius:8px;padding:24px}
+  .card .ic{font-weight:700;color:var(--ink3);font-size:22px} .card h3{margin:8px 0}
+  .ex{display:block;margin-top:12px;font-size:14px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px}
+  .ticks li{list-style:none;margin:6px 0} .ticks li::before{content:"✓  ";font-weight:700}
+  .cur{display:inline-flex;gap:4px;margin-top:16px;background:#fff;border-radius:999px;padding:4px}
+  .cur span{padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px} .cur span:first-child{background:var(--ink);color:#fff}
+  .pkg{display:flex;flex-direction:column;gap:10px} .pkg.best{outline:3px solid var(--ink)} .badge{font-size:12px;font-weight:700;background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px;align-self:flex-start}
+  .pkg strong{font-size:28px} details summary{cursor:pointer;font-weight:700;font-size:14px}
+  .feat b{display:block}
+  .steps{list-style:none} .steps li span{font-weight:700;font-size:22px;color:var(--ink3)}
+  .why{display:grid;grid-template-columns:2fr 1fr;gap:28px;align-items:center}
+  .rating{background:#3A3A3A;color:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:6px}
+  .faq{background:#fff;border-radius:8px;padding:18px 22px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer} .faq p{margin-top:8px;color:var(--ink2)}
+  .cta{background:#3A3A3A;color:#fff;border-radius:12px;padding:56px;text-align:center}
+  .cmp{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden}
+  .cmp th,.cmp td{padding:14px 18px;text-align:start;border-top:1px solid var(--line)} .cmp thead th{background:#e4e4e4;border:0}
+  .cmp tbody th{font-weight:700;color:var(--ink2)}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">01 · CURRENT layout (/web-design-new/online-store/)</div>
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><b>مواقع ويب</b><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="ann"><b>S1 · Hero</b>Centred text on a dark gradient. 2 buttons + 3 trust lines (the first is the price).</div>
+  <div class="crumb">الرئيسية ‹ تصميم مواقع الويب ‹ متجر إلكتروني مخصص</div>
+  <h1>تصميم متجر إلكتروني يُبنى حول طريقة بيعك</h1>
+  <p class="lead" style="max-width:660px;margin-inline:auto">متجر مبرمج لعلامتك التجارية، من صفحة المنتج حتى وصول الطلب، حين لا تكفيك المنصات الجاهزة.</p>
+  <div class="ctas"><span class="btn pri">اطلب عرض سعر</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>يبدأ من <b>29,999 ج.م</b></span><span>ربط الدفع الإلكتروني والشحن</span><span>المتجر والكود ملكك بالكامل</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S2 · Before you choose</b>Centred intro, a 4-column table (criteria / custom / Salla / WordPress), a link line.</div>
+  <div class="head"><span class="eyebrow">قبل أن تختار</span><h2>متى تحتاج متجراً مخصصاً بدل المنصات الجاهزة؟</h2><p class="lead">إن كنت تبحث عن تصميم موقع إلكتروني لبيع المنتجات، فأمامك ثلاثة طرق. هذه مقارنة صريحة تساعدك على القرار.</p></div>
+  <table class="cmp">
+    <thead><tr><th>المعيار</th><th>متجر مخصص</th><th>متجر على سلة</th><th>متجر ووردبريس</th></tr></thead>
+    <tbody>
+      <tr><th>التكلفة في البداية</th><td>الأعلى</td><td>الأقل</td><td>متوسطة</td></tr>
+      <tr><th>رسوم شهرية للمنصة</th><td>لا يوجد</td><td>اشتراك سلة الشهري</td><td>لا يوجد</td></tr>
+      <tr><th>التصميم والخصائص</th><td>بلا حدود</td><td>حسب ما تتيحه المنصة</td><td>حسب الإضافات</td></tr>
+      <tr><th>الربط بأنظمتك</th><td>كامل (مخزون، محاسبة، ERP)</td><td>محدود</td><td>جيد عبر الإضافات</td></tr>
+      <tr><th>يناسب</th><td>علامة تجارية تنمو ولها طريقة بيع خاصة</td><td>من يريد البدء بسرعة وبميزانية أقل</td><td>من يريد متجراً يديره مع محتوى ومدونة</td></tr>
+    </tbody>
+  </table>
+  <p class="note-line">تريد البدء بأقل تكلفة؟ اطّلع على <u>تصميم متجر سلة</u>، أو على باقة <u>متجر ووردبريس</u>.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S3 · What we build</b>Centred intro, 3 cards with a number, text and an example line.</div>
+  <div class="head"><span class="eyebrow">ماذا نبني لك</span><h2>تصميم متاجر إلكترونية تبيع، لا تعرض فقط</h2><p class="lead">المتجر الناجح يُقاس بعدد الطلبات، لا بعدد الصفحات. لذلك نبني كل جزء فيه حول قرار الشراء.</p></div>
+  <div class="grid g3">
+    <article class="card"><div class="ic">01</div><h3>واجهة تقود إلى الشراء</h3><p class="muted">صفحات منتجات واضحة، وبحث وفلترة سريعة، وسلة شراء من خطوات قليلة.</p><span class="ex">تصميم واجهة متجر إلكتروني مخصصة لجمهورك</span></article>
+    <article class="card"><div class="ic">02</div><h3>لوحة إدارة تعمل كما تعمل</h3><p class="muted">تضيف المنتجات وتتابع الطلبات والمرتجعات والعملاء من مكان واحد.</p><span class="ex">صلاحيات لفريقك وتقارير يومية للمبيعات</span></article>
+    <article class="card"><div class="ic">03</div><h3>ربط الدفع والشحن والمخزون</h3><p class="muted">بوابات الدفع المتاحة في بلدك، وشركات الشحن، ومخزونك الفعلي.</p><span class="ex">ربط بأنظمة المحاسبة وERP عند الحاجة</span></article>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S4 · Packages</b>Currency switch (ج.م / ر.س) + 2 equal cards. The advanced plan has no price.</div>
+  <div class="head"><span class="eyebrow">الباقات</span><h2>باقات متجرك الإلكتروني وأسعارها</h2><p class="lead">باقة بسعر ثابت لمتجر متكامل، وباقة متقدمة بسعر حسب متطلباتك. وكلاهما يشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة.</p><div class="cur"><span>ج.م</span><span>ر.س</span></div></div>
+  <div class="grid g2">
+    <article class="card pkg"><h3>المتجر الأساسي</h3><p class="muted">متجر متكامل جاهز للبيع</p><strong>29,999 ج.م</strong><ul class="ticks"><li>تصميم واجهة خاص بعلامتك</li><li>لوحة لإدارة المنتجات والطلبات</li><li>ربط الدفع الإلكتروني والشحن</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>رفع حتى [عدد] منتج</li><li>متجر عربي أو إنجليزي</li><li>كوبونات خصم وعروض</li><li>تقارير المبيعات</li><li>تهيئة صفحات المنتجات لمحركات البحث</li><li>متوافق مع كل الشاشات</li><li>شهادة SSL مجاناً</li><li>دومين واستضافة لأول سنة</li><li>[عدد] حسابات بريد إلكتروني</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب المتجر الأساسي</span></article>
+    <article class="card pkg"><h3>المتجر المتقدم</h3><p class="muted">لعلامة تجارية بطريقة بيع خاصة</p><ul class="ticks"><li>ربط المخزون بأنظمتك المحاسبية</li><li>تعدد الفروع والمخازن</li><li>حسابات لتجار الجملة بأسعار خاصة</li><li>لغات وعملات متعددة</li></ul><span class="btn pri">اطلب عرض سعر</span></article>
+  </div>
+  <p class="note-line">تريد معرفة متوسط الأسعار في السوق؟ اقرأ دليل <u>تكلفة عمل متجر الكتروني</u> في مصر.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S5 · Our standards</b>Centred intro, 6 cards in 3 columns.</div>
+  <div class="head"><span class="eyebrow">معاييرنا</span><h2>ما يحصل عليه كل متجر نصممه</h2><p class="lead">كل ثانية تأخير وكل خطوة زائدة في الدفع تعني طلباً ضائعاً. لذلك نلتزم بهذه المعايير في كل متجر.</p></div>
+  <div class="grid g3">
+    <div class="card feat"><b>سرعة تحميل عالية</b><span class="muted">صفحات منتجات خفيفة تُفتح بسرعة على الجوال.</span></div>
+    <div class="card feat"><b>دفع من خطوات قليلة</b><span class="muted">إتمام الطلب دون تسجيل إجباري أو حقول غير ضرورية.</span></div>
+    <div class="card feat"><b>جاهز لمحركات البحث</b><span class="muted">روابط وعناوين وبيانات منظمة لكل منتج.</span></div>
+    <div class="card feat"><b>حماية بيانات العملاء</b><span class="muted">شهادة SSL وحماية لعمليات الدفع والحسابات.</span></div>
+    <div class="card feat"><b>ملكيتك كاملة</b><span class="muted">الكود والدومين وبيانات العملاء ملكك، دون رسوم منصة.</span></div>
+    <div class="card feat"><b>تدريب وتسليم</b><span class="muted">نشرح لك ولفريقك لوحة الإدارة قبل الإطلاق.</span></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S6 · How we work</b>Centred intro, 4 numbered cards.</div>
+  <div class="head"><span class="eyebrow">طريقة العمل</span><h2>من فكرة المتجر حتى أول طلب</h2><p class="lead">أربع مراحل بمواعيد مكتوبة، وتراجع كل مرحلة قبل أن ننتقل إلى التالية.</p></div>
+  <ol class="steps grid g4">
+    <li class="card"><span>1</span><h3>نحلل طريقة بيعك</h3><p class="muted">المنتجات والعملاء والدفع والشحن، ونكتب النطاق والمدة.</p></li>
+    <li class="card"><span>2</span><h3>نصمم الواجهات</h3><p class="muted">الصفحة الرئيسية وصفحة المنتج والسلة لتعتمدها.</p></li>
+    <li class="card"><span>3</span><h3>نبرمج ونربط</h3><p class="muted">برمجة المتجر وربط الدفع والشحن واختبار الطلب كاملاً.</p></li>
+    <li class="card"><span>4</span><h3>نطلق ونتابع</h3><p class="muted">إطلاق المتجر وتدريب فريقك، ثم دعم لمدة [المدة].</p></li>
+  </ol>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S7 · Our work</b>3 empty project cards (placeholders).</div>
+  <div class="head"><span class="eyebrow">أعمالنا</span><h2>متاجر صممناها لعملائنا</h2></div>
+  <div class="grid g3">
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 1]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر مخصص</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 2]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر مخصص</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 3]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر مخصص</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap why">
+  <div class="ann"><b>S8 · Why Katechs</b>Text + dark rating box.</div>
+  <div><span class="eyebrow">لماذا كاتكس</span><h2>ما الذي يميزنا عن شركات تصميم متاجر إلكترونية أخرى؟</h2>
+    <p class="lead">نعمل منذ 2011، ونرى أن أفضل شركة تصميم متجر إلكتروني هي التي تسألك عن طريقة بيعك قبل أن تسألك عن الألوان. لذلك نبدأ كل متجر بجلسة تحليل لمنتجاتك وعملائك.</p>
+    <p class="lead">ومن مقرّنا في القاهرة نخدم عملاء في مصر والسعودية والخليج. وإن كنت تقارن بين شركات تصميم متاجر إلكترونية في مصر، أو تخطط لـإنشاء متجر إلكتروني في مصر بربط بوابات الدفع المحلية، يسعدنا أن نجلس معك.</p></div>
+  <div class="rating"><span>تقييمات جوجل</span><strong style="font-size:36px">[المتوسط] ★</strong><span>من [العدد] تقييماً لعملائنا</span><span class="btn sec2" style="border-color:#fff;color:#fff;margin-top:12px">اقرأ التقييمات على جوجل</span></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap" style="max-width:924px">
+  <div class="ann"><b>S9 · FAQ</b>One column of cards, a guide link and the update date under them.</div>
+  <div class="head"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تطلب متجرك</h2></div>
+  <details class="faq" open><summary>كم سعر تصميم متجر إلكتروني لدى كاتكس؟</summary><p>يبدأ المتجر الأساسي من 29,999 ج.م في مصر و7,999 ر.س في السعودية والخليج. أما المتجر المتقدم فنحدد سعره بعد معرفة متطلباتك.</p></details>
+  <details class="faq"><summary>كم يستغرق تصميم المتجر؟</summary><p>المتجر الأساسي خلال [المدة]، والمتقدم حسب نطاقه، ونكتب المدة في العقد قبل بدء العمل.</p></details>
+  <details class="faq"><summary>ما الفرق بين المتجر المخصص ومتجر سلة؟</summary><p>متجر سلة أسرع وأقل تكلفة في البداية لكنه بخصائص المنصة واشتراك شهري. أما المتجر المخصص فيُبنى لطريقة بيعك دون رسوم منصة، ويُربط بأنظمتك كما تحتاج.</p></details>
+  <details class="faq"><summary>ما بوابات الدفع التي تربطونها؟</summary><p>نربط بوابات الدفع المتاحة في بلد نشاطك، مثل [البوابات المدعومة في مصر والسعودية]، إضافة إلى الدفع عند الاستلام.</p></details>
+  <details class="faq"><summary>هل أستطيع إدارة المنتجات بنفسي؟</summary><p>نعم. تضيف المنتجات والأسعار والعروض وتتابع الطلبات من لوحة الإدارة، وندربك عليها قبل الإطلاق.</p></details>
+  <details class="faq"><summary>هل أملك المتجر وبيانات العملاء؟</summary><p>نعم. الكود والدومين وبيانات العملاء ملكك بالكامل.</p></details>
+  <details class="faq"><summary>ماذا يحدث بعد السنة الأولى؟</summary><p>تجدد الدومين والاستضافة والبريد سنوياً بتكلفة [تكلفة التجديد]، ونذكّرك قبل موعد التجديد.</p></details>
+  <p class="note-line">تفكر أن تبدأ متجرك بنفسك؟ اقرأ دليل <u>إنشاء متجر إلكتروني</u>: منصة جاهزة أم متجر مخصص؟</p>
+  <p class="small center" style="margin-top:8px">آخر تحديث: [التاريخ]</p>
+</div></section>
+
+<section style="padding:0 0 96px"><div class="wrap"><div class="cta" style="position:relative">
+  <div class="ann"><b>S10 · CTA (#quote)</b>Dark slab, 2 buttons, no form (the source button points to "[نموذج طلب عرض السعر]").</div>
+  <h2>ابدأ متجرك الإلكتروني الآن</h2>
+  <p style="margin:10px auto 26px;max-width:560px;color:#ccc">أخبرنا عن منتجاتك وطريقة بيعك، ونرسل لك المقترح وعرض السعر خلال [مدة الرد].</p>
+  <span class="btn pri" style="background:#fff;color:#000;border-color:#fff">اطلب عرض سعر</span> <span class="btn sec2" style="border-color:#fff;color:#fff">تحدث معنا على واتساب</span>
+</div></div></section>
+
+<footer><div class="wrap grid g4"><div><b style="color:#fff">KATECHS</b></div><div></div><div></div><div></div></div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

@@ -10,6 +10,7 @@
 //   … pat-navy                                      the section itself is the site's dark navy (flips text to white);
 //                                                   combine with one pattern above for light lines on it
 // The only "gradients" used are transparency masks (a fade out), never a colour. Static: nothing moves.
+// Stronger ink for a whole page: the class "pat-bold" on <main>.
 // Turn every pattern off with the class "pat-off" on a parent (used for ?pat=0 compares).
 const ink = "%230a1f44"; // navy
 const svg = (body, w, h) => `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}'%3E${body}%3C/svg%3E")`;
@@ -34,6 +35,9 @@ export const PATTERN_CSS = `
 .pat { position: relative; isolation: isolate; overflow: clip; }
 .pat::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 ${rules(".pat", ink, 0.09)}
+/* stronger ink for a whole page: put "pat-bold" on its <main> (service pages, owner 2026-12-06: "plain backgrounds") */
+${rules(".pat-bold .pat:not(.pat-navy)", ink, 0.15)}
+.pat-bold .pat-dots::before { width: 280px; height: 104px; }
 .pat-navy { background: var(--eds-navy) !important; --eds-heading: #fff; --eds-body: rgba(255,255,255,.74); color: var(--eds-body); }
 .pat-navy .eds-tile { --eds-heading: #212121; --eds-body: #4d4d4d; color: var(--eds-body); }
 ${rules(".pat-navy", "%23ffffff", 0.11)}

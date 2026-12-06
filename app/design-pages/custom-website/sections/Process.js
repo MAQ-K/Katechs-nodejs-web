@@ -5,10 +5,10 @@ import { Sketch } from "./Draw";
 
 // S7 how we work: 4 dots on one line that fills when it comes into view; under each dot a tiny drawing of what you
 // get at that step (brief / wireframe / code / live site). Pattern: plus marks in one corner.
-export default function Process({ data = process }) {
+export default function Process({ data = process, pattern = "pat pat-cross" }) {
   const p = data;
   return (
-    <section className="hub-sec band hub-screen cw-process pat pat-cross">
+    <section className={"hub-sec band hub-screen cw-process " + pattern}>
       <div className="hub-wrap">
         <div className="hub-head center">
           <span className="eds-eyebrow">{p.eyebrow}</span>

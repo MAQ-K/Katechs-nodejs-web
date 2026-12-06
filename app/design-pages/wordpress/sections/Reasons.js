@@ -4,11 +4,11 @@ import { reasons } from "../data";
 
 // S2 why WordPress — the page's idea, "you manage it yourself", shown: the 4 reasons as numbered rows beside a drawn
 // Arabic control panel. When the panel comes into view a new page slides into the top of its list (reason 1
-// happening). No cards, no pattern. Reduced motion: the new row is simply there.
+// happening). No cards. Pattern: dot block. Reduced motion: the new row is simply there.
 export default function Reasons() {
   const r = reasons;
   return (
-    <section className="hub-sec hub-screen wp-reasons">
+    <section className="hub-sec hub-screen wp-reasons pat pat-dots">
       <div className="hub-wrap">
         <div className="hub-split">
           <div>

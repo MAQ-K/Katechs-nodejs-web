@@ -26,6 +26,13 @@ const KINDS = {
   built: <><i className="d" /><i className="b" /><Row /></>,
   train: <><span className="cw-mini-admin"><span className="nav"><i className="on" /><i /><i /></span><span className="main"><i className="s" /><i /><i /></span></span><span className="cw-cursor" /></>,
   live: <><i className="d" /><i className="b" /><Row /><span className="cw-cursor" /></>,
+  // Online store page: S2 option heads (a store inside a platform's frame / a template with plugin blocks)
+  platform: <><i className="frame" /><Row /><Row /></>,
+  plugins: <><i className="d" /><Row /><span className="cw-plug"><i /><i /></span></>,
+  // Online store page: S6 steps (3 screens to approve / store linked to payment / the first order arrives)
+  trio: <>{[0, 1, 2].map((k) => <span key={k} className="cw-trio"><i className="s" /><i className="b" /><i /></span>)}</>,
+  linked: <><span className="cw-linked"><i className="d" /><i className="pay" /></span><Row /><i className="s" /></>,
+  first: <><i className="note1" /><i className="d s" /><i /><i className="xs" /></>,
 };
 
 export function Sketch({ kind, className = "" }) {
@@ -60,12 +67,25 @@ export function Panel() {
   );
 }
 
-// S4: a booking calendar — slots taken (navy), one being booked (cyan) when the tile comes into view.
-export function Slots() {
-  const taken = [1, 3, 5, 9];
+// S4 (R2, owner: "change this"): a drawn booking app instead of the slot grid — a small app window (navy bar,
+// side list of clients, a week of 5 days with appointments). In view, a new appointment drops into a free spot (cyan).
+const WEEK = [[1, 2], [2], [1, 1, 2], [], [2, 1]]; // appointment heights per day (rows)
+export function Booking() {
   return (
-    <span className="cw-slots" aria-hidden="true">
-      {Array.from({ length: 10 }, (_, i) => <i key={i} className={taken.includes(i) ? "on" : i === 7 ? "pick" : ""} />)}
+    <span className="cw-book" aria-hidden="true">
+      <span className="bar"><b /><b /><b /></span>
+      <span className="body">
+        <span className="people">{[0, 1, 2].map((k) => <span key={k}><i className="av" /><i /></span>)}</span>
+        <span className="week">
+          {WEEK.map((day, i) => (
+            <span key={i} className="day">
+              <i className="dh" />
+              {day.map((h, k) => <i key={k} className={"ap h" + h} />)}
+              {i === 3 && <i className="ap h2 new" />}
+            </span>
+          ))}
+        </span>
+      </span>
     </span>
   );
 }

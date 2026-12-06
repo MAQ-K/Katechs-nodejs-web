@@ -8,7 +8,7 @@ import { Sketch, Templates } from "./Draw";
 export default function Compare() {
   const c = compare;
   return (
-    <section className="hub-sec hub-screen cw-compare">
+    <section className="hub-sec hub-screen cw-compare pat pat-dots">
       <div className="hub-wrap">
         <div className="hub-head center">
           <span className="eds-eyebrow">{c.eyebrow}</span>

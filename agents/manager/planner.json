@@ -874,7 +874,7 @@
       "plan": "qs41u8zpugmwngldiz",
       "agent": "atlas",
       "due": "",
-      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-12-06: started with the custom website page (wireframe method; content = Website-Custom/katechs-custom-website_1.html). 2026-12-06: custom website page built (/lab/pages/custom-website/, in review). 2026-12-06: WordPress wireframes (new-design-system/wireframes/wordpress/) waiting for the owner. Then online store, Salla."
+      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-12-06: started with the custom website page (wireframe method; content = Website-Custom/katechs-custom-website_1.html). 2026-12-06: custom website page built (/lab/pages/custom-website/, in review). 2026-12-06: WordPress page built (/lab/pages/wordpress/, in review). Online store page built (/lab/pages/online-store/, in review; owner: no table in S2). Next: Salla."
     },
     "T-053": {
       "title": "10 · Designer Brief: list every visual needed, page by page",

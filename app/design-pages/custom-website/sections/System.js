@@ -1,9 +1,9 @@
 import React from "react";
 import { system } from "../data";
-import { Slots } from "./Draw";
+import { Booking } from "./Draw";
 
 // S4 custom system: the page's one NAVY section (patterns.js pat-navy + light dashed grid). One white tile split
-// by a line: offer + ticks + a drawn booking calendar | price "depends on requirements" + button.
+// by a line: offer + ticks + a drawn booking app | price "depends on requirements" + button.
 export default function System() {
   const s = system;
   return (
@@ -17,7 +17,7 @@ export default function System() {
             <ul className="eds-list cw-ticks">
               {s.ticks.map((t) => <li key={t}><i className="eds-tick" aria-hidden="true">✓</i>{t}</li>)}
             </ul>
-            <Slots />
+            <Booking />
           </div>
           <div className="cw-sys-side">
             <span className="eds-small">{s.priceLabel}</span>
