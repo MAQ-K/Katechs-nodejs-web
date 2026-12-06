@@ -198,7 +198,7 @@ function useMockupBehaviour(ref) {
 // smooth-scroll hook turns CSS smooth scrolling off (html.wsv-smooth). The
 // landing line is html's scroll-padding-top (--wsv-nav-h = navbar + sub-nav).
 let glide = null;
-function arrive(e, id) {
+export function arrive(e, id) {
   const sec = document.getElementById(id);
   if (!sec) return;
   e.preventDefault();
@@ -243,7 +243,7 @@ function arrive(e, id) {
   glide = requestAnimationFrame(step);
 }
 
-function SubNav({ items }) {
+export function SubNav({ items }) {
   const [active, setActive] = useState(items[0].id);
   const list = useRef(null);
 

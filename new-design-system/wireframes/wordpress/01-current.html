@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · WordPress · 01 current layout</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  .hero{padding:100px 0 80px;text-align:center;background:#D0D0D0}
+  .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid var(--ink3);border-radius:999px;margin-bottom:18px}
+  .ctas{display:flex;gap:14px;justify-content:center;margin-top:28px}
+  .trust{display:flex;gap:28px;justify-content:center;margin-top:22px;font-size:14px;color:var(--ink2)} .trust span::before{content:"✓ "}
+  .head{max-width:800px;margin:0 auto 40px;text-align:center}
+  .note-line{text-align:center;margin-top:24px;color:var(--ink2)}
+  .card{background:#fff;border-radius:8px;padding:24px}
+  .card .ic{font-weight:700;color:var(--ink3);font-size:22px} .card h3{margin:8px 0}
+  .ex{display:block;margin-top:12px;font-size:14px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px}
+  .ticks li{list-style:none;margin:6px 0} .ticks li::before{content:"✓  ";font-weight:700}
+  .cur{display:inline-flex;gap:4px;margin-top:16px;background:#fff;border-radius:999px;padding:4px}
+  .cur span{padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px} .cur span:first-child{background:var(--ink);color:#fff}
+  .pkg{display:flex;flex-direction:column;gap:10px} .pkg.best{outline:3px solid var(--ink)} .badge{font-size:12px;font-weight:700;background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px;align-self:flex-start}
+  .pkg strong{font-size:28px} details summary{cursor:pointer;font-weight:700;font-size:14px}
+  .feat b{display:block}
+  .steps{list-style:none} .steps li span{font-weight:700;font-size:22px;color:var(--ink3)}
+  .why{display:grid;grid-template-columns:2fr 1fr;gap:28px;align-items:center}
+  .rating{background:#3A3A3A;color:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:6px}
+  .faq{background:#fff;border-radius:8px;padding:18px 22px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer} .faq p{margin-top:8px;color:var(--ink2)}
+  .cta{background:#3A3A3A;color:#fff;border-radius:12px;padding:56px;text-align:center}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">01 · CURRENT layout (/web-design-new/wordpress/)</div>
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><b>مواقع ويب</b><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="ann"><b>S1 · Hero</b>Centred text on a dark gradient. 2 buttons + 3 trust lines (the first is the price).</div>
+  <div class="crumb">الرئيسية ‹ تصميم مواقع الويب ‹ ووردبريس</div>
+  <h1>تصميم مواقع ووردبريس تديرها بنفسك</h1>
+  <p class="lead" style="max-width:660px;margin-inline:auto">موقع بقالب مصمم لهويتك، ولوحة تحكم عربية تضيف منها الصفحات والمقالات والصور دون الرجوع لأحد.</p>
+  <div class="ctas"><span class="btn pri">اطلب عرض سعر</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>يبدأ من <b>9,999 ج.م</b></span><span>لوحة تحكم عربية وتدريب عليها</span><span>الدومين والاستضافة والبريد لأول سنة</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S2 · Why WordPress</b>Centred intro, 4 cards, a link line.</div>
+  <div class="head"><span class="eyebrow">لماذا ووردبريس</span><h2>لماذا يختار أصحاب الأعمال مواقع ووردبريس؟</h2><p class="lead">ووردبريس يشغّل أكثر من 40% من مواقع الإنترنت، لأنه يمنحك ما لا تمنحه أغلب المنصات: موقع تملكه وتتحكم فيه بالكامل.</p></div>
+  <div class="grid g4">
+    <div class="card feat"><b>أنت تدير المحتوى</b><span class="muted">تضيف صفحة أو مقالاً أو صورة في دقائق، دون خبرة تقنية.</span></div>
+    <div class="card feat"><b>يكبر مع نشاطك</b><span class="muted">تضيف متجراً أو حجزاً أو لغة جديدة متى احتجت.</span></div>
+    <div class="card feat"><b>صديق لمحركات البحث</b><span class="muted">بنية مرتبة وإضافات سيو تساعد صفحاتك على الظهور.</span></div>
+    <div class="card feat"><b>ملكيتك كاملة</b><span class="muted">الموقع والمحتوى والدومين باسمك، وتنقله متى شئت.</span></div>
+  </div>
+  <p class="note-line">تحتاج سرعة قصوى أو خصائص لا تتيحها الإضافات؟ قد يناسبك أكثر <u>تصميم موقع إلكتروني</u> مخصص.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S3 · What we build</b>Centred intro, 3 cards with a number, text and an example line.</div>
+  <div class="head"><span class="eyebrow">ماذا نبني لك</span><h2>موقع ووردبريس لكل نوع من الأعمال</h2><p class="lead">نختار القالب والإضافات حسب ما يحتاجه موقعك فعلاً، لا حسب ما هو متاح.</p></div>
+  <div class="grid g3">
+    <article class="card"><div class="ic">01</div><h3>موقع شركة تديره بنفسك</h3><p class="muted">صفحات خدماتك وأعمالك وفريقك، مع مدونة تنشر فيها أخبارك ومقالاتك.</p><span class="ex">للشركات والعيادات والمكاتب ومراكز التدريب</span></article>
+    <article class="card"><div class="ic">02</div><h3>موقع إخباري أو مدونة</h3><p class="muted">أقسام وتصنيفات وكتّاب متعددون، مع سرعة تحمّل ضغط الزيارات.</p><span class="ex">تصميم موقع اخباري بلوحة تحرير لفريقك</span></article>
+    <article class="card"><div class="ic">03</div><h3>متجر ووردبريس</h3><p class="muted">متجر كامل بإضافة ووكومرس: منتجات، وسلة شراء، ودفع إلكتروني، وشحن.</p><span class="ex">متاجر ووردبريس تديرها من اللوحة نفسها</span></article>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S4 · Packages</b>Currency switch (ج.م / ر.س) + 3 equal cards, the middle one outlined with a badge.</div>
+  <div class="head"><span class="eyebrow">الباقات</span><h2>سعر تصميم موقع ووردبريس لدى كاتكس</h2><p class="lead">ثلاث باقات واضحة، وكلها تشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة. الأسعار حسب بلد نشاطك.</p><div class="cur"><span>ج.م</span><span>ر.س</span></div></div>
+  <div class="grid g3">
+    <article class="card pkg"><h3>الأساسية</h3><p class="muted">موقع شركة تديره بنفسك</p><strong>9,999 ج.م</strong><ul class="ticks"><li>حتى 8 صفحات بقالب مصمم لك</li><li>لوحة تحكم ووردبريس بالعربية</li><li>دومين واستضافة وبريد لأول سنة</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>موقع عربي أو إنجليزي</li><li>نموذج تواصل وزر واتساب</li><li>إضافة سيو مضبوطة</li><li>متوافق مع كل الشاشات</li><li>شهادة SSL مجاناً</li><li>[عدد] حسابات بريد إلكتروني</li><li>تدريب على لوحة التحكم</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب الباقة الأساسية</span></article>
+    <article class="card pkg best"><span class="badge">الأكثر طلباً</span><h3>الاحترافية</h3><p class="muted">موقع بلغتين ومدونة</p><strong>14,999 ج.م</strong><ul class="ticks"><li>حتى 20 صفحة</li><li>لغتان: العربية والإنجليزية</li><li>مدونة وقسم أخبار</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>كل ما في الباقة الأساسية</li><li>نماذج متقدمة أو حجز مواعيد</li><li>تحسين السرعة والتخزين المؤقت</li><li>ربط Google Analytics وSearch Console</li><li>[عدد] حسابات بريد إلكتروني</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب الباقة الاحترافية</span></article>
+    <article class="card pkg"><h3>متجر ووردبريس</h3><p class="muted">متجر ووكومرس جاهز للبيع</p><strong>19,999 ج.م</strong><ul class="ticks"><li>متجر كامل بإضافة ووكومرس</li><li>ربط الدفع الإلكتروني والشحن</li><li>رفع حتى [عدد] منتج</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>كل ما في الباقة الاحترافية</li><li>كوبونات خصم وعروض</li><li>تقارير المبيعات والطلبات</li><li>إشعارات الطلبات على بريدك</li><li>[عدد] حسابات بريد إلكتروني</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب متجر ووردبريس</span></article>
+  </div>
+  <p class="note-line">جديد على ووردبريس؟ اقرأ <u>ما هو موقع wordpress</u>، وهل يناسب شركتك.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S5 · Our standards</b>Centred intro, 6 cards in 3 columns.</div>
+  <div class="head"><span class="eyebrow">معاييرنا</span><h2>ما يحصل عليه كل موقع ووردبريس نصممه</h2><p class="lead">ضعف أغلب مواقع ووردبريس سببه قالب مثقل وإضافات كثيرة. لذلك نلتزم بهذه المعايير في كل باقة.</p></div>
+  <div class="grid g3">
+    <div class="card feat"><b>قالب مصمم لك</b><span class="muted">تصميم خاص بهويتك، لا قالب جاهز يشبه آلاف المواقع.</span></div>
+    <div class="card feat"><b>إضافات موثوقة فقط</b><span class="muted">أقل عدد ممكن من الإضافات، ومن مصادر معروفة.</span></div>
+    <div class="card feat"><b>سرعة تحميل عالية</b><span class="muted">ضغط الصور والتخزين المؤقت واختبار الأداء قبل التسليم.</span></div>
+    <div class="card feat"><b>حماية وتحديثات</b><span class="muted">جدار حماية وتحديثات منتظمة للنظام والإضافات.</span></div>
+    <div class="card feat"><b>نسخ احتياطي</b><span class="muted">نسخ دورية تعيد موقعك إن حدث أي خطأ.</span></div>
+    <div class="card feat"><b>تدريب وتسليم</b><span class="muted">جلسة تشرح فيها لوحة التحكم خطوة بخطوة.</span></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S6 · How we work</b>Centred intro, 4 numbered cards.</div>
+  <div class="head"><span class="eyebrow">طريقة العمل</span><h2>خطوات انشاء موقع ووردبريس معنا</h2><p class="lead">أربع مراحل بمواعيد مكتوبة، وتراجع كل مرحلة قبل أن ننتقل إلى التالية.</p></div>
+  <ol class="steps grid g4">
+    <li class="card"><span>1</span><h3>نفهم نشاطك</h3><p class="muted">نحدد الصفحات والخصائص والإضافات المطلوبة.</p></li>
+    <li class="card"><span>2</span><h3>نصمم القالب</h3><p class="muted">تصميم الصفحات الأساسية لتراجعه وتعتمده.</p></li>
+    <li class="card"><span>3</span><h3>نبني ونختبر</h3><p class="muted">بناء الموقع على ووردبريس واختبار السرعة والحماية.</p></li>
+    <li class="card"><span>4</span><h3>نسلّم وندرّب</h3><p class="muted">إطلاق الموقع وتدريبك على اللوحة، ثم دعم لمدة [المدة].</p></li>
+  </ol>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S7 · Our work</b>3 empty project cards (placeholders).</div>
+  <div class="head"><span class="eyebrow">أعمالنا</span><h2>مواقع ووردبريس صممناها لعملائنا</h2></div>
+  <div class="grid g3">
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 1]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · موقع شركة</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 2]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · موقع إخباري</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 3]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر ووردبريس</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap why">
+  <div class="ann"><b>S8 · Why Katechs</b>Text + dark rating box.</div>
+  <div><span class="eyebrow">لماذا كاتكس</span><h2>فريق كامل، لا مصمم واحد</h2>
+    <p class="lead">حين تتعامل مع مصمم ووردبريس مستقل، قد يختفي بعد التسليم ويبقى موقعك بلا تحديثات. لدينا فريق للتصميم والتطوير والاستضافة منذ 2011، يتابع موقعك بعد الإطلاق.</p>
+    <p class="lead">ولأن الاستضافة والبريد لدينا أيضاً، تجد جهة واحدة مسؤولة إذا احتجت تعديلاً أو دعماً.</p></div>
+  <div class="rating"><span>تقييمات جوجل</span><strong style="font-size:36px">[المتوسط] ★</strong><span>من [العدد] تقييماً لعملائنا</span><span class="btn sec2" style="border-color:#fff;color:#fff;margin-top:12px">اقرأ التقييمات على جوجل</span></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap" style="max-width:924px">
+  <div class="ann"><b>S9 · FAQ</b>One column of cards, update date under them.</div>
+  <div class="head"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تطلب موقعك</h2></div>
+  <details class="faq" open><summary>كم سعر تصميم موقع ووردبريس لدى كاتكس؟</summary><p>يبدأ من 9,999 ج.م في مصر و2,499 ر.س في السعودية والخليج للباقة الأساسية، و14,999 ج.م للباقة الاحترافية، و19,999 ج.م لمتجر ووردبريس.</p></details>
+  <details class="faq"><summary>هل أستطيع تعديل الموقع بنفسي؟</summary><p>نعم، هذه ميزة ووردبريس الأساسية. تضيف الصفحات والمقالات والصور من لوحة تحكم عربية، وندربك عليها قبل التسليم.</p></details>
+  <details class="faq"><summary>ما الفرق بين موقع ووردبريس والموقع المخصص؟</summary><p>ووردبريس يناسب من ينشر محتوى باستمرار ويريد إدارته بنفسه. أما الموقع المخصص فيُبرمج من الصفر، فيكون أسرع ويقبل خصائص لا تتيحها الإضافات.</p></details>
+  <details class="faq"><summary>هل مواقع ووردبريس آمنة؟</summary><p>نعم، عند ضبطها بشكل صحيح. نستخدم إضافات موثوقة فقط، ونفعّل جدار الحماية والتحديثات والنسخ الاحتياطي.</p></details>
+  <details class="faq"><summary>هل يدعم ووردبريس اللغة العربية؟</summary><p>نعم، بالكامل. لوحة التحكم بالعربية، والموقع يُعرض من اليمين لليسار، ويمكن إضافة الإنجليزية في الباقة الاحترافية.</p></details>
+  <details class="faq"><summary>هل يمكن إضافة متجر لاحقاً؟</summary><p>نعم. يمكن إضافة ووكومرس إلى موقعك في أي وقت، ونحسب لك فرق السعر فقط.</p></details>
+  <details class="faq"><summary>كم يستغرق تنفيذ الموقع؟</summary><p>الباقة الأساسية خلال [المدة]، والاحترافية خلال [المدة]، والمتجر خلال [المدة].</p></details>
+  <details class="faq"><summary>ماذا يحدث بعد السنة الأولى؟</summary><p>تجدد الدومين والاستضافة والبريد سنوياً بتكلفة [تكلفة التجديد]، ونذكّرك قبل موعد التجديد.</p></details>
+  <p class="small center" style="margin-top:8px">آخر تحديث: [التاريخ]</p>
+</div></section>
+
+<section style="padding:0 0 96px"><div class="wrap"><div class="cta" style="position:relative">
+  <div class="ann"><b>S10 · CTA (#quote)</b>Dark slab, 2 buttons, no form (the source button points to "[نموذج طلب عرض السعر]").</div>
+  <h2>ابدأ موقع ووردبريس الخاص بك</h2>
+  <p style="margin:10px auto 26px;max-width:560px;color:#ccc">أخبرنا عن نشاطك، ونرسل لك الباقة المناسبة وعرض السعر خلال [مدة الرد].</p>
+  <span class="btn pri" style="background:#fff;color:#000;border-color:#fff">اطلب عرض سعر</span> <span class="btn sec2" style="border-color:#fff;color:#fff">تحدث معنا على واتساب</span>
+</div></div></section>
+
+<footer><div class="wrap grid g4"><div><b style="color:#fff">KATECHS</b></div><div></div><div></div><div></div></div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

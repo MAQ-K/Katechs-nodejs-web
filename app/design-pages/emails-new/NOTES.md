@@ -29,3 +29,8 @@
 - **R2, 2026-11-30:** the page felt full (owner: "try, but no heavy change"). `air.js`: the 3 problems, 4 steps
   and FAQ are open items with thin dividers; no cyan bar or small label above titles (text stays in the
   markup); a little more room under intros. Compare with `/lab/pages/emails-new/?air=0`. Waiting for the owner.
+- **R3, 2026-12-06:** the service-page TOP (owner: hero + sub-nav will be the shared top of every service
+  page). `top.js`: the hero is shorter (padding 96→64 bottom, 28→16 top, title 46→40px, tighter gaps), and a
+  hero link to a section on the page ("اختر خطتك" → `#plans`) now glides there with the sub-nav's eased
+  scroll + arrive animation (only if the target section exists). `arrive()` is now exported from
+  `components/ContentNew/ContentPage.js` (export only, no behaviour change).

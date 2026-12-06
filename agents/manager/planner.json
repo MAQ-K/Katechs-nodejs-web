@@ -869,12 +869,12 @@
     },
     "T-052": {
       "title": "9 · Redesign the new web services page(s)",
-      "status": "todo",
+      "status": "doing",
       "priority": "medium",
       "plan": "qs41u8zpugmwngldiz",
       "agent": "atlas",
       "due": "",
-      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme."
+      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-12-06: started with the custom website page (wireframe method; content = Website-Custom/katechs-custom-website_1.html). 2026-12-06: custom website page built (/lab/pages/custom-website/, in review). 2026-12-06: WordPress wireframes (new-design-system/wireframes/wordpress/) waiting for the owner. Then online store, Salla."
     },
     "T-053": {
       "title": "10 · Designer Brief: list every visual needed, page by page",
@@ -973,6 +973,15 @@
       "due": "",
       "notes": "Whole-page visual analysis → docs/content-review/visuals/emails-new.md → owner picks → Video Producer / Art Director. Report ready 2026-11-30, waiting for the owner to pick. Section 1 content need written: docs/content-review/visuals/emails-new-needs.md. Next after approval: Video Producer. Whole-page content needs ready in the same file, in review. Instructions rewritten around the owner process; next: retest. Retest: request for section 1 in docs/content-review/requests/emails-new.md, waiting for the owner. Request approved by the owner. Next: discuss the video with the Video Producer.",
       "created": "2026-11-30T12:30:02.561Z"
+    },
+    "T-060": {
+      "title": "9a · Web services hub: wireframes + redesign",
+      "status": "review",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "Wireframe method. Content = hub v2 (content/Website-Services/Website-Section-Hub/katechs-hub-v2.html, /web-design-new/). أعمالنا = the live /services/ projects carousel. 4 services from the content folders (custom, WordPress, custom store, Salla). Top = shared service top (photo hero + sub-nav). Then the 4 service pages (T-052). 2026-12-06: wireframes approved (services round 2), full design R1 built at /lab/pages/hub/ (app/design-pages/hub/). Waiting for the owner."
     }
   },
   "notes": {

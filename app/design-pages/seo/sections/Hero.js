@@ -1,32 +1,22 @@
 import React from "react";
 import Rich from "../rich";
 import { hero } from "../data";
-import SearchRise from "./SearchRise";
+import { ServiceTopBand } from "../../service-top";
 
-// S1: text + visual. The visual slot is new (the content has none); Quill decides what it shows.
+// S1 hero = the shared service-page top (owner, 2026-12-06): the email page's photo hero, short, carrying the
+// SEO hero text. The sticky sub-nav follows it (index.js).
 export default function Hero() {
   return (
-    <section className="seo-hero seo-sec seo-screen">
-      <div className="seo-wrap seo-split">
-        <div>
-          <nav className="eds-crumb" aria-label="مسار التنقل">
-            <a href={hero.crumb[0].href}>{hero.crumb[0].label}</a>
-            <span aria-hidden="true">‹</span>
-            <b>{hero.crumb[1].label}</b>
-          </nav>
-          <h1 className="eds-hero"><Rich text={hero.title} /></h1>
-          <p className="seo-hero-sub">{hero.sub}</p>
-          <div className="eds-actions">
-            <a className="eds-btn" href={hero.primary.href}>{hero.primary.label}</a>
-            <a className="eds-btn eds-btn-ghost" href={hero.secondary.href} target="_blank" rel="noopener noreferrer">{hero.secondary.label}</a>
-          </div>
-          <ul className="seo-trust">
-            {hero.trust.map((t) => <li key={t}>{t}</li>)}
-          </ul>
-        </div>
-        {/* new slot, not in the content: a drawn illustration until Quill decides on a real visual */}
-        <div className="seo-hero-visual"><SearchRise /></div>
+    <ServiceTopBand crumb={hero.crumb}>
+      <h1><Rich text={hero.title} /></h1>
+      <p className="svc-band-sub">{hero.sub}</p>
+      <div className="svc-band-ctas">
+        <a className="eds-btn" href={hero.primary.href}>{hero.primary.label}</a>
+        <a className="eds-btn svc-band-ghost" href={hero.secondary.href} target="_blank" rel="noopener noreferrer">{hero.secondary.label}</a>
       </div>
-    </section>
+      <ul className="svc-band-trust">
+        {hero.trust.map((t) => <li key={t}>{t}</li>)}
+      </ul>
+    </ServiceTopBand>
   );
 }

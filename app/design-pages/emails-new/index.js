@@ -6,6 +6,7 @@ import theme from "../../components/ContentNew/themes/emails";
 import { EPO_CSS } from "./overrides";
 import { AIR_CSS } from "./air";
 import useMarks from "../marks";
+import { TOP_CSS, useHeroGlide } from "./top";
 
 // DESIGN COPY of /services/emails-new/ (app/design-pages/emails-new). Owner, 2026-11-30: next page after the
 // homepage. The page itself is the ORIGINAL (ContentPage + the team's markup + the emails theme), untouched;
@@ -23,10 +24,11 @@ const KEY_WORDS = [
 
 export default function EmailsNewDesign() {
   useMarks(".epo .cn-root h2", KEY_WORDS);
+  useHeroGlide(".epo");
   const air = useRouter().query.air !== "0"; // ?air=0 = compare without ./air.js
   return (
     <div className={air ? "epo epo-air" : "epo"}>
-      <style dangerouslySetInnerHTML={{ __html: EPO_CSS + AIR_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EPO_CSS + AIR_CSS + TOP_CSS }} />
       <ContentPage page={page} theme={theme} />
     </div>
   );

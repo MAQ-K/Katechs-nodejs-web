@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · Custom website · 01 current layout</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  .hero{padding:100px 0 80px;text-align:center;background:#D0D0D0}
+  .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid var(--ink3);border-radius:999px;margin-bottom:18px}
+  .ctas{display:flex;gap:14px;justify-content:center;margin-top:28px}
+  .trust{display:flex;gap:28px;justify-content:center;margin-top:22px;font-size:14px;color:var(--ink2)} .trust span::before{content:"✓ "}
+  .head{max-width:800px;margin:0 auto 40px;text-align:center}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden}
+  th,td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:right} thead th{background:#3A3A3A;color:#fff}
+  .note-line{text-align:center;margin-top:24px;color:var(--ink2)}
+  .card{background:#fff;border-radius:8px;padding:24px}
+  .card .ic{font-weight:700;color:var(--ink3);font-size:22px} .card h3{margin:8px 0}
+  .ex{display:block;margin-top:12px;font-size:14px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px}
+  .sys{display:grid;grid-template-columns:2fr 1fr;gap:28px;background:#fff;border-radius:8px;padding:32px}
+  .sys-side{background:var(--ground);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:8px}
+  .ticks li{list-style:none;margin:6px 0} .ticks li::before{content:"✓  ";font-weight:700}
+  .cur{display:inline-flex;gap:4px;margin-top:16px;background:#fff;border-radius:999px;padding:4px}
+  .cur span{padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px} .cur span:first-child{background:var(--ink);color:#fff}
+  .pkg{display:flex;flex-direction:column;gap:10px} .pkg.best{outline:3px solid var(--ink)} .badge{font-size:12px;font-weight:700;background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px;align-self:flex-start}
+  .pkg strong{font-size:28px} details summary{cursor:pointer;font-weight:700;font-size:14px}
+  .feat b{display:block}
+  .steps{list-style:none} .steps li span{font-weight:700;font-size:22px;color:var(--ink3)}
+  .why{display:grid;grid-template-columns:2fr 1fr;gap:28px;align-items:center}
+  .rating{background:#3A3A3A;color:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:6px}
+  .faq{background:#fff;border-radius:8px;padding:18px 22px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer} .faq p{margin-top:8px;color:var(--ink2)}
+  .cta{background:#3A3A3A;color:#fff;border-radius:12px;padding:56px;text-align:center}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">01 · CURRENT layout (/web-design-new/custom-website/)</div>
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><b>مواقع ويب</b><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="ann"><b>S1 · Hero</b>Centred text on a dark gradient. 2 buttons + 3 trust lines (one is the price).</div>
+  <div class="crumb">الرئيسية ‹ تصميم مواقع الويب ‹ موقع مخصص</div>
+  <h1>تصميم موقع إلكتروني مخصص لشركتك</h1>
+  <p class="lead" style="max-width:660px;margin-inline:auto">موقع يُصمَّم ويُبرمج من الصفر حول نشاطك وجمهورك، لا قالب جاهز يشبه غيره. هدفه واحد: أن يتحول زائره إلى عميل.</p>
+  <div class="ctas"><span class="btn pri">اطلب عرض سعر تصميم موقع إلكتروني</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>يبدأ من <b>2,999 ج.م</b></span><span>الدومين والاستضافة والبريد لأول سنة</span><span>الكود والدومين ملكك بالكامل</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S2 · Before you choose</b>Centred intro, then a 3-column comparison table with a dark header row.</div>
+  <div class="head"><span class="eyebrow">قبل أن تختار</span><h2>متى يكون الموقع المخصص هو الاختيار الصحيح؟</h2><p class="lead">ليس كل نشاط يحتاج موقعاً مخصصاً. هذه مقارنة صريحة تساعدك على القرار قبل أن تدفع.</p></div>
+  <table><thead><tr><th>المعيار</th><th>موقع مخصص</th><th>موقع ووردبريس</th></tr></thead><tbody>
+    <tr><th>التصميم</th><td>من الصفر، خاص بهويتك</td><td>قالب يُصمَّم لك ويُبنى على ووردبريس</td></tr>
+    <tr><th>السرعة</th><td>الأعلى، لأن الكود مكتوب لموقعك فقط</td><td>جيدة مع ضبط الإضافات</td></tr>
+    <tr><th>إدارة المحتوى</th><td>لوحة تحكم في باقة «بلس مع لوحة تحكم»</td><td>لوحة ووردبريس، تضيف كل شيء بنفسك</td></tr>
+    <tr><th>الخصائص الخاصة</th><td>أي خاصية يحتاجها عملك</td><td>حسب الإضافات المتاحة</td></tr>
+    <tr><th>يناسب</th><td>شركة تريد تميزاً وسرعة وخصائص خاصة</td><td>نشاط ينشر محتوى باستمرار ويديره بنفسه</td></tr>
+  </tbody></table>
+  <p class="note-line">تحتاج تحديث المحتوى بنفسك يومياً؟ قد يناسبك أكثر <u>تصميم مواقع ووردبريس</u>.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S3 · What we design</b>3 numbered cards, each with an example under a dashed line.</div>
+  <div class="head"><span class="eyebrow">ماذا نصمم لك</span><h2>موقع يناسب هدفك، لا قالباً واحداً للجميع</h2><p class="lead">نبدأ من سؤال واحد: ماذا تريد أن يفعل الزائر في موقعك؟ ومن الإجابة نحدد نوع الموقع وصفحاته.</p></div>
+  <div class="grid g3">
+    <article class="card"><div class="ic">01</div><h3>موقع تعريفي لشركتك</h3><p class="muted">صفحات تعرض خدماتك وأعمالك وفريقك، وتجعل التواصل معك أسهل خطوة في الموقع. هذا أكثر ما نصممه من مواقع شركات.</p><span class="ex">تصميم موقع تعريفي للشركات والمصانع والعيادات والمكاتب</span></article>
+    <article class="card"><div class="ic">02</div><h3>صفحة هبوط لحملاتك الإعلانية</h3><p class="muted">صفحة واحدة مركّزة على عرض واحد، مصممة لتحويل زوار إعلانات جوجل وفيسبوك إلى طلبات.</p><span class="ex">تصميم صفحة هبوط سريعة التحميل مع نموذج طلب وتتبع للتحويلات</span></article>
+    <article class="card"><div class="ic">03</div><h3>موقع لقطاع بعينه</h3><p class="muted">مواقع بخصائص يحتاجها قطاعك تحديداً: معرض مشروعات، أو كتالوج منتجات، أو طلب عرض سعر.</p><span class="ex">مثل تصميم موقع شركة مقاولات يعرض المشروعات المنفذة بالصور والمواقع</span></article>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S4 · Custom system</b>One white card: text + 3 ticks | grey price box.</div>
+  <div class="sys">
+    <div><span class="eyebrow">نظام مخصص</span><h2 style="font-size:30px">حين يحتاج عملك شركة برمجة مواقع، لا تصميماً فقط</h2>
+      <p class="muted">بعض الأعمال تحتاج نظاماً يعمل خلف الموقع: منصة دورات، أو نظام حجز، أو بوابة لعملائك. هنا نعمل بصفتنا شركة برمجة وتصميم مواقع تحلل طريقة عملك وتبني النظام حولها.</p>
+      <ul class="ticks"><li>تصميم منصة تعليمية بحسابات للطلاب والمدربين والمدفوعات</li><li>أنظمة حجز المواعيد للعيادات ومراكز الخدمات</li><li>بوابات عملاء ولوحات متابعة مربوطة بأنظمتك الداخلية</li></ul></div>
+    <div class="sys-side"><small>السعر</small><strong style="font-size:24px">حسب المتطلبات</strong><span class="muted">نحدد النطاق والسعر والمدة كتابياً بعد جلسة تحليل مجانية.</span><span class="btn pri">احجز جلسة تحليل</span></div>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S5 · Packages</b>Intro + currency switch, then 4 cards in a row. "More specs" folds open. Plus is the highlighted one.</div>
+  <div class="head"><span class="eyebrow">الباقات</span><h2>سعر تصميم موقع إلكتروني لدى كاتكس</h2><p class="lead">ثلاث باقات بأسعار ثابتة وباقة رابعة بسعر حسب متطلباتك، وكلها تشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة. الأسعار حسب بلد نشاطك.</p><div class="cur"><span>ج.م</span><span>ر.س</span></div></div>
+  <div class="grid g4">
+    <article class="card pkg"><h3>الأساسية</h3><p class="muted">موقع تعريفي من صفحة واحدة</p><strong>2,999 ج.م</strong><ul class="ticks"><li>صفحة واحدة بتصميم إبداعي</li><li>نموذج تواصل وزر واتساب</li><li>دومين واستضافة وبريد لأول سنة</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>موقع عربي أو إنجليزي</li><li>متوافق مع كل الشاشات</li><li>متوافق مع محركات البحث</li><li>ربط حسابات التواصل الاجتماعي</li><li>شهادة SSL مجاناً</li><li>[عدد] حسابات بريد إلكتروني</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب الباقة الأساسية</span></article>
+    <article class="card pkg"><h3>برو</h3><p class="muted">موقع لعرض خدماتك</p><strong>6,999 ج.م</strong><ul class="ticks"><li>حتى 10 صفحات</li><li>صفحة رئيسية إبداعية وصفحة لكل خدمة</li><li>دومين واستضافة وبريد لأول سنة</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>موقع عربي أو إنجليزي</li><li>نموذج تواصل وزر واتساب</li><li>معرض صور وفيديو</li><li>قسم للأخبار</li><li>متوافق مع كل الشاشات</li><li>متوافق مع محركات البحث</li><li>ربط حسابات التواصل الاجتماعي</li><li>شهادة SSL مجاناً</li><li>[عدد] حسابات بريد إلكتروني</li><li>التعديلات عن طريق فريقنا، دون لوحة تحكم</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب باقة برو</span></article>
+    <article class="card pkg best"><span class="badge">الأكثر طلباً</span><h3>بلس</h3><p class="muted">موقع لعرض منتجات شركتك</p><strong>8,999 ج.م</strong><ul class="ticks"><li>حتى 15 صفحة</li><li>كتالوج منتجات بصفحة لكل منتج</li><li>زر لطلب المنتج أو الاستفسار عنه</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>كل ما في باقة برو</li><li>تصنيف المنتجات حسب الفئة</li><li>وصول طلبات المنتجات إلى بريدك وواتساب</li><li>دومين واستضافة وبريد لأول سنة</li><li>متوافق مع كل الشاشات</li><li>متوافق مع محركات البحث</li><li>ربط حسابات التواصل الاجتماعي</li><li>شهادة SSL مجاناً</li><li>[عدد] حسابات بريد إلكتروني</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب باقة بلس</span></article>
+    <article class="card pkg"><h3>بلس مع لوحة تحكم</h3><p class="muted">موقع تديره بنفسك من لوحة واحدة</p><ul class="ticks"><li>لوحة تحكم لإضافة المنتجات والخدمات</li><li>متابعة طلبات العملاء من لوحة واحدة</li><li>صلاحيات لأكثر من مستخدم</li><li>تدريب على استخدام لوحة التحكم</li></ul><span class="btn pri">اطلب عرض سعر</span></article>
+  </div>
+  <p class="note-line">تبحث عن متوسط الأسعار في السوق قبل أن تقرر؟ اقرأ دليلنا عن <u>تكلفة انشاء موقع الكتروني في مصر</u>.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S6 · Our standards</b>6 white cards, 3 columns.</div>
+  <div class="head"><span class="eyebrow">معاييرنا</span><h2>ما يحصل عليه كل موقع نصممه</h2><p class="lead">في كل باقة، نلتزم بالمعايير نفسها في تصميم صفحات الويب، لأن الموقع الضعيف تقنياً يخسر العميل قبل أن يقرأ.</p></div>
+  <div class="grid g3">
+    <div class="card feat"><b>سرعة تحميل عالية</b><span class="muted">نختبر الموقع على مؤشرات جوجل للأداء قبل التسليم.</span></div>
+    <div class="card feat"><b>الجوال أولاً</b><span class="muted">نصمم لشاشة الجوال أولاً، لأن أغلب زوارك يأتون منها.</span></div>
+    <div class="card feat"><b>جاهز لمحركات البحث</b><span class="muted">عناوين مرتبة، وبيانات منظمة، وروابط نظيفة من اليوم الأول.</span></div>
+    <div class="card feat"><b>حماية وشهادة SSL</b><span class="muted">اتصال آمن ونسخ احتياطية منتظمة.</span></div>
+    <div class="card feat"><b>ملكيتك كاملة</b><span class="muted">الدومين والكود والمحتوى مسجلة باسمك.</span></div>
+    <div class="card feat"><b>تدريب وتسليم</b><span class="muted">نسلّمك الموقع مع شرح لطريقة إدارته.</span></div>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S7 · How we work</b>4 step cards in a row.</div>
+  <div class="head"><span class="eyebrow">طريقة العمل</span><h2>من أول اجتماع حتى إطلاق موقعك</h2><p class="lead">أربع مراحل بمواعيد مكتوبة، وتراجع كل مرحلة قبل أن ننتقل إلى التالية.</p></div>
+  <ol class="steps grid g4">
+    <li class="card"><span>1</span><b style="display:block">نفهم نشاطك</b><p class="muted">نحدد الهدف والجمهور والصفحات، ونكتب النطاق والمدة.</p></li>
+    <li class="card"><span>2</span><b style="display:block">نصمم الواجهات</b><p class="muted">تصميم الصفحات الأساسية لتراجعه وتعتمده قبل البرمجة.</p></li>
+    <li class="card"><span>3</span><b style="display:block">نبرمج ونختبر</b><p class="muted">برمجة الموقع واختباره على الأجهزة والمتصفحات وسرعة التحميل.</p></li>
+    <li class="card"><span>4</span><b style="display:block">نطلق ونتابع</b><p class="muted">ربط الدومين وإطلاق الموقع، ثم دعم فني لمدة [المدة].</p></li>
+  </ol>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S8 · Our work</b>3 empty project cards with placeholder captions.</div>
+  <div class="head"><span class="eyebrow">أعمالنا</span><h2>مواقع صممناها لعملائنا</h2></div>
+  <div class="grid g3">
+    <figure class="card"><div class="ph" style="height:180px"><span>[صورة مشروع 1]</span></div><figcaption><b>[اسم العميل]</b> <span class="small">[القطاع] · موقع تعريفي</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="height:180px"><span>[صورة مشروع 2]</span></div><figcaption><b>[اسم العميل]</b> <span class="small">شركة مقاولات · معرض مشروعات</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="height:180px"><span>[صورة مشروع 3]</span></div><figcaption><b>[اسم العميل]</b> <span class="small">[القطاع] · نظام مخصص</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap why">
+  <div class="ann"><b>S9 · Why Katechs</b>Two paragraphs | dark rating box.</div>
+  <div><span class="eyebrow">لماذا كاتكس</span><h2>فريق واحد من التصميم حتى الاستضافة</h2>
+    <p class="lead">نعمل شركة تصميم موقع إلكتروني منذ 2011 لعملاء في مصر والسعودية والخليج. التصميم والبرمجة والاستضافة والبريد لدى جهة واحدة، فلا تتنقل بين أكثر من مزوّد إذا احتجت تعديلاً أو دعماً.</p>
+    <p class="lead">وإن كان موقعك القديم لا يجلب عملاء، نراجعه معك أولاً قبل أن نقترح تصميم ويب سايت جديد.</p></div>
+  <div class="rating"><span style="font-weight:700">تقييمات جوجل</span><strong style="font-size:38px">[المتوسط] ★</strong><span>من [العدد] تقييماً لعملائنا</span><span class="btn" style="background:#fff;color:var(--ink);margin-top:14px">اقرأ التقييمات على جوجل</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap" style="max-width:860px">
+  <div class="ann"><b>S10 · FAQ</b>One centred column of white cards.</div>
+  <div class="head"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تطلب موقعك</h2></div>
+  <details class="faq" open><summary>كم سعر تصميم موقع إلكتروني لدى كاتكس؟</summary><p>يبدأ من 2,999 ج.م في مصر و999 ر.س في السعودية والخليج لموقع من صفحة واحدة، و6,999 ج.م لموقع خدمات حتى 10 صفحات، و8,999 ج.م لموقع منتجات حتى 15 صفحة. أما الموقع بلوحة تحكم والأنظمة المخصصة فنحدد سعرها بعد معرفة احتياجك.</p></details>
+  <details class="faq"><summary>كم يستغرق تصميم الموقع؟</summary><p>الباقة الأساسية خلال [المدة]، وبرو خلال [المدة]، وبلس خلال [المدة]. ونكتب المدة في العقد قبل بدء العمل.</p></details>
+  <details class="faq"><summary>ما الفرق بين الموقع المخصص وموقع ووردبريس؟</summary><p>الموقع المخصص يُبرمج من الصفر لموقعك فقط، فيكون أسرع ويقبل أي خاصية يحتاجها عملك. أما ووردبريس فيناسب من ينشر محتوى باستمرار ويريد إدارته بنفسه بالكامل.</p></details>
+  <details class="faq"><summary>هل أملك الموقع والدومين بعد التسليم؟</summary><p>نعم. الدومين يُسجَّل باسمك، والكود والمحتوى ملكك بالكامل.</p></details>
+  <details class="faq"><summary>ماذا يحدث بعد السنة الأولى؟</summary><p>تجدد الدومين والاستضافة والبريد سنوياً بتكلفة [تكلفة التجديد]، ونذكّرك قبل موعد التجديد بوقت كافٍ.</p></details>
+  <details class="faq"><summary>هل يمكنني تعديل الموقع لاحقاً؟</summary><p>في باقة «بلس مع لوحة تحكم» تعدّل النصوص والصور والمنتجات بنفسك. وفي الباقات الأخرى ينفذ فريقنا التعديلات لك.</p></details>
+  <details class="faq"><summary>ماذا أحتاج أن أجهز قبل البدء؟</summary><p>الشعار، ونبذة عن نشاطك وخدماتك، وأي صور لأعمالك. وإن لم يكن المحتوى جاهزاً، نساعدك في ترتيبه.</p></details>
+  <details class="faq"><summary>هل تصممون مواقع لشركات في السعودية والخليج؟</summary><p>نعم، نعمل مع عملاء في السعودية ودول الخليج عن بُعد بالكامل، وتظهر لك الأسعار بالريال السعودي.</p></details>
+  <p class="note-line">تفكر أن تبني موقعك بنفسك؟ اقرأ دليل <u>انشاء موقع الكتروني لنشاطك</u> لتعرف ما يناسبك.</p>
+  <p class="center small" style="margin-top:8px">آخر تحديث: [التاريخ]</p>
+</div></section>
+
+<section style="padding:0 0 96px"><div class="wrap"><div class="cta" style="position:relative">
+  <div class="ann"><b>S11 · CTA (#quote)</b>Dark slab. Every "#quote" button on the page lands here; there is no form.</div>
+  <h2>ابدأ موقعك الإلكتروني الآن</h2>
+  <p style="margin:10px auto 26px;max-width:560px;color:#d0d0d0">أخبرنا عن نشاطك، ونرسل لك الباقة المناسبة وعرض السعر خلال [مدة الرد].</p>
+  <span class="btn" style="background:#fff;color:var(--ink)">اطلب عرض سعر</span> <span class="btn" style="border-color:#fff;color:#fff">تحدث معنا على واتساب</span>
+</div></div></section>
+
+<footer><div class="wrap grid g4"><div><b style="color:#fff">KATECHS</b></div><div></div><div></div><div></div></div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

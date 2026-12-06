@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · Web services hub v2 · 01 current layout</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  .hero{padding:110px 0 90px;text-align:center;background:#D0D0D0}
+  .hero .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid var(--ink3);border-radius:999px;margin-bottom:18px}
+  .hero .ctas{display:flex;gap:14px;justify-content:center;margin-top:28px}
+  .trust{display:flex;gap:28px;justify-content:center;margin-top:26px;font-size:14px;color:var(--ink2)}
+  .trust span::before{content:"✓ "}
+  .head{max-width:780px;margin:0 auto 40px;text-align:center}
+  .cur{display:inline-flex;gap:4px;margin-top:18px;background:#fff;border-radius:999px;padding:4px}
+  .cur span{padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px} .cur span:first-child{background:var(--ink);color:#fff}
+  .incl{display:block;margin-top:12px;font-size:14px;font-weight:700;color:var(--ink2)}
+  .zz{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:56px}
+  .zz.rev .ph{order:2}
+  .zz .ph{min-height:300px}
+  .ticks li{list-style:none;margin:6px 0} .ticks li::before{content:"✓  ";font-weight:700}
+  .price{margin-top:14px} .price small{display:block;color:var(--ink2)} .price strong{font-size:28px}
+  .card{background:#fff;border-radius:8px;padding:20px}
+  .card b{display:block;font-size:17px;margin-bottom:4px}
+  .pt{display:flex;gap:14px} .ic{width:40px;height:40px;border-radius:8px;background:var(--ph);display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+  .why{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:40px}
+  .rating{background:#3A3A3A;color:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;justify-content:center}
+  .rating strong{font-size:40px}
+  .logos{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+  .logos div{background:#fff;border-radius:8px;height:70px;display:flex;align-items:center;justify-content:center;color:var(--ink2)}
+  .office{display:flex;gap:24px;align-items:center;margin-top:20px}
+  .check{display:flex;gap:14px;margin-top:14px} .check b{display:block}
+  .bar{height:8px;background:var(--ph);border-radius:4px;margin-top:4px} .bar i{display:block;height:100%;background:var(--ink3);border-radius:4px}
+  .faq{background:#fff;border-radius:8px;padding:18px 22px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer} .faq p{margin-top:8px;color:var(--ink2)}
+  .cta{background:#3A3A3A;color:#fff;border-radius:12px;padding:56px;text-align:center}
+  .cta p{color:#d0d0d0}
+</style>
+</head>
+<body>
+<div class="ver" style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">01 · CURRENT layout (hub v2 prototype, /web-design-new/)</div>
+
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><b>مواقع ويب</b><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<!-- S1 HERO -->
+<section class="hero"><div class="wrap">
+  <div class="ann"><b>S1 · Hero</b>Centred text on a dark gradient, no visual. Two buttons + 3 trust lines.</div>
+  <div class="crumb">الرئيسية ‹ تصميم مواقع الويب</div>
+  <h1>شركة تصميم مواقع الويب</h1>
+  <p class="lead" style="max-width:640px;margin-inline:auto">نصمم موقعك أو متجرك على أساس واحد: أن يأتيك منه عملاء. أخبرنا عن نشاطك، ونرشّح لك الحل الأنسب وباقته.</p>
+  <div class="ctas"><span class="btn pri">اطلب عرض سعر</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>16 عاماً من الخبرة</span><span>عملاء في مصر والسعودية والخليج</span><span>الدومين والاستضافة لأول سنة</span></div>
+</div></section>
+
+<!-- S2 PORTFOLIO -->
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S2 · Our work</b>5 empty project slots in a row, middle one bigger. No real projects yet in the content.</div>
+  <div class="head"><span class="eyebrow">أعمالنا</span><h2>مواقع أطلقناها لعملائنا</h2></div>
+  <div class="grid g5" style="align-items:center">
+    <div class="ph" style="height:150px"><span>[مشروع]</span></div><div class="ph" style="height:190px"><span>[مشروع]</span></div><div class="ph" style="height:230px"><span>[مشروع]</span></div><div class="ph" style="height:190px"><span>[مشروع]</span></div><div class="ph" style="height:150px"><span>[مشروع]</span></div>
+  </div>
+</div></section>
+
+<!-- S3 SERVICES -->
+<section class="sec alt" id="services"><div class="wrap">
+  <div class="ann"><b>S3 · 4 services</b>Intro + currency switch, then 4 zig-zag rows (image | text, ticks, price, button). About 4 screens tall.</div>
+  <div class="head">
+    <span class="eyebrow">خدمات تصميم المواقع</span>
+    <h2>تصميم مواقع ومتاجر تناسب نشاطك</h2>
+    <p class="lead">كاتكس كنوز الجيل للتكنولوجيا المتطورة، شركة تصميم مواقع في مصر. نقدم تصميم المواقع الإلكترونية وتطوير مواقع الويب في أربعة حلول، بفريق واحد ومعايير واحدة، والقرارات التقنية مسؤوليتنا.</p>
+    <div class="cur"><span>ج.م</span><span>ر.س</span></div>
+    <span class="incl">كل باقة تشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة</span>
+  </div>
+  <article class="zz">
+    <div class="ph"><span>[صورة مشروع موقع شركة على لابتوب وجوال]</span></div>
+    <div><span class="eyebrow">موقع مخصص</span><h3>موقع يعكس هوية شركتك، لا قالباً يشبه غيره</h3>
+      <p class="muted">نصمم موقعك ونبرمجه من الصفر حول نشاطك وجمهورك، ليكون سريعاً وواضحاً ويقود الزائر إلى التواصل معك.</p>
+      <ul class="ticks"><li>تصميم خاص بهويتك، بلا قوالب جاهزة</li><li>سرعة عالية وتوافق كامل مع الجوال</li><li>تهيئة أساسية لمحركات البحث من اليوم الأول</li></ul>
+      <div class="price"><small>يبدأ من</small><strong>2,999 ج.م</strong></div>
+      <span class="btn pri" style="margin-top:16px">باقات تصميم موقع إلكتروني</span></div>
+  </article>
+  <article class="zz rev">
+    <div class="ph"><span>[صورة مشروع ووردبريس بلوحة تحكم]</span></div>
+    <div><span class="eyebrow">ووردبريس</span><h3>موقع تديره بنفسك، دون الرجوع لأحد</h3>
+      <p class="muted">ووردبريس يشغّل أكثر من 40% من مواقع الإنترنت لسبب واحد: أنت تملك المحتوى وتتحكم فيه. نبني موقعك بقالب مصمم لك، ونسلّمك لوحة تحكم عربية تفهمها من أول جلسة.</p>
+      <ul class="ticks"><li>قالب مصمم لك خصيصاً، لا قالب جاهز يشبه آلاف المواقع</li><li>تضيف الصفحات والمقالات والصور بنفسك دون خبرة تقنية</li><li>متجر ووردبريس متاح ضمن الباقات</li></ul>
+      <div class="price"><small>يبدأ من</small><strong>9,999 ج.م</strong></div>
+      <span class="btn pri" style="margin-top:16px">باقات تصميم مواقع ووردبريس</span></div>
+  </article>
+  <article class="zz">
+    <div class="ph"><span>[صورة مشروع متجر إلكتروني مخصص]</span></div>
+    <div><span class="eyebrow">متجر إلكتروني مخصص</span><h3>متجر يُبنى حول طريقة بيعك</h3>
+      <p class="muted">عندما لا تكفيك المنصات الجاهزة، نبني لك متجراً كاملاً يعمل كما تعمل أنت، من عرض المنتج حتى وصول الطلب.</p>
+      <ul class="ticks"><li>تجربة شراء سلسة مصممة لعملائك</li><li>ربط الدفع والشحن والمخزون بأنظمتك</li><li>لوحة لإدارة الطلبات ومتابعة المبيعات</li></ul>
+      <div class="price"><small>يبدأ من</small><strong>29,999 ج.م</strong></div>
+      <span class="btn pri" style="margin-top:16px">باقات تصميم متجر إلكتروني</span></div>
+  </article>
+  <article class="zz rev">
+    <div class="ph"><span>[صورة مشروع متجر على سلة]</span></div>
+    <div><span class="eyebrow">متجر سلة</span><h3>ابدأ البيع على سلة في أقصر وقت</h3>
+      <p class="muted">نصمم متجرك على منصة سلة ونجهزه للبيع بالكامل، لتستقبل أول طلب بأسرع وقت ممكن.</p>
+      <ul class="ticks"><li>واجهة بتصميم يعكس علامتك التجارية</li><li>تجهيز المنتجات والدفع والشحن</li><li>الاشتراك في منصة سلة باسمك وتحت ملكيتك</li></ul>
+      <div class="price"><small>يبدأ من</small><strong>4,999 ج.م</strong></div>
+      <span class="btn pri" style="margin-top:16px">باقات تصميم متجر سلة</span></div>
+  </article>
+  <p class="center muted" style="margin-top:28px">لم تحدد بعد ما يناسبك؟ <b><u>احجز استشارة مجانية</u></b> ونرشّح لك الأنسب.</p>
+</div></section>
+
+<!-- S4 WHY -->
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S4 · Why Katechs</b>4 numbered cards + a dark rating panel, then 6 logo boxes, then an office card. Three blocks stacked.</div>
+  <div class="head"><span class="eyebrow">لماذا كاتكس</span><h2>كيف تختار أفضل شركة تصميم مواقع في مصر؟</h2>
+    <p class="lead">قبل مقارنة الأسعار بين شركات تصميم مواقع، اسأل عن أربعة أمور. فـأفضل شركة تصميم مواقع إلكترونية لنشاطك هي التي تجيب عنها بوضوح.</p></div>
+  <div class="why">
+    <div class="grid g2" style="gap:16px">
+      <div class="card pt"><div class="ic">1</div><div><b>أعمال حقيقية</b><span class="muted">مشروعات منشورة يمكنك زيارتها، لا تصاميم تجريبية.</span></div></div>
+      <div class="card pt"><div class="ic">2</div><div><b>مدة تسليم مكتوبة</b><span class="muted">نتفق على النطاق والجدول الزمني قبل بدء العمل.</span></div></div>
+      <div class="card pt"><div class="ic">3</div><div><b>دعم بعد الإطلاق</b><span class="muted">فريق يتابع موقعك بعد التسليم. [أضف: المدة]</span></div></div>
+      <div class="card pt"><div class="ic">4</div><div><b>شريك تقني واحد</b><span class="muted">التصميم والبرمجة والاستضافة لدى جهة واحدة.</span></div></div>
+    </div>
+    <div class="rating"><span style="font-weight:700">تقييمات جوجل</span><strong>[المتوسط] ★</strong><span>من [العدد] تقييماً لعملائنا في مصر والخليج</span><span class="btn" style="margin-top:20px;background:#fff;color:var(--ink)">اقرأ التقييمات على جوجل</span></div>
+  </div>
+  <p class="center" style="margin:56px 0 16px;font-weight:700">تثق بنا علامات تجارية</p>
+  <div class="logos"><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div></div>
+  <div class="card office"><p>من مقرّنا في القاهرة، نقدّم تصميم مواقع إلكترونية في مصر ودول الخليج. ونختلف عن كثير من شركات تصميم المواقع في مصر بأننا شركة إنشاء مواقع إلكترونية ترافقك من الفكرة حتى ما بعد الإطلاق. وإن كنت تبحث عن شركات تصميم مواقع في القاهرة، يسعدنا استقبالك في مكتبنا.</p><span class="btn pri" style="flex:none">موقعنا على الخريطة</span></div>
+</div></section>
+
+<!-- S5 AUDIT -->
+<section class="sec alt" id="audit"><div class="wrap grid g2" style="gap:56px;align-items:center">
+  <div class="ann"><b>S5 · Free audit</b>Text + 3 checks + button | a score card with 4 bars (labelled illustrative).</div>
+  <div>
+    <span class="eyebrow">تحليل مجاني لموقعك الحالي</span><h2>لماذا لا يجلب موقعك العملاء؟</h2>
+    <p class="lead">نراجع موقعك الحالي معك في جلسة مدتها 20 دقيقة، ونوضح لك بدقة ما يحتاج إلى تحسين، وهل يكفيه التعديل أم يحتاج إلى موقع جديد. دون أي التزام.</p>
+    <div class="check"><div class="ic">✓</div><div><b>الأداء</b><span class="muted">سرعة الموقع على الجوال وأداؤه التقني.</span></div></div>
+    <div class="check"><div class="ic">✓</div><div><b>السيو والفحص التقني</b><span class="muted">ما يعيق ظهورك في نتائج البحث.</span></div></div>
+    <div class="check"><div class="ic">✓</div><div><b>التحويل</b><span class="muted">وضوح الرسالة والأزرار وسهولة التواصل.</span></div></div>
+    <span class="btn pri" style="margin-top:28px">احجز تحليلاً مجانياً</span>
+  </div>
+  <div class="card" style="padding:28px">
+    <span class="muted" style="font-weight:700">01</span><p style="font-size:20px;font-weight:700;margin-bottom:14px">فحص الموقع</p>
+    <div><div style="display:flex;justify-content:space-between"><span>الأداء</span><b>32</b></div><div class="bar"><i style="width:32%"></i></div></div>
+    <div style="margin-top:12px"><div style="display:flex;justify-content:space-between"><span>السيو</span><b>36</b></div><div class="bar"><i style="width:36%"></i></div></div>
+    <div style="margin-top:12px"><div style="display:flex;justify-content:space-between"><span>تجربة الجوال</span><b>29</b></div><div class="bar"><i style="width:29%"></i></div></div>
+    <div style="margin-top:12px"><div style="display:flex;justify-content:space-between"><span>التحويل</span><b>27</b></div><div class="bar"><i style="width:27%"></i></div></div>
+    <p class="small" style="margin-top:14px">أرقام توضيحية</p>
+  </div>
+</div></section>
+
+<!-- S6 FAQ -->
+<section class="sec"><div class="wrap" style="max-width:860px">
+  <div class="ann"><b>S6 · FAQ</b>One centred column of white cards.</div>
+  <div class="head"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تبدأ</h2></div>
+  <details class="faq" open><summary>ما الخدمات التي تقدمونها في تصميم المواقع؟</summary><p>أربعة حلول: موقع مخصص، وموقع ووردبريس تديره بنفسك ومعه متجر ووردبريس، ومتجر إلكتروني مخصص، ومتجر على سلة. وإن لم تحدد ما يناسبك، نرشّحه لك في استشارة مجانية.</p></details>
+  <details class="faq"><summary>كم تكلفة تصميم الموقع لديكم؟</summary><p>تبدأ الباقات من 2,999 ج.م، وتختلف حسب نوع الموقع وحجمه. ولكل خدمة صفحة توضح باقاتها وما تشمله كل باقة.</p></details>
+  <details class="faq"><summary>هل تختلف الأسعار بين مصر ودول الخليج؟</summary><p>نعم، الأسعار حسب بلد نشاطك. تظهر لك الأسعار بعملة بلدك تلقائياً، ويمكنك تغيير العملة من زر الأسعار.</p></details>
+  <details class="faq"><summary>كم يستغرق تنفيذ الموقع؟</summary><p>يختلف حسب نوع الموقع وحجم المحتوى، ونحدد المدة كتابياً قبل بدء العمل. [أضف: المدة التقريبية لكل نوع]</p></details>
+  <details class="faq"><summary>هل الدومين والاستضافة ضمن الباقة؟</summary><p>نعم. كل باقة تشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة، ويختلف عدد حسابات البريد حسب الباقة.</p></details>
+  <details class="faq"><summary>هل يمكنكم تقييم موقعي الحالي؟</summary><p>نعم، دون مقابل. احجز استشارة مدتها 20 دقيقة، ونوضح لك ما يحتاجه موقعك بالتحديد.</p></details>
+  <p class="center small" style="margin-top:18px">آخر تحديث: [التاريخ]</p>
+</div></section>
+
+<!-- S7 CTA -->
+<section style="padding:0 0 96px"><div class="wrap">
+  <div class="cta" style="position:relative">
+    <div class="ann"><b>S7 · Closing CTA</b>Dark slab, centred.</div>
+    <h2>جاهز لإطلاق موقعك؟</h2>
+    <p style="margin:10px auto 26px;max-width:560px">أخبرنا عن نشاطك، ونرسل لك الحل المقترح وعرض السعر خلال [أضف: مدة الرد].</p>
+    <span class="btn" style="background:#fff;color:var(--ink)">اطلب عرض سعر</span> <span class="btn" style="border-color:#fff;color:#fff">تحدث معنا على واتساب</span>
+  </div>
+</div></section>
+
+<footer><div class="wrap grid g4">
+  <div><b style="color:#fff">KATECHS</b> <small>WEBSITE SOLUTIONS</small></div>
+  <div><h4>تصميم المواقع</h4><ul><li>موقع مخصص</li><li>مواقع ووردبريس</li><li>متجر إلكتروني مخصص</li><li>متجر سلة</li></ul></div>
+  <div><h4>روابط هامة</h4><ul><li>الرئيسية</li><li>من نحن</li><li>اتصل بنا</li></ul></div>
+  <div><h4>تواصل</h4></div>
+</div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

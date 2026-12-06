@@ -45,3 +45,30 @@ All drawn in code: no invented copy, no fake numbers, no icons. All respect redu
 - Placeholders from the content team: the 3 cases, the before/after images, the testimonial, the 2 GEO
   screenshots, the 2 videos, the FAQ "last updated" date.
 - The quote form has no endpoint (the content team's form doesn't either). Submit does nothing yet.
+
+## R3 · 2026-12-06: the shared service-page top (owner: the email page's top 2 sections go on every service page)
+Owner chose "add above the SEO hero" (the SEO hero + its visual stay). From `../service-top.js`:
+- `ServiceTopBand`: the email hero's photo + navy wash + bottom arc, short, with the breadcrumb pill only
+  (so the page keeps one H1; the crumb left the SEO hero).
+- `ServiceSubNav`: sticky sub-nav (ContentPage's own SubNav), one pill per section = its eyebrow; click glides.
+- hero links to a section ("احجز استشارة مجانية 20 دقيقة" → #quote) glide there too.
+- SEO hero no longer sits under the navbar; it and the full-screen sections fill the screen under navbar +
+  sub-nav (`--wsv-nav-h` 172px desktop).
+Checked: screenshot at 1440. Phone width not checked (headless Chrome won't go below ~500px).
+- **R3b, same day (owner: "add the needed content in it and change the old hero content"):** the photo band
+  is now the hero (`sections/Hero.js` → `ServiceTopBand` with the hero text: crumb, H1, sub, 2 buttons, trust),
+  like the email page. The old split hero became `sections/Intro.js`: the source's intro paragraph (moved up
+  from the top of S2) beside the SearchRise visual, like the email page's 2nd section. No text added or
+  removed: script check, every string in data.js renders (only the form placeholder is an attribute).
+- **R3c, same day (owner: "keep the old hero same look but change data", data = "reuse source text only"):**
+  `Intro.js` is back to the old hero's look (split: title, sub, 2 buttons | SearchRise). Title (h2, 34px) =
+  the intro paragraph's 1st sentence, sub = the rest; the hero's 2 buttons (they glide too); no trust lines.
+- **R3d, same day (owner: "this is not the old hero section look" → "exact old look, new text"):** `Intro.js` uses
+  the old hero's exact markup and styles (54px `.eds-hero` with a mustard mark on "شركة SEO", sub, 2 buttons,
+  trust lines with dividers = the hero's 3 lines repeated). The long sentence runs ~8 lines at 1440.
+- **R3e, same day (owner: "revert this section"):** `Intro.js` = the old SEO hero as it was before R3b (hero
+  title/sub/buttons/trust + SearchRise), title as h2. The intro paragraph is back at the top of S2.
+- **R3f, same day (owner: "keep the same look but change the section content and add to the subnav", then
+  "make anything in it"):** `Intro.js` keeps the old hero look with its own text, `intro` in data.js: a
+  **Manager draft, not from the source** (pill "ابدأ من هنا", title about the free 20-minute analysis).
+  Replace when the real text comes. `ServiceSubNav` now also takes a section's `data-subnav` as its label.

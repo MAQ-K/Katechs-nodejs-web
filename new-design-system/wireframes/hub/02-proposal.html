@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · Web services hub v2 · 02 proposal</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  /* one screen per section on desktop, below navbar + sub-nav */
+  .screen{min-height:calc(100vh - 72px - 56px);display:flex;align-items:center}
+  .screen > .wrap{width:100%}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .split.atop{align-items:start}
+  .side-title{position:sticky;top:150px}
+
+  /* S1 shared service top: photo band + sticky sub-nav (same as email / SEO) */
+  .band{background:#5A5A5A;color:#fff;text-align:center;padding:56px 0 64px;border-radius:0 0 28px 28px;position:relative}
+  .band .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid rgba(255,255,255,.5);border-radius:999px}
+  .band h1{font-size:40px;margin-top:18px}
+  .band p{max-width:640px;margin:12px auto 0;font-size:19px;color:#e6e6e6}
+  .band .ctas{display:flex;gap:12px;justify-content:center;margin-top:24px}
+  .band .btn.pri{background:#fff;color:var(--ink);border-color:#fff} .band .btn.sec2{border-color:#fff;color:#fff}
+  .band .trust{display:flex;gap:26px;justify-content:center;margin-top:16px;font-size:14px;color:#e0e0e0}
+  .band .trust span::before{content:"✓ "}
+  .subnav{position:sticky;top:72px;z-index:15;background:rgba(242,242,242,.95);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+  .subnav ul{display:flex;gap:4px;justify-content:center;padding:10px 0;list-style:none}
+  .subnav li{padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
+  .subnav li.on{background:var(--ink);color:#fff}
+
+  /* S2 portfolio: the live /services/ cover-flow ring */
+  .ring{display:flex;align-items:center;justify-content:center;gap:0;margin-top:40px;perspective:1200px}
+  .ring .ph{width:300px;aspect-ratio:4/3;flex:none}
+  .ring .s1{transform:rotateY(35deg) scale(.78);margin-left:-60px;opacity:.7}
+  .ring .s2{transform:rotateY(22deg) scale(.88);margin-left:-50px;z-index:1}
+  .ring .s3{transform:scale(1.15);z-index:3;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+  .ring .s4{transform:rotateY(-22deg) scale(.88);margin-right:-50px;z-index:1}
+  .ring .s5{transform:rotateY(-35deg) scale(.78);margin-right:-60px;opacity:.7}
+  .dots{display:flex;gap:6px;justify-content:center;margin-top:28px} .dots i{width:8px;height:8px;border-radius:50%;background:var(--ph2)} .dots i:first-child{background:var(--ink);width:22px;border-radius:4px}
+
+  /* S3 head */
+  .svc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+  .cur{display:inline-flex;gap:4px;background:#fff;border-radius:999px;padding:4px}
+  .cur span{padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px} .cur span:first-child{background:var(--ink);color:#fff}
+  .incl{display:block;margin-top:10px;font-size:14px;font-weight:700;color:var(--ink2)}
+  .price small{display:block;color:var(--ink2);font-size:13px} .price strong{font-size:26px}
+
+
+  /* S3: one screen per service, each with its own idea */
+  .svc-index{display:flex;gap:28px;margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-weight:700;color:var(--ink2);font-size:15px}
+  .svc-no{display:block;font-size:56px;font-weight:700;color:var(--ph2);line-height:1;margin-bottom:6px}
+  .svc-h{font-size:38px}
+  .buy{display:flex;align-items:center;gap:24px;margin-top:28px}
+  .center-buy{justify-content:center}
+  .price.big strong{font-size:40px}
+  .tag{position:absolute;bottom:12px;left:12px;font-style:normal;font-size:12px;background:#fff;padding:2px 8px;border-radius:4px}
+  .buildline{list-style:none;margin-top:22px;counter-reset:b;border-inline-start:2px solid var(--ink3);padding-inline-start:22px}
+  .buildline li{counter-increment:b;position:relative;padding:8px 0;font-weight:700}
+  .buildline li::before{content:counter(b);position:absolute;right:-37px;top:8px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .panel-stage{position:relative;max-width:820px;margin:32px auto 0}
+  .callout{position:absolute;background:#fff;border-radius:8px;padding:10px 14px;font-weight:700;font-size:14px;max-width:230px;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+  .callout::after{content:'';position:absolute;width:40px;height:1px;background:var(--ink)}
+  .c1{top:30px;right:-200px} .c1::after{left:-40px;top:50%}
+  .c2{top:150px;left:-210px} .c2::after{right:-40px;top:50%}
+  .c3{bottom:30px;right:-180px} .c3::after{left:-40px;top:50%}
+  .journey{list-style:none;display:grid;grid-template-columns:repeat(3,1fr) 1.2fr;gap:0;margin-top:26px;position:relative}
+  .journey::before{content:'';position:absolute;top:16px;right:0;left:20%;border-top:2px dashed var(--ink3)}
+  .journey li{position:relative;padding-inline-end:24px;font-weight:700}
+  .journey li b{display:flex;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;margin-bottom:12px;position:relative}
+  .journey li.end{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding-top:0}
+  .phone-wrap{display:flex;justify-content:center}
+  .phone{width:260px;aspect-ratio:9/19;border-radius:32px;border:8px solid #bdbdbd}
+  .checklist{list-style:none;margin-top:18px}
+  .checklist li{padding:12px 0;border-top:1px solid var(--line);font-weight:700} .checklist li:first-child{border:0}
+  .checklist li::before{content:'☐ → ☑  ';color:var(--ink3);font-weight:400}
+
+  /* S4 why: points as rows + one rating tile; logos and office as quiet strips */
+  .rows > div{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)} .rows > div:first-child{border:0}
+  .rows .n{font-weight:700;color:var(--ink3);font-size:22px;width:28px;flex:none}
+  .rows b{display:block;font-size:18px}
+  .tile{background:#fff;border-radius:12px;padding:32px}
+  .rating strong{display:block;font-size:44px;margin:6px 0}
+  .logos{display:grid;grid-template-columns:repeat(6,1fr);gap:28px;margin-top:14px}
+  .logos div{height:44px;background:var(--ph);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ink2)}
+  .office{display:flex;gap:32px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+
+  /* S5 audit */
+  .checks > div{padding:14px 0;border-top:1px solid var(--line)} .checks > div:first-child{border:0}
+  .checks b{display:block}
+  .sheet li{list-style:none;padding:12px 0;border-top:1px solid var(--line)} .sheet li:first-child{border:0}
+  .sheet .row{display:flex;justify-content:space-between}
+  .bar{height:8px;background:var(--ph);border-radius:4px;margin-top:6px} .bar i{display:block;height:100%;background:var(--ink3);border-radius:4px}
+
+  /* S6 FAQ */
+  .faq{border-top:1px solid var(--line);padding:18px 0} .faq:first-of-type{border:0}
+  .faq summary{font-weight:700;cursor:pointer;font-size:17px} .faq p{margin-top:8px;color:var(--ink2)}
+
+  /* S7 CTA: white tile (design system) */
+  .cta{background:#fff;border-radius:16px;padding:56px;text-align:center}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">02 · PROPOSAL (same text, same order)</div>
+
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><b>مواقع ويب</b><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<!-- S1 SHARED TOP -->
+<section class="band"><div class="wrap">
+  <div class="ann"><b>S1 · Shared service top</b>Same as the email + SEO pages: photo under a navy wash, breadcrumb pill, title, sub, 2 buttons, trust. Short.</div>
+  <div class="crumb">الرئيسية ‹ تصميم مواقع الويب</div>
+  <h1>شركة تصميم مواقع الويب</h1>
+  <p>نصمم موقعك أو متجرك على أساس واحد: أن يأتيك منه عملاء. أخبرنا عن نشاطك، ونرشّح لك الحل الأنسب وباقته.</p>
+  <div class="ctas"><span class="btn pri">اطلب عرض سعر</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>16 عاماً من الخبرة</span><span>عملاء في مصر والسعودية والخليج</span><span>الدومين والاستضافة لأول سنة</span></div>
+</div></section>
+<nav class="subnav"><ul><li class="on">أعمالنا</li><li>خدمات تصميم المواقع</li><li>لماذا كاتكس</li><li>تحليل مجاني لموقعك الحالي</li><li>الأسئلة الشائعة</li></ul></nav>
+
+<!-- S2 PORTFOLIO -->
+<section class="sec screen"><div class="wrap">
+  <div class="ann"><b>S2 · Our work (KEPT from the live hub)</b>The /services/ cover-flow ring with the real project screenshots: turns by itself every 4s, drag to turn, click the centre one to see it large. Replaces the 5 empty slots.</div>
+  <div class="center"><span class="eyebrow">أعمالنا</span><h2>مواقع أطلقناها لعملائنا</h2></div>
+  <div class="ring">
+    <div class="ph s1"><span>مشروع</span></div><div class="ph s2"><span>مشروع</span></div><div class="ph s3"><span>مشروع (الأمامي، اضغط للتكبير)</span></div><div class="ph s4"><span>مشروع</span></div><div class="ph s5"><span>مشروع</span></div>
+  </div>
+  <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div></section>
+
+<!-- S3 SERVICES: a short intro, then each service gets its own screen and its own idea -->
+<section class="sec alt" id="services" style="padding-bottom:56px"><div class="wrap">
+  <div class="ann"><b>S3 · Services intro</b>Short block, not a full screen: title, lead, the currency switch (it changes every price below) and the "included" line.</div>
+  <div class="svc-head">
+    <div><span class="eyebrow">خدمات تصميم المواقع</span><h2>تصميم مواقع ومتاجر تناسب نشاطك</h2></div>
+    <div><p class="muted">كاتكس كنوز الجيل للتكنولوجيا المتطورة، شركة تصميم مواقع في مصر. نقدم تصميم المواقع الإلكترونية وتطوير مواقع الويب في أربعة حلول، بفريق واحد ومعايير واحدة، والقرارات التقنية مسؤوليتنا.</p>
+      <div style="margin-top:14px"><div class="cur"><span>ج.م</span><span>ر.س</span></div><span class="incl">كل باقة تشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة</span></div></div>
+  </div>
+  <div class="svc-index"><span>01 موقع مخصص</span><span>02 ووردبريس</span><span>03 متجر إلكتروني مخصص</span><span>04 متجر سلة</span></div>
+</div></section>
+
+<!-- S3.1 CUSTOM WEBSITE: idea = "built from scratch" -->
+<section class="sec screen s-custom"><div class="wrap">
+  <div class="ann"><b>S3.1 · Custom website — idea: "built from scratch, not a template"</b>Big device mockup takes half the screen. Next to it the promise, then the 3 ticks as a build line 1→2→3 (design, speed, SEO from day one). Price + button at the end of the line. Visual: a drawn wireframe that turns into the finished site on scroll.</div>
+  <div class="split">
+    <div>
+      <span class="svc-no">01</span>
+      <span class="eyebrow">موقع مخصص</span><h2 class="svc-h">موقع يعكس هوية شركتك، لا قالباً يشبه غيره</h2>
+      <p class="lead">نصمم موقعك ونبرمجه من الصفر حول نشاطك وجمهورك، ليكون سريعاً وواضحاً ويقود الزائر إلى التواصل معك.</p>
+      <ol class="buildline"><li>تصميم خاص بهويتك، بلا قوالب جاهزة</li><li>سرعة عالية وتوافق كامل مع الجوال</li><li>تهيئة أساسية لمحركات البحث من اليوم الأول</li></ol>
+      <div class="buy"><div class="price"><small>يبدأ من</small><strong>2,999 ج.م</strong></div><span class="btn pri">باقات تصميم موقع إلكتروني</span></div>
+    </div>
+    <div class="ph" style="aspect-ratio:5/4"><span>[صورة مشروع موقع شركة على لابتوب وجوال]</span><i class="tag">wireframe ← site (on scroll)</i></div>
+  </div>
+</div></section>
+
+<!-- S3.2 WORDPRESS: idea = "you're in control" -->
+<section class="sec alt screen s-wp"><div class="wrap">
+  <div class="ann"><b>S3.2 · WordPress — idea: "you run it yourself"</b>Centred title on top, then one wide control-panel screenshot in the middle. The 3 ticks are pinned to the screenshot as callouts pointing at the panel (custom theme / add pages yourself / store). Price + button under it.</div>
+  <div class="center" style="max-width:820px;margin:0 auto">
+    <span class="svc-no">02</span>
+    <span class="eyebrow">ووردبريس</span><h2 class="svc-h">موقع تديره بنفسك، دون الرجوع لأحد</h2>
+    <p class="lead">ووردبريس يشغّل أكثر من 40% من مواقع الإنترنت لسبب واحد: أنت تملك المحتوى وتتحكم فيه. نبني موقعك بقالب مصمم لك، ونسلّمك لوحة تحكم عربية تفهمها من أول جلسة.</p>
+  </div>
+  <div class="panel-stage">
+    <div class="ph" style="height:340px"><span>[صورة مشروع ووردبريس بلوحة تحكم]</span></div>
+    <span class="callout c1">قالب مصمم لك خصيصاً، لا قالب جاهز يشبه آلاف المواقع</span>
+    <span class="callout c2">تضيف الصفحات والمقالات والصور بنفسك دون خبرة تقنية</span>
+    <span class="callout c3">متجر ووردبريس متاح ضمن الباقات</span>
+  </div>
+  <div class="buy center-buy"><div class="price"><small>يبدأ من</small><strong>9,999 ج.م</strong></div><span class="btn pri">باقات تصميم مواقع ووردبريس</span></div>
+</div></section>
+
+<!-- S3.3 CUSTOM STORE: idea = "from product to delivered order" -->
+<section class="sec screen s-store"><div class="wrap">
+  <div class="ann"><b>S3.3 · Custom online store — idea: "from showing the product to the order arriving"</b>(the content's own words). A journey across the screen: the 3 ticks are 3 stops on one path (buying → payment, shipping, stock → orders panel). Wide store image above the path. Price + button at the path's end.</div>
+  <div class="split" style="align-items:end">
+    <div>
+      <span class="svc-no">03</span>
+      <span class="eyebrow">متجر إلكتروني مخصص</span><h2 class="svc-h">متجر يُبنى حول طريقة بيعك</h2>
+    </div>
+    <p class="lead">عندما لا تكفيك المنصات الجاهزة، نبني لك متجراً كاملاً يعمل كما تعمل أنت، من عرض المنتج حتى وصول الطلب.</p>
+  </div>
+  <div class="ph" style="height:230px;margin-top:28px"><span>[صورة مشروع متجر إلكتروني مخصص]</span></div>
+  <ol class="journey"><li><b>1</b>تجربة شراء سلسة مصممة لعملائك</li><li><b>2</b>ربط الدفع والشحن والمخزون بأنظمتك</li><li><b>3</b>لوحة لإدارة الطلبات ومتابعة المبيعات</li><li class="end"><div class="price"><small>يبدأ من</small><strong>29,999 ج.م</strong></div><span class="btn pri">باقات تصميم متجر إلكتروني</span></li></ol>
+</div></section>
+
+<!-- S3.4 SALLA: idea = "selling fast" -->
+<section class="sec alt screen s-salla"><div class="wrap">
+  <div class="ann"><b>S3.4 · Salla store — idea: "start selling in the shortest time"</b>A phone with the store on it, and a "ready to sell" checklist that ticks itself on scroll (the 3 ticks). Most compact of the four: the fastest, cheapest store. Price big, button right under.</div>
+  <div class="split">
+    <div class="phone-wrap"><div class="ph phone"><span>[صورة مشروع متجر على سلة]</span></div></div>
+    <div>
+      <span class="svc-no">04</span>
+      <span class="eyebrow">متجر سلة</span><h2 class="svc-h">ابدأ البيع على سلة في أقصر وقت</h2>
+      <p class="lead">نصمم متجرك على منصة سلة ونجهزه للبيع بالكامل، لتستقبل أول طلب بأسرع وقت ممكن.</p>
+      <ul class="checklist"><li>واجهة بتصميم يعكس علامتك التجارية</li><li>تجهيز المنتجات والدفع والشحن</li><li>الاشتراك في منصة سلة باسمك وتحت ملكيتك</li></ul>
+      <div class="buy"><div class="price big"><small>يبدأ من</small><strong>4,999 ج.م</strong></div><span class="btn pri">باقات تصميم متجر سلة</span></div>
+    </div>
+  </div>
+  <p class="center muted" style="margin-top:40px">لم تحدد بعد ما يناسبك؟ <b><u>احجز استشارة مجانية</u></b> ونرشّح لك الأنسب.</p>
+</div></section>
+
+<!-- S4 WHY -->
+<section class="sec screen"><div class="wrap">
+  <div class="ann"><b>S4 · Why Katechs</b>Title + the 4 questions as numbered rows | one white rating tile. Logos as a plain row (no boxes), office line under a divider. One screen instead of three blocks.</div>
+  <div class="split">
+    <div>
+      <span class="eyebrow">لماذا كاتكس</span><h2>كيف تختار أفضل شركة تصميم مواقع في مصر؟</h2>
+      <p class="lead">قبل مقارنة الأسعار بين شركات تصميم مواقع، اسأل عن أربعة أمور. فـأفضل شركة تصميم مواقع إلكترونية لنشاطك هي التي تجيب عنها بوضوح.</p>
+      <div class="rows" style="margin-top:20px">
+        <div><span class="n">1</span><div><b>أعمال حقيقية</b><span class="muted">مشروعات منشورة يمكنك زيارتها، لا تصاميم تجريبية.</span></div></div>
+        <div><span class="n">2</span><div><b>مدة تسليم مكتوبة</b><span class="muted">نتفق على النطاق والجدول الزمني قبل بدء العمل.</span></div></div>
+        <div><span class="n">3</span><div><b>دعم بعد الإطلاق</b><span class="muted">فريق يتابع موقعك بعد التسليم. [أضف: المدة]</span></div></div>
+        <div><span class="n">4</span><div><b>شريك تقني واحد</b><span class="muted">التصميم والبرمجة والاستضافة لدى جهة واحدة.</span></div></div>
+      </div>
+    </div>
+    <div class="tile rating center"><span style="font-weight:700">تقييمات جوجل</span><strong>[المتوسط] ★</strong><span class="muted">من [العدد] تقييماً لعملائنا في مصر والخليج</span><br><span class="btn pri" style="margin-top:20px">اقرأ التقييمات على جوجل</span></div>
+  </div>
+  <p style="margin-top:44px;font-weight:700">تثق بنا علامات تجارية</p>
+  <div class="logos"><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div><div>[شعار]</div></div>
+  <div class="office"><p class="muted">من مقرّنا في القاهرة، نقدّم تصميم مواقع إلكترونية في مصر ودول الخليج. ونختلف عن كثير من شركات تصميم المواقع في مصر بأننا شركة إنشاء مواقع إلكترونية ترافقك من الفكرة حتى ما بعد الإطلاق. وإن كنت تبحث عن شركات تصميم مواقع في القاهرة، يسعدنا استقبالك في مكتبنا.</p><span class="btn sec2" style="flex:none">موقعنا على الخريطة</span></div>
+</div></section>
+
+<!-- S5 AUDIT -->
+<section class="sec alt screen" id="audit"><div class="wrap split">
+  <div class="ann"><b>S5 · Free audit</b>Kept split. The 3 checks become rows with lines (no icon boxes). The score card becomes one white "report sheet"; it keeps the content's own label أرقام توضيحية.</div>
+  <div>
+    <span class="eyebrow">تحليل مجاني لموقعك الحالي</span><h2>لماذا لا يجلب موقعك العملاء؟</h2>
+    <p class="lead">نراجع موقعك الحالي معك في جلسة مدتها 20 دقيقة، ونوضح لك بدقة ما يحتاج إلى تحسين، وهل يكفيه التعديل أم يحتاج إلى موقع جديد. دون أي التزام.</p>
+    <div class="checks" style="margin-top:16px">
+      <div><b>الأداء</b><span class="muted">سرعة الموقع على الجوال وأداؤه التقني.</span></div>
+      <div><b>السيو والفحص التقني</b><span class="muted">ما يعيق ظهورك في نتائج البحث.</span></div>
+      <div><b>التحويل</b><span class="muted">وضوح الرسالة والأزرار وسهولة التواصل.</span></div>
+    </div>
+    <span class="btn pri" style="margin-top:24px">احجز تحليلاً مجانياً</span>
+  </div>
+  <div class="tile sheet">
+    <span class="muted" style="font-weight:700">01</span><p style="font-size:22px;font-weight:700;margin-bottom:10px">فحص الموقع</p>
+    <ul>
+      <li><div class="row"><span>الأداء</span><b>32</b></div><div class="bar"><i style="width:32%"></i></div></li>
+      <li><div class="row"><span>السيو</span><b>36</b></div><div class="bar"><i style="width:36%"></i></div></li>
+      <li><div class="row"><span>تجربة الجوال</span><b>29</b></div><div class="bar"><i style="width:29%"></i></div></li>
+      <li><div class="row"><span>التحويل</span><b>27</b></div><div class="bar"><i style="width:27%"></i></div></li>
+    </ul>
+    <p class="small" style="margin-top:10px">أرقام توضيحية</p>
+  </div>
+</div></section>
+
+<!-- S6 FAQ -->
+<section class="sec"><div class="wrap split atop">
+  <div class="ann"><b>S6 · FAQ</b>Title on the side (stays while you read), questions with divider lines (same as the SEO page).</div>
+  <div class="side-title"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تبدأ</h2><p class="small" style="margin-top:14px">آخر تحديث: [التاريخ]</p></div>
+  <div>
+    <details class="faq" open><summary>ما الخدمات التي تقدمونها في تصميم المواقع؟</summary><p>أربعة حلول: موقع مخصص، وموقع ووردبريس تديره بنفسك ومعه متجر ووردبريس، ومتجر إلكتروني مخصص، ومتجر على سلة. وإن لم تحدد ما يناسبك، نرشّحه لك في استشارة مجانية.</p></details>
+    <details class="faq"><summary>كم تكلفة تصميم الموقع لديكم؟</summary><p>تبدأ الباقات من 2,999 ج.م، وتختلف حسب نوع الموقع وحجمه. ولكل خدمة صفحة توضح باقاتها وما تشمله كل باقة.</p></details>
+    <details class="faq"><summary>هل تختلف الأسعار بين مصر ودول الخليج؟</summary><p>نعم، الأسعار حسب بلد نشاطك. تظهر لك الأسعار بعملة بلدك تلقائياً، ويمكنك تغيير العملة من زر الأسعار.</p></details>
+    <details class="faq"><summary>كم يستغرق تنفيذ الموقع؟</summary><p>يختلف حسب نوع الموقع وحجم المحتوى، ونحدد المدة كتابياً قبل بدء العمل. [أضف: المدة التقريبية لكل نوع]</p></details>
+    <details class="faq"><summary>هل الدومين والاستضافة ضمن الباقة؟</summary><p>نعم. كل باقة تشمل الدومين والاستضافة والبريد الإلكتروني لأول سنة، ويختلف عدد حسابات البريد حسب الباقة.</p></details>
+    <details class="faq"><summary>هل يمكنكم تقييم موقعي الحالي؟</summary><p>نعم، دون مقابل. احجز استشارة مدتها 20 دقيقة، ونوضح لك ما يحتاجه موقعك بالتحديد.</p></details>
+  </div>
+</div></section>
+
+<!-- S7 CTA -->
+<section style="padding:0 0 96px"><div class="wrap">
+  <div class="cta" style="position:relative">
+    <div class="ann"><b>S7 · Closing CTA</b>White tile (design system), not the dark slab.</div>
+    <h2>جاهز لإطلاق موقعك؟</h2>
+    <p class="muted" style="margin:10px auto 26px;max-width:560px">أخبرنا عن نشاطك، ونرسل لك الحل المقترح وعرض السعر خلال [أضف: مدة الرد].</p>
+    <span class="btn pri">اطلب عرض سعر</span> <span class="btn sec2">تحدث معنا على واتساب</span>
+  </div>
+</div></section>
+
+<footer><div class="wrap grid g4">
+  <div><b style="color:#fff">KATECHS</b> <small>WEBSITE SOLUTIONS</small></div>
+  <div><h4>تصميم المواقع</h4><ul><li>موقع مخصص</li><li>مواقع ووردبريس</li><li>متجر إلكتروني مخصص</li><li>متجر سلة</li></ul></div>
+  <div><h4>روابط هامة</h4><ul><li>الرئيسية</li><li>من نحن</li><li>اتصل بنا</li></ul></div>
+  <div><h4>تواصل</h4></div>
+</div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

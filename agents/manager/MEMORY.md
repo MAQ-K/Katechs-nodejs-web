@@ -95,6 +95,11 @@ _Updated 2026-12-05_
      one file per section, `styles.js` scoped), view `/lab/pages/<page>/`.
   4. Round 2: interactions + drawn visuals (no invented copy, no fake numbers, no icons, reduced motion).
   5. Check by screenshots at 1440 and 390 + text script; log rounds in the page's NOTES.md.
+  6. **When a page design is done, list its needed visuals in `docs/visuals/NEEDED.md`** (owner rule
+     2026-12-06): "in the page … / in the section … / a visual that expresses …" + the stand-in now.
+- **Section patterns (owner 2026-12-06):** shared `app/design-pages/patterns.js` (flat navy lines, no glow or
+  gradient; some sections yes, some no; one navy section allowed). Reuse on other pages.
+- One currency on service pages: ج.م only (owner 2026-12-06).
 - **Think with the user, don't jump to execution** (2026-11-19, user correction). When they share a plan
   or a problem, help figure out the solution: ask, lay out options and trade-offs, point out gaps. Don't
   answer with a schedule or start building unless they ask for that.
