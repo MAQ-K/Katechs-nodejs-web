@@ -72,3 +72,9 @@ Checked: screenshot at 1440. Phone width not checked (headless Chrome won't go b
   "make anything in it"):** `Intro.js` keeps the old hero look with its own text, `intro` in data.js: a
   **Manager draft, not from the source** (pill "ابدأ من هنا", title about the free 20-minute analysis).
   Replace when the real text comes. `ServiceSubNav` now also takes a section's `data-subnav` as its label.
+
+## Responsive pass — 2026-12-07 (planner T-065…T-068)
+Checked by `app/scripts/responsive-check.mjs` (360/390/768/1024: sideways overflow, text < 14px, taps < 44px, stretched images) + screenshots. No sideways overflow at any size.
+- Fixed (`./responsive.js`): cases heading/lead gap on phone+tablet (84px → 44px); services two per row on tablet (576–991).
+- Shared: sub-nav pills 41 → 44px tall on touch (`../service-top.js`, every service page).
+- Left as is: 12–13px tags/labels (badges, metric labels); 8 service tiles stack long on phone.

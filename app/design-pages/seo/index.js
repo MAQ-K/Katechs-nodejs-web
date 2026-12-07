@@ -4,6 +4,7 @@ import Navbar from "../../components/Layouts/Navbar";
 import Footer from "../../components/Layouts/Footer";
 import { EDS_CSS } from "../system";
 import { SEO_CSS } from "./styles";
+import { SEO_RESP_CSS } from "./responsive";
 import source from "../../data/content-new/seo-v2-quote"; // title, meta and JSON-LD only, from the team's page
 import Hero from "./sections/Hero";
 import Intro from "./sections/Intro";
@@ -52,7 +53,7 @@ export default function SeoDesign() {
           <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: j }} />
         ))}
       </Head>
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + SEO_CSS + SERVICE_TOP_CSS + SEO_TOP_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + SEO_CSS + SERVICE_TOP_CSS + SEO_TOP_CSS + SEO_RESP_CSS }} />
       <div className="seo-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
       <main className="eds seo" dir="rtl">

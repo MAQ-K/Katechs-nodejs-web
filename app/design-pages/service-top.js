@@ -72,6 +72,7 @@ html { --wsv-nav-h: 138px; }
   color: var(--eds-heading, #0A1F44); text-decoration: none; transition: background .3s, color .3s; }
 .svc-subnav a:hover { color: #0b8fb0; }
 .svc-subnav a[aria-current="true"] { background: #1DD3F8; color: #0A1F44; }
+@media (pointer: coarse) { .svc-subnav a { padding: 10px 14px; } } /* 44px tap target on touch (responsive pass 2026-12-07) */
 section.cn-arrive > * { animation: svcArrive .75s cubic-bezier(.22,1,.36,1); }
 @keyframes svcArrive { from { opacity: .8; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { section.cn-arrive > * { animation: none; } }

@@ -112,7 +112,29 @@ section by section when that brief starts.
 
 | # | Section | The visual must express | Now (stand-in) | Kind | Status |
 |---|---------|-------------------------|----------------|------|--------|
-| P1 | المنصات | Our apps running on Android and iPhone | Old orbit with the homepage app screens | Real app screens | placed (screens are homepage ones) |
+| P1 | المنصات | Our apps running on Android and iPhone | 3D orbit with 6 drawn screens | Real app screens | needed (drawn stand-ins) |
 | P2 | ماذا نقدم | The client sees the designed screens before code | Drawn phone, design wipes over the wireframe | Keep drawn or short loop | needed (owner: keep drawn?) |
 | P3 | أعمالنا | 3 apps: name, sector, platform | 3 empty slots | Real app screenshots | needed |
 | P4 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
+
+## Breadcrumb images — every service page (owner note, 2026-12-07)
+
+| # | Page | The visual must express | Now (stand-in) | Kind | Status |
+|---|------|-------------------------|----------------|------|--------|
+| B1 | Hosting | The hosting service, behind the top title | The same shared photo on all | Wide image (text sits on it) | needed |
+| B2 | Email | Company email | same | same | needed |
+| B3 | Web services (hub) | Websites and stores | same | same | needed |
+| B4 | Custom website | A site made for one company | same | same | needed |
+| B5 | WordPress | A site you manage yourself | same | same | needed |
+| B6 | Online store | Selling online | same | same | needed |
+| B7 | Salla store | A Salla store | same | same | needed |
+| B8 | App development | A mobile app | same | same | needed |
+| B9 | SEO | Being found in search | same | same | needed |
+| B10 | Digital marketing | Reaching customers | same | same | needed |
+
+## Company pages — about us, contact, terms and privacy, jobs (R1 2026-12-07, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| C1 | About us / من نحن | The real team or office: there are people behind the company | 3 real project mockups + facts panel | Photo | needed (optional now) |
+| C2 | All four / top | The page's subject, behind the title | The shared photo | Wide image | needed |

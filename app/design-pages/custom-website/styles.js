@@ -173,6 +173,14 @@ export const CW_CSS = `
   .cw-form { grid-template-columns: 1fr; }
 }
 @media (max-width: 575px) { .cw-tl { grid-template-columns: 1fr; } }
+/* responsive pass 2026-12-07 (T-067), shared by every kit page: */
+@media (min-width: 576px) and (max-width: 991px) {
+  /* tablet: plans two per row instead of one half-empty card per row; an odd last one sits centred */
+  .cw-plans { grid-template-columns: 1fr 1fr; align-items: stretch; }
+  .cw-plans > .cw-plan:nth-last-child(1 of .cw-plan):nth-child(odd of .cw-plan):not(.best),
+  .cw-plans > .cw-plan:nth-child(even of .cw-plan):has(+ .cw-plan.best:nth-last-child(1 of .cw-plan)) { /* best is moved first */ grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); }
+}
+@media (pointer: coarse) { .cw-more summary { padding: 12px 0; } } /* 44px tap target */
 @media (prefers-reduced-motion: reduce) {
   .cw-load b, .cw-phone > i, .cw-phone > .cw-row, .cw-tl::after, .cw-step-draw, .cw-book .ap.new { transition: none !important; }
   .cw-sys.seo-rv:not(.seo-in) .cw-book .ap.new { opacity: 1; transform: none; }

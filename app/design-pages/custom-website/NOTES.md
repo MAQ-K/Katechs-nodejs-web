@@ -49,3 +49,8 @@ Checked: text script (all 192 data strings render), screenshots 1440×900 per se
 - S4: the slot grid is replaced by a drawn booking app (navy window bar, client list, a week of appointments; a new
   cyan appointment drops in on view).
 - S6 standards: each one is a tile with a light simple border.
+
+## Responsive pass — 2026-12-07 (planner T-065…T-068)
+Checked by `app/scripts/responsive-check.mjs` (360/390/768/1024: sideways overflow, text < 14px, taps < 44px, stretched images) + screenshots. No sideways overflow at any size.
+- Shared kit (`./styles.js`, used by every web-services page + hosting/app/marketing): plans two per row on tablet, an odd last plan centred; "كل المواصفات" 44px on touch.
+- `../online-store/styles.js`: .os-plans stays two per row down to 576 (salla + store).

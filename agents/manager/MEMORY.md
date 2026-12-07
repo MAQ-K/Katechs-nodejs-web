@@ -2,6 +2,17 @@
 
 ## Where we left off
 _Updated 2026-12-07_
+- **2026-12-07 responsive pass 1 (T-065…T-068, review):** SEO, email, the other 8 service pages, 4 sub pages. Tool:
+  `app/scripts/responsive-check.mjs` (run with `node --experimental-websocket`, Node 20). Per-page fixes live in
+  `<page>/responsive.js` (seo, emails-new) or the shared kit styles. **Open for the owner:** shared navbar is cramped
+  at 768–1199 (2-line menu), footer links 27px tall, WhatsApp/back-to-top buttons cover text on phones (all
+  Layouts = live site); long plan stacks on phone (carousel?); privacy contents box on phone. Homepage (T-058) not done.
+- **Owner note (2026-12-07): each service page needs a breadcrumb image** (T-063, list in `docs/visuals/NEEDED.md`).
+- **2026-12-07: about-us, contact, privacy-policy, jobs built (R1, in review, T-062)** at `/lab/pages/<key>/`, shared
+  shell `app/design-pages/company/`. Waiting on the owner: review, privacy-policy approval, open points in NOTES.md.
+- **Urgent: the contact form's reCAPTCHA key fails ("Invalid key type"), today's page too** (T-064).
+- **2026-12-07 review round 2:** hosting and app fixes done, in review. **Marketing note still open:** it arrived cut
+  off ("make the visual in the left in the 1st section hav…") — get the rest from the owner.
 - **2026-12-07: app, marketing, hosting pages built (R1, in review, T-061)** at `/lab/pages/app-development/`,
   `/lab/pages/digital-marketing/`, `/lab/pages/hosting/`. Content was written by the Manager from the keyword sheets
   (`content/App-Services/`, `content/Digital-Marketing-Services/`, `content/Hosting-Services/`, each with SEO-NOTES.md

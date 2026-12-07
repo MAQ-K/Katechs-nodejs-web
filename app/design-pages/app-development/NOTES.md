@@ -17,7 +17,15 @@ Page idea: "see it before it is built".
 - Plans: one app / two apps / two apps + dashboard drawings. أعمالنا: 3 empty slots.
 - Checks: text script 162/162; 1440 + 390 screenshots; no overflow at 390.
 
+## R2 — 2026-12-07 (owner review)
+- "قبل أن تبدأ": the two drawn phones are now real handsets (metal rim, side buttons, island); ours shows an app
+  screen, the ready-made one a bare grey template (`RealPhone` in `../svc-kit/Draw.js`).
+- "المنصات" now matches the HOMEPAGE's app section: talk right, 3 tiles under it, bigger 3D phones left, glowing
+  border (reuses `../homepage-original/overrides.js` + `phones3d.js`). Added the WhatsApp button, as on the homepage.
+- New phone screens, drawn, no numbers or prices: `public/images/design/app-screens/` (store, food, booking,
+  tracking, courses, chat). `AppServices` got an optional `screens` prop; the homepage is unchanged.
+
 ## Open
 - Stack + store account questions in `content/App-Services/SEO-NOTES.md`; app screenshots for أعمالنا.
-- The orbit phones show the homepage app screens (the only real ones we have).
+- The phone screens are drawn stand-ins until we have real app screenshots.
 - Google rating numbers + link. Form endpoint.

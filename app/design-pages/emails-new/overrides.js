@@ -32,6 +32,7 @@ export const EPO_CSS = `
   background: #1DD3F8 !important; color: #0A1F44 !important; border-color: transparent !important;
 }
 .epo .cn-root .cn-subnav a[aria-current="true"] { background: #1DD3F8 !important; color: #0A1F44 !important; }
+@media (pointer: coarse) { .epo .cn-root .cn-subnav a { padding: 10px 14px !important; } } /* 44px tap target (responsive pass 2026-12-07) */
 
 /* 4. mustard highlight under the key words of section titles (../marks.js) */
 .epo mark.hpo-mark { all: unset; display: inline; font: inherit; color: inherit; background: linear-gradient(transparent 62%, rgba(224,168,46,.55) 62%); padding: 0 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }

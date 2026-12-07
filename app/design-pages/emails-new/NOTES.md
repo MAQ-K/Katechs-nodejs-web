@@ -34,3 +34,9 @@
   hero link to a section on the page ("اختر خطتك" → `#plans`) now glides there with the sub-nav's eased
   scroll + arrive animation (only if the target section exists). `arrive()` is now exported from
   `components/ContentNew/ContentPage.js` (export only, no behaviour change).
+
+## Responsive pass — 2026-12-07 (planner T-065…T-068)
+Checked by `app/scripts/responsive-check.mjs` (360/390/768/1024: sideways overflow, text < 14px, taps < 44px, stretched images) + screenshots. No sideways overflow at any size.
+- Fixed (`./responsive.js`): S2 problems on phone/tablet = one column, number beside title, no card padding (was 84px empty gaps, 2+1 on tablet); S2 laptop picture bigger on phone.
+- Sub-nav pills 44px on touch (`./overrides.js`).
+- Left as is: S3 feature cards mix start/centre alignment on phone (bento from desktop).

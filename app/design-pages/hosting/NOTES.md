@@ -18,6 +18,10 @@ Page idea: "your site never goes down". One navy section = the free transfer.
 - Main FAQ (centred), white closing form.
 - Checks: text script 161/161 (the search placeholder is an attribute); 1440 + 390 screenshots; no overflow at 390.
 
+## R2 — 2026-12-07 (owner review)
+- Domain search: the button now fills the left end of the bar, full height.
+- "لماذا الاستضافة مهمة": the loading browser window is bigger (600 × 440 max). Nothing else changed there.
+
 ## Open
 - Domain search does nothing yet (no lookup endpoint). Decide: link to the order page, or a real WHOIS lookup.
 - Facts to confirm in `content/Hosting-Services/SEO-NOTES.md` (prices, billing period, extensions, activation time).

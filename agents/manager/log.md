@@ -2,7 +2,27 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-12-07 (responsive pass)
+- Owner: check responsive on all finished pages; method agreed (360/390/768/1024/1440, one-screen rule desktop only,
+  script sweep + screenshots + fixes + owner phone check). Done: SEO, email, 8 other service pages, 4 sub pages.
+- No sideways overflow anywhere. Fixed: SEO cases gap + services 2-up on tablet; email problems list on phone/tablet;
+  sub-nav / plan details / sub-page links 44px taps; kit plans 2-up on tablet (odd one centred).
+- Files: app/scripts/responsive-check.mjs (new), app/design-pages/seo/{responsive.js (new), index.js, NOTES.md},
+  emails-new/{responsive.js (new), index.js, overrides.js, NOTES.md}, service-top.js, custom-website/{styles.js, NOTES.md},
+  online-store/styles.js, company/styles.js, about-us/NOTES.md, agents/manager/{planner.json, MEMORY.md, log.md}.
+- Open: shared navbar 768–1199, footer taps, floating buttons (Layouts = live site, owner decides); homepage T-058.
+
 ## 2026-12-07
+- Built the four company pages (content + design + responsive) and noted the service pages' breadcrumb images.
+- Files: `app/design-pages/{company,about-us,contact,privacy-policy,jobs}/**`, `app/pages/lab/pages/{about-us,contact,privacy-policy,jobs}.js`,
+  `docs/visuals/NEEDED.md`, `agents/manager/{MEMORY.md,log.md,planner.json}`.
+- Open: owner review; reCAPTCHA key (T-064); expired date on the Zoho job form; privacy policy approval.
+- Review round 2 (owner): hosting search button + bigger loading window; app page real-looking phones, "المنصات"
+  matched to the homepage, new drawn screens. Checked at 1440 and 390.
+- Files: `app/design-pages/{app-development/{index.js,NOTES.md},svc-kit/{Draw.js,styles.js},hosting/{styles.js,NOTES.md}}`,
+  `app/components/HpNew/AppServices.js`, `app/public/images/design/app-screens/*.svg`, `docs/visuals/NEEDED.md`,
+  `agents/manager/{MEMORY.md,log.md,planner.json}`.
+- Open: the marketing note arrived cut off ("the visual in the left in the 1st section hav…").
 - Wrote SEO content for the app, marketing and hosting pages from the keyword sheets, then wireframes (owner: "great").
 - Owner asked: reuse the old hosting feature grid and the old app "المنصات" band; make the old app page's FAQ the
   main FAQ (keep the current one as "old FAQ"); thinner card shadows; remove ج.م/ر.س from all service pages.

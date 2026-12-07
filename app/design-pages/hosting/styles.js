@@ -1,10 +1,12 @@
 // HS_CSS: the hosting page's own sections (domain search, the old-page feature grid). Scoped under main.hs.
 export const HS_CSS = `
-.hs .hs-search { display: flex; gap: 8px; max-width: 720px; margin: 36px auto 0; padding: 8px; background: var(--eds-surface); border-radius: 999px; box-shadow: var(--eds-raise); }
+.hs .hs-search { display: flex; gap: 8px; max-width: 720px; min-height: 68px; margin: 36px auto 0; background: var(--eds-surface); border-radius: 999px; overflow: hidden; box-shadow: var(--eds-raise); }
 .hs .hs-search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 0 22px; font: inherit; font-size: 17px; color: var(--eds-heading); outline: none; }
 .hs .hs-search input::placeholder { color: var(--eds-disabled); }
 .hs .hs-search:focus-within { box-shadow: var(--eds-raise), 0 0 0 2px var(--eds-navy); }
-.hs .hs-search .eds-btn { flex: none; }
+.hs .hs-search .eds-btn { flex: none; align-self: stretch; margin: 0; padding-inline: 40px; border-radius: 0; font-size: 17px; }
+.hs .hs-search .eds-btn:active { transform: none; }
+.hs .hs-search .eds-btn:focus-visible { outline-offset: -5px; }
 .hs .hs-domain .kit-chips { margin-top: 18px; }
 .hs .hs-three .hub-rows { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; margin-top: 44px; }
 .hs .hs-three .hub-rows > li, .hs .hs-three .hub-rows > li + li { border-top: 1px solid rgba(15,23,42,.08); }
@@ -43,6 +45,7 @@ export const HS_CSS = `
   .hs .hs-fgrid > li:nth-child(2n) { border-inline-start: 0; }
   .hs .hs-fgrid > li:nth-child(2) { border-top: 1px solid rgba(15,23,42,.08); }
   .hs .hs-search { border-radius: 16px; flex-direction: column; }
-  .hs .hs-search input { padding: 12px 14px; }
+  .hs .hs-search input { padding: 18px 16px; }
+  .hs .hs-search .eds-btn { min-height: 52px; }
 }
 `;

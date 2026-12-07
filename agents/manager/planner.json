@@ -990,7 +990,70 @@
       "plan": "qs41u8zpugmwngldiz",
       "agent": "Manager",
       "due": "",
-      "notes": "2026-12-07: owner gave keyword sheets (content/last pages keywords/). Manager wrote the content: content/App-Services/, content/Digital-Marketing-Services/, content/Hosting-Services/ (each page HTML with title, meta, JSON-LD + SEO-NOTES.md with keyword map and facts to confirm). Wireframes in new-design-system/wireframes/app-development|digital-marketing|hosting/02-proposal.html (same design as the other service pages). Waiting for the owner: content + layout approval, then build in app/design-pages/. | 2026-12-07 later: owner said \"great\" + reuse the old hosting feature grid and the old app المنصات band; built all 3 in app/design-pages/{hosting,digital-marketing,app-development} on a shared kit app/design-pages/svc-kit/ (view /lab/pages/<key>/). Text check 0 missing, 1440+390 screenshots. Same day: design system = new main FAQ (centred, old app page style; old one kept as \"old FAQ\"), thinner card shadows, ج.م/ر.س switch removed from emails-new + hub. Open: facts in each SEO-NOTES.md, domain search endpoint, real visuals (docs/visuals/NEEDED.md)."
+      "notes": "2026-12-07: owner gave keyword sheets (content/last pages keywords/). Manager wrote the content: content/App-Services/, content/Digital-Marketing-Services/, content/Hosting-Services/ (each page HTML with title, meta, JSON-LD + SEO-NOTES.md with keyword map and facts to confirm). Wireframes in new-design-system/wireframes/app-development|digital-marketing|hosting/02-proposal.html (same design as the other service pages). Waiting for the owner: content + layout approval, then build in app/design-pages/. | 2026-12-07 later: owner said \"great\" + reuse the old hosting feature grid and the old app المنصات band; built all 3 in app/design-pages/{hosting,digital-marketing,app-development} on a shared kit app/design-pages/svc-kit/ (view /lab/pages/<key>/). Text check 0 missing, 1440+390 screenshots. Same day: design system = new main FAQ (centred, old app page style; old one kept as \"old FAQ\"), thinner card shadows, ج.م/ر.س switch removed from emails-new + hub. Open: facts in each SEO-NOTES.md, domain search endpoint, real visuals (docs/visuals/NEEDED.md). | 2026-12-07 review round 2: hosting (search button, bigger loading window) and app (real phones, platforms like the homepage, new screens) done, in review. Marketing: owner's note was cut off, waiting for the rest."
+    },
+    "T-062": {
+      "title": "9c · About us, contact, terms/privacy, jobs: new content + design",
+      "status": "review",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "2026-12-07: built R1 at /lab/pages/{about-us,contact,privacy-policy,jobs}/. Live pages untouched. Open points in each NOTES.md."
+    },
+    "T-063": {
+      "title": "Breadcrumb image for each service page",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Art Director",
+      "due": "",
+      "notes": "Owner note 2026-12-07. List: docs/visuals/NEEDED.md (B1-B10)."
+    },
+    "T-064": {
+      "title": "Contact form cannot be sent: reCAPTCHA 'Invalid key type'",
+      "status": "todo",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "Seen 2026-12-07 on local /contact/ and the new design. Needs a v2 checkbox key from the owner; check the live site."
+    },
+    "T-065": {
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "title": "R · Responsive: SEO page",
+      "status": "review",
+      "notes": "Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+    },
+    "T-066": {
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "title": "R · Responsive: new email page",
+      "status": "review",
+      "notes": "Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+    },
+    "T-067": {
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "title": "R · Responsive: other service pages (hosting, app, marketing, hub, salla, custom, store, wordpress)",
+      "status": "review",
+      "notes": "Shared svc-kit + service-top first. Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+    },
+    "T-068": {
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "title": "R · Responsive: sub pages (about, contact, jobs, privacy)",
+      "status": "review",
+      "notes": "Shared company/ shell first. Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
     }
   },
   "notes": {
@@ -1033,12 +1096,19 @@
       "y": 0.17877155172413794,
       "z": 56,
       "created": "2026-11-22T12:31:31.173Z"
+    },
+    "bcimg2026120700": {
+      "text": "each service page needs a breadcrumb image",
+      "color": "yellow",
+      "x": 0.6,
+      "y": 0.15,
+      "z": 50
     }
   },
   "agents": {
     "atlas": {
       "file": "MANAGER.md",
-      "lastUsed": "Built app, marketing, hosting design pages; FAQ + shadow update",
+      "lastUsed": "Built the four company pages (about, contact, privacy, jobs)",
       "lastUsedOn": "2026-12-07",
       "md": "# Manager\n\nThe one you talk to every time you start work. Every Claude Code session in this repo starts as the Manager.\n\n## Files (source of truth, in the repo)\n- `agents/manager/MANAGER.md` — role and session routine\n- `agents/manager/MEMORY.md` — its own memory, loaded automatically\n- `agents/manager/log.md` — one entry per session\n\n## Owns\n- The plan, priorities and deadlines\n- This planner (`agents/manager/planner.json`): keeps tasks, notes and agents true\n- The team: briefs each agent, reviews the work, records what they did\n\n## Every session\n- **Start:** reads memory + planner, tells you where you left off in 5 lines or less\n- **End:** updates the planner, its memory and the log, and lists files for you to push\n\n## Never\n- Runs git\n- Marks work done before you've seen it\n- Builds a guess from an unclear sketch without asking\n",
       "name": "Manager",

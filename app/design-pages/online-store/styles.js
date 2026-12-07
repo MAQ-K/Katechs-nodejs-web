@@ -86,10 +86,9 @@ export const OS_CSS = `
   .os-path-draw { width: 110px; }
   .os-journey::before, .os-token { display: none; }
   .os-stations { grid-template-columns: 1fr; gap: 44px; }
-  .os-plans { grid-template-columns: 1fr; }
   .os-checkout { display: none; }
 }
-@media (max-width: 575px) { .os-facts { grid-template-columns: 1fr; gap: 10px; } }
+@media (max-width: 575px) { .os-facts { grid-template-columns: 1fr; gap: 10px; } .os-plans { grid-template-columns: 1fr; } } /* plans: 2 per row down to tablet (responsive pass 2026-12-07) */
 @media (prefers-reduced-motion: reduce) {
   .os-token, .os-st-orders .o.new, .os-checkout .pay b { transition: none !important; }
   .os-journey.seo-rv:not(.seo-in) .os-token { right: calc(83.4% - 15px); }

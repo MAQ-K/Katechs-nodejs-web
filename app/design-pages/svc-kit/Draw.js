@@ -76,6 +76,15 @@ export const Phone = ({ dashed, cls = "" }) => (
     <i className="d" /><i className="b" /><span className="cw-row"><i /><i /><i /></span><i /><i className="s" />
   </span>
 );
+// app · custom vs template: a real handset (metal rim, side buttons, island). No screen = a bare grey template.
+export const RealPhone = ({ screen }) => (
+  <span className="kit-real">
+    <span className="scr">
+      {screen ? <img src={screen} alt="" /> : <span className="tpl"><i /><i className="b" /><span><i /><i /></span><i /><i /><i className="c" /></span>}
+    </span>
+    <span className="isl" />
+  </span>
+);
 // app · what we do: the designed screen wipes down over the dashed wireframe
 export const Morph = () => (
   <span className="kit-morph" aria-hidden="true">

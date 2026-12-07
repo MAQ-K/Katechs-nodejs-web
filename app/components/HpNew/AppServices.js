@@ -80,7 +80,7 @@ const STREAKS = [
 // in from / out to them instead of cutting hard to navy ("break the contrast").
 // When `features` are given the bullet list moves into them, so the text
 // column no longer repeats it.
-const AppServices = ({ content = appServices, features, phonesFirst = false, fade }) => {
+const AppServices = ({ content = appServices, features, phonesFirst = false, fade, screens }) => {
   const points = features ? [] : content.points || [];
   const cls = ["hp-app", features && "is-three", phonesFirst && "is-phones-first"]
     .filter(Boolean)
@@ -172,7 +172,7 @@ const AppServices = ({ content = appServices, features, phonesFirst = false, fad
           <span className="hp-app-ring" aria-hidden="true" />
           <div className="app-platforms hp-app-orbit-host">
             <AppOrbit
-              screenImage={{
+              screenImage={screens || {
                 // Labels are hidden on the homepage; keys only pick the slot.
                 "متجر إلكتروني": "/images/homepage/app-reports.jpeg",
                 "حجز مواعيد": "/images/homepage/app-booking.jpeg",

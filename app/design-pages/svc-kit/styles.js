@@ -30,14 +30,15 @@ export const KIT_CSS = `
 .kit-stepbars b:nth-child(3) { height: 40%; } .kit-stepbars b:nth-child(4) { height: 70%; }
 
 /* hosting: slow browser */
-.kit-browser { justify-self: center; width: 100%; max-width: 440px; padding: 14px; gap: 10px; box-shadow: var(--eds-raise); }
-.kit-browser .dots { display: flex; gap: 5px; } .kit-browser .dots i { width: 9px; height: 9px; border-radius: 50%; }
-.kit-browser .load { height: 4px; border-radius: 2px; background: rgba(15,23,42,.08); overflow: hidden; }
+.kit-browser { justify-self: center; width: 100%; max-width: 600px; min-height: 440px; align-content: space-between; padding: 22px; gap: 16px; box-shadow: var(--eds-raise); }
+.kit-browser .dots { display: flex; gap: 5px; } .kit-browser .dots i { width: 12px; height: 12px; border-radius: 50%; }
+.kit-browser .load { height: 6px; border-radius: 2px; background: rgba(15,23,42,.08); overflow: hidden; }
 .kit-browser .load b { display: block; height: 100%; width: 30%; background: var(--eds-cyan); animation: kit-crawl 6s var(--eds-ease) infinite; }
 @keyframes kit-crawl { 0% { width: 4%; } 70% { width: 34%; } 100% { width: 36%; } }
-.kit-browser .spin { width: 46px; height: 46px; margin: 8px auto; border-radius: 50%; border: 4px solid rgba(15,23,42,.08); border-top-color: var(--eds-navy); animation: kit-spin 1.1s linear infinite; }
+.kit-browser .spin { width: 72px; height: 72px; margin: 18px auto; border-radius: 50%; border: 6px solid rgba(15,23,42,.08); border-top-color: var(--eds-navy); animation: kit-spin 1.1s linear infinite; }
 @keyframes kit-spin { to { transform: rotate(360deg); } }
-.kit-browser .fade { display: grid; gap: 7px; opacity: .3; }
+.kit-browser .fade { display: grid; gap: 14px; opacity: .3; }
+.kit-browser .fade i.b { height: 90px; }
 
 /* hosting: plans */
 .kit-accts { display: grid; grid-template-columns: repeat(5, 15px); gap: 5px; }
@@ -115,6 +116,21 @@ export const KIT_CSS = `
 .kit-tiles4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 40px; }
 .kit-tiles4 > li { list-style: none; padding: 22px 24px; border-radius: 12px; border: 1px solid rgba(15,23,42,.1); background: rgba(255,255,255,.45); }
 .kit-tiles4 .eds-h3 { margin-bottom: 4px; }
+
+/* app: the real handset in "custom or template" */
+.kit-real { position: relative; display: block; width: 128px; aspect-ratio: 390 / 812; margin: 0 auto; padding: 6px; border-radius: 26px;
+  background: linear-gradient(145deg, #e4e7ec, #6b7079 22%, #2b2e34 50%, #8d939c 78%, #3c4047); box-shadow: 0 18px 28px -16px rgba(15,23,42,.55), inset 0 0 0 1px rgba(255,255,255,.3); }
+.kit-real::before, .kit-real::after { content: ""; position: absolute; width: 3px; border-radius: 2px; background: #7d828a; }
+.kit-real::before { left: -3px; top: 50px; height: 24px; box-shadow: 0 32px 0 #7d828a; }
+.kit-real::after { right: -3px; top: 66px; height: 40px; }
+.kit-real .scr { display: block; height: 100%; border: 3px solid #05070a; border-radius: 21px; background: #fff; overflow: hidden; }
+.kit-real img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.kit-real .isl { position: absolute; top: 13px; left: 50%; width: 34px; height: 10px; margin-left: -17px; border-radius: 99px; background: #05070a; }
+.kit-real .tpl { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 28px 9px 10px; }
+.kit-real .tpl i { display: block; height: 8px; border-radius: 4px; background: #dde1e7; }
+.kit-real .tpl i.b { height: 62px; border-radius: 8px; }
+.kit-real .tpl span { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .kit-real .tpl span i { height: 40px; border-radius: 7px; }
+.kit-real .tpl i.c { height: 20px; margin-top: auto; border-radius: 99px; }
 
 /* work slots (no real material yet) */
 .kit-slot-list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; }
