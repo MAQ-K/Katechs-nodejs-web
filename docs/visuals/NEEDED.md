@@ -11,6 +11,35 @@ Status: `needed` · `requested` (brief written) · `in work` · `delivered` · `
 
 ---
 
+## Image design or video? (analysis, 2026-12-07, owner request — owner has not confirmed)
+
+**Rule.** Ask what the visitor must *see*:
+- **Video** — a change over time (before → after, a sequence, a process) or a real person speaking. Needs the Video
+  Producer. Costs more, so only when one still can't carry it.
+- **Image design** — one idea understood in one glance: a device mockup, an illustration, a poster. Needs the
+  designer / Art Director.
+- **Real material, framed** — proof (screenshots, logos, client photos, ratings). Comes from the owner; the designer
+  only frames and tidies it. Never redrawn.
+- **Keep drawn in code** — already done in the page; no new work unless the owner asks.
+
+| Page | Video | Image design | Real material (owner) | Keep drawn |
+|------|-------|--------------|-----------------------|------------|
+| **SEO** | S2 competitor explainer, S5 client testimony | S1 hero (or short loop) | S3, S4, S6 screenshots | SEO-vs-ads graphic, steps timeline |
+| **Hub** | none | H1–H4 device mockups (built from real projects) | H5 logos | — |
+| **Custom website** | none (C5 could be a short loop later) | C5 phone mockup | C2, C3, C4 screenshots, C7 rating | C1, C6 (owner decides) |
+| **Email** | E1 three problems, E3 phone setup, E5 client story (if filmed) | E6 link preview | E2 panel screenshot, E4 logos | — |
+| **Homepage** (draft) | none | HP1, HP2, HP4, HP5, HP6 | HP3 app screens, HP7 projects, HP8 logos | — |
+
+**Totals:** 5 videos (S2, S5, E1, E3, E5) · about 15 image designs · about 12 real-material items · 4 drawn stay.
+
+**Why only these are video:** each one is a story in time (problem → fix, steps on a phone) or a real voice. Every
+hub and homepage section is one idea, so a still image is enough and lighter on the page.
+
+**Open for the owner:** S1 and C5 as still or short loop · whether E5/S5 can be filmed at all · whether the homepage
+gets any video (e.g. a hero loop).
+
+---
+
 ## Web services hub — `/lab/pages/hub/` (design done 2026-12-06)
 
 | # | Section | The visual must express | Now (stand-in) | Kind | Status |
