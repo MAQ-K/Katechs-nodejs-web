@@ -874,7 +874,7 @@
       "plan": "qs41u8zpugmwngldiz",
       "agent": "atlas",
       "due": "",
-      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-12-06: started with the custom website page (wireframe method; content = Website-Custom/katechs-custom-website_1.html). 2026-12-06: custom website page built (/lab/pages/custom-website/, in review). 2026-12-06: WordPress page built (/lab/pages/wordpress/, in review). Online store page built (/lab/pages/online-store/, in review; owner: no table in S2). Next: Salla."
+      "notes": "/web-design-new/**. Same rules as T-050: keep the content team's text exactly; the prototype is a starting point, not the target; use the new theme. 2026-12-06: started with the custom website page (wireframe method; content = Website-Custom/katechs-custom-website_1.html). 2026-12-06: custom website page built (/lab/pages/custom-website/, in review). 2026-12-06: WordPress page built (/lab/pages/wordpress/, in review). Online store page built (/lab/pages/online-store/, in review; owner: no table in S2). Salla page built (/lab/pages/salla-store/, in review). All web-services pages designed (hub, custom, WordPress, online store, Salla)."
     },
     "T-053": {
       "title": "10 · Designer Brief: list every visual needed, page by page",
@@ -982,6 +982,15 @@
       "agent": "Manager",
       "due": "",
       "notes": "Wireframe method. Content = hub v2 (content/Website-Services/Website-Section-Hub/katechs-hub-v2.html, /web-design-new/). أعمالنا = the live /services/ projects carousel. 4 services from the content folders (custom, WordPress, custom store, Salla). Top = shared service top (photo hero + sub-nav). Then the 4 service pages (T-052). 2026-12-06: wireframes approved (services round 2), full design R1 built at /lab/pages/hub/ (app/design-pages/hub/). Waiting for the owner."
+    },
+    "T-061": {
+      "title": "9b · App, marketing, hosting pages: SEO content, wireframes, design build",
+      "status": "review",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "2026-12-07: owner gave keyword sheets (content/last pages keywords/). Manager wrote the content: content/App-Services/, content/Digital-Marketing-Services/, content/Hosting-Services/ (each page HTML with title, meta, JSON-LD + SEO-NOTES.md with keyword map and facts to confirm). Wireframes in new-design-system/wireframes/app-development|digital-marketing|hosting/02-proposal.html (same design as the other service pages). Waiting for the owner: content + layout approval, then build in app/design-pages/. | 2026-12-07 later: owner said \"great\" + reuse the old hosting feature grid and the old app المنصات band; built all 3 in app/design-pages/{hosting,digital-marketing,app-development} on a shared kit app/design-pages/svc-kit/ (view /lab/pages/<key>/). Text check 0 missing, 1440+390 screenshots. Same day: design system = new main FAQ (centred, old app page style; old one kept as \"old FAQ\"), thinner card shadows, ج.م/ر.س switch removed from emails-new + hub. Open: facts in each SEO-NOTES.md, domain search endpoint, real visuals (docs/visuals/NEEDED.md)."
     }
   },
   "notes": {
@@ -1029,8 +1038,8 @@
   "agents": {
     "atlas": {
       "file": "MANAGER.md",
-      "lastUsed": "SEO page: wireframes + design-system build R1–R2 (wireframe method)",
-      "lastUsedOn": "2026-12-05",
+      "lastUsed": "Built app, marketing, hosting design pages; FAQ + shadow update",
+      "lastUsedOn": "2026-12-07",
       "md": "# Manager\n\nThe one you talk to every time you start work. Every Claude Code session in this repo starts as the Manager.\n\n## Files (source of truth, in the repo)\n- `agents/manager/MANAGER.md` — role and session routine\n- `agents/manager/MEMORY.md` — its own memory, loaded automatically\n- `agents/manager/log.md` — one entry per session\n\n## Owns\n- The plan, priorities and deadlines\n- This planner (`agents/manager/planner.json`): keeps tasks, notes and agents true\n- The team: briefs each agent, reviews the work, records what they did\n\n## Every session\n- **Start:** reads memory + planner, tells you where you left off in 5 lines or less\n- **End:** updates the planner, its memory and the log, and lists files for you to push\n\n## Never\n- Runs git\n- Marks work done before you've seen it\n- Builds a guess from an unclear sketch without asking\n",
       "name": "Manager",
       "order": 1,

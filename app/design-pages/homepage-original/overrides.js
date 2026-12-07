@@ -9,10 +9,11 @@
 // 4. mustard highlight — .hpo-mark, added under each section title's key words by ./marks.js
 // (5. plans as their own section — done in ./index.js)
 
+// thin shadows (design system update 2026-12-07). Old: "0 7.77px 16px …, 0 3px 3px …, inset 0 -8px …, inset 0 4px …"
 const RAISE =
-  "0 7.77px 16px rgba(15,23,42,.06), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)";
+  "0 1px 2px rgba(15,23,42,.07), 0 2px 6px rgba(15,23,42,.05), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)";
 const RAISE_HOVER =
-  "0 18px 30px -12px rgba(15,23,42,.14), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)";
+  "0 1px 2px rgba(15,23,42,.07), 0 8px 18px -8px rgba(15,23,42,.14), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)";
 
 export const HPO_CSS = `
 /* ---------- 1. section backgrounds ---------- */
@@ -282,4 +283,51 @@ export const HPO_CSS = `
   .hpo .hp-plans-tabs button { padding: 10px 14px !important; font-size: 14px !important; white-space: nowrap; }
 }
 
+/* ---------- thin shadows everywhere on the light sections (design system update, owner 2026-12-07) ---------- */
+.hpo .hp-custom, .hpo .hp-plan-more, .hpo .hp-why-skip, .hpo .hp-why-step-highlight, .hpo .hp-mail-tabs button {
+  box-shadow: ${RAISE} !important;
+}
+.hpo .hp-mail-tabs button.is-active { box-shadow: 0 1px 2px rgba(15,23,42,.1), 0 4px 10px -4px rgba(10,31,68,.3) !important; }
+/* images = borderless screen (design system): no drop shadow */
+.hpo .hp-mail-figure img, .hpo .hp-why-box-wrap { box-shadow: none !important; }
+
+/* ================= FINISH: the three bottom sections (owner 2026-12-07: "finish any section not finished") =========
+   They only had backgrounds + white cards so far. Now on the design system: section-title = cyan eyebrow + bold
+   34px title; logos quiet (grey until hover); testimonials as quote tiles; FAQ = the main FAQ (rows lift). */
+.hpo .trusted-customers-area .section-title, .hpo .faq-vertical-area .section-title { max-width: 760px; margin: 0 auto 44px !important; text-align: center; }
+.hpo .trusted-customers-area .section-title span, .hpo .faq-vertical-area .section-title span:not(.hpo-mark) {
+  display: block; font-size: 14px !important; font-weight: 700 !important; color: #1DD3F8 !important; margin-bottom: 10px !important; }
+.hpo .trusted-customers-area .section-title h2, .hpo .faq-vertical-area .section-title h2, .hpo .faq-vertical-area .section-title h3 {
+  font-size: clamp(26px, 2.6vw, 34px) !important; font-weight: 700 !important; line-height: 1.45 !important; color: #212121 !important; margin: 0 !important; }
+
+/* logos: one quiet row, grey until hover */
+.hpo .pt-70 { padding-top: clamp(48px, 6vw, 72px) !important; }
+.hpo .logo-section { padding-block: 8px !important; }
+.hpo .logo-section img { filter: grayscale(1); opacity: .55; transition: filter .3s ease, opacity .3s ease; }
+.hpo .logo-section .logo-box:hover img { filter: none; opacity: 1; }
+
+/* testimonials: quote tiles, mustard stars and quote mark, navy initials, the row fades out at the edges */
+.hpo .trusted-customers-area { padding-block: clamp(56px, 7vw, 96px) !important; }
+.hpo .trusted-customers-track-wrap { -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent); }
+.hpo .trusted-customer-card { position: relative; padding: 30px 30px 26px !important; transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s ease !important; }
+.hpo .trusted-customer-card:hover { transform: translateY(-3px); box-shadow: ${RAISE_HOVER} !important; }
+.hpo .trusted-customer-card::before { content: "\\201D"; position: absolute; top: 22px; inset-inline-end: 26px; font: 800 54px/1 Georgia, serif; color: #E0A82E; opacity: .35; }
+.hpo .trusted-customer-stars i { color: #E0A82E !important; }
+.hpo .trusted-customer-text { color: #424242 !important; font-size: 16px !important; line-height: 1.9 !important; }
+.hpo .trusted-customer-author { border-top: 1px solid rgba(15,23,42,.08); padding-top: 16px; }
+.hpo .trusted-customer-avatar { background: #0a1f44 !important; color: #fff !important; }
+.hpo .trusted-customer-name { color: #212121 !important; font-weight: 700 !important; }
+
+/* FAQ = the design system's main FAQ: centred head, one column of white rows that lift on hover */
+.hpo .faq-vertical-area { padding-block: clamp(56px, 7vw, 96px) !important; }
+.hpo .faq-vertical-accordion { max-width: 820px; margin: 0 auto; }
+.hpo .faq-vertical-accordion .accordion__item { margin-bottom: 14px !important; transition: transform .2s cubic-bezier(.22,1,.36,1) !important; }
+.hpo .faq-vertical-accordion .accordion__item:hover { transform: translateY(-3px); }
+.hpo .faq-vertical-accordion .accordion__button { text-align: right !important; color: #212121 !important; font-weight: 700 !important; font-size: 17px !important; }
+.hpo .faq-vertical-accordion .accordion__button i { width: 30px; height: 30px; border-radius: 50%; display: grid !important; place-items: center; background: #eafcff; color: #0a1f44 !important; }
+.hpo .faq-vertical-accordion .accordion__panel, .hpo .faq-vertical-accordion .accordion__panel p { color: #424242 !important; font-size: 16px !important; line-height: 1.9 !important; }
+@media (prefers-reduced-motion: reduce) {
+  .hpo .trusted-customer-card, .hpo .faq-vertical-accordion .accordion__item, .hpo .logo-section img { transition: none !important; }
+  .hpo .trusted-customer-card:hover, .hpo .faq-vertical-accordion .accordion__item:hover { transform: none; }
+}
 `;

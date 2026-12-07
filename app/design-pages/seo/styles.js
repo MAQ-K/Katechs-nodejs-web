@@ -138,7 +138,6 @@ mark.seo-mark { background: linear-gradient(transparent 62%, rgba(224,168,46,.55
 .seo-geo .seo-bridge { text-align: center; max-width: 860px; margin: 56px auto 0; }
 
 /* S10 FAQ */
-.seo-faq .eds-faq { max-width: none; margin: 0; }
 .seo-faq .eds-faq-a { color: var(--eds-body); line-height: 1.85; }
 .seo-faq .eds-small { margin-top: 14px; }
 .seo-faq .eds-btn { margin-top: 28px; }

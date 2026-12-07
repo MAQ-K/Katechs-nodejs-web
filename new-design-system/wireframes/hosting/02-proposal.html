@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · hosting · 02 proposal</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  .screen{min-height:calc(100vh - 72px - 56px);display:flex;align-items:center}
+  .screen > .wrap{width:100%}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .split.atop{align-items:start}
+  .side-title{position:sticky;top:150px}
+  .ticks li{list-style:none;margin:6px 0} .ticks li::before{content:"✓  ";font-weight:700}
+
+  /* S1 shared top */
+  .band{background:#5A5A5A;color:#fff;text-align:center;padding:56px 0 64px;border-radius:0 0 28px 28px;position:relative}
+  .band .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid rgba(255,255,255,.5);border-radius:999px}
+  .band h1{font-size:40px;margin-top:18px}
+  .band p{max-width:660px;margin:12px auto 0;font-size:19px;color:#e6e6e6}
+  .band .ctas{display:flex;gap:12px;justify-content:center;margin-top:24px}
+  .band .btn.pri{background:#fff;color:var(--ink);border-color:#fff} .band .btn.sec2{border-color:#fff;color:#fff}
+  .band .trust{display:flex;gap:26px;justify-content:center;margin-top:16px;font-size:14px;color:#e0e0e0} .band .trust span::before{content:"✓ "}
+  .subnav{position:sticky;top:72px;z-index:15;background:rgba(242,242,242,.95);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+  .subnav ul{display:flex;gap:4px;justify-content:center;padding:10px 0;list-style:none;flex-wrap:wrap}
+  .subnav li{padding:8px 13px;border-radius:999px;font-weight:700;font-size:13.5px} .subnav li.on{background:var(--ink);color:#fff}
+
+  /* S2 versus */
+  .vs{display:grid;grid-template-columns:170px 1fr 1fr;margin-top:40px;align-items:stretch}
+  .vs .col{display:grid;grid-template-rows:64px repeat(5,minmax(64px,auto))}
+  .vs .col > div{display:flex;align-items:center;padding:12px 22px;border-top:1px solid var(--line)}
+  .vs .col > div:first-child{border:0;font-weight:700;font-size:19px}
+  .vs .labels > div{font-weight:700;color:var(--ink2)}
+  .vs .ours{background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.08);margin:-16px 0;padding:16px 0}
+  .vs .ours > div{font-weight:700}
+  .vs .theirs > div{color:var(--ink2)}
+  .note-line{text-align:center;margin-top:36px;color:var(--ink2)}
+
+  /* S3 types: 3 rows with numbers */
+  .types > article{display:grid;grid-template-columns:70px 1fr;gap:4px 18px;padding:24px 0;border-top:1px solid var(--line)}
+  .types > article:first-child{border:0}
+  .types .no{grid-row:span 3;font-size:34px;font-weight:700;color:var(--ink3);line-height:1}
+  .types h3{font-size:22px}
+  .types .ex{justify-self:start;margin-top:8px;font-size:14px;font-weight:700;background:#fff;border-radius:999px;padding:6px 14px}
+
+  /* S4 system */
+  .sys{display:grid;grid-template-columns:1.6fr 1fr;background:#fff;border-radius:16px;overflow:hidden}
+  .sys > div{padding:44px}
+  .sys-side{border-inline-start:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:10px}
+  .sys-side strong{font-size:30px}
+
+  /* S5 packages */
+  .pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;align-items:start}
+  .pkg{background:#fff;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+  .pkg.best{outline:3px solid var(--ink);transform:translateY(-12px)}
+  .badge{font-size:12px;font-weight:700;background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px;align-self:flex-start}
+  .pkg strong{font-size:34px} .pkg strong small{font-size:16px}
+  details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--ink2)}
+  .pkg .btn{margin-top:8px}
+  .wide{display:grid;grid-template-columns:1fr 1.5fr auto;gap:32px;align-items:center;background:#fff;border-radius:16px;padding:28px 32px;margin-top:20px}
+  .wide .ticks{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+
+  /* S6 standards */
+  .list2{display:grid;grid-template-columns:1fr 1fr;gap:30px 40px}
+  .list2 b{display:block;font-size:18px;margin-bottom:4px}
+
+  /* S7 timeline */
+  .tl{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px;position:relative}
+  .tl::before{content:"";position:absolute;top:27px;right:28px;left:28px;height:2px;background:var(--line)}
+  .tl li{position:relative} .dot{width:56px;height:56px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px;margin-bottom:14px;position:relative}
+  .tl b{display:block;font-size:18px}
+
+  /* S8 work: the hub carousel */
+  .ring{display:flex;align-items:center;justify-content:center;margin-top:40px;perspective:1200px}
+  .ring .ph{width:300px;aspect-ratio:4/3;flex:none}
+  .ring .s1{transform:rotateY(35deg) scale(.78);margin-left:-60px;opacity:.7}.ring .s2{transform:rotateY(22deg) scale(.88);margin-left:-50px;z-index:1}
+  .ring .s3{transform:scale(1.15);z-index:3;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+  .ring .s4{transform:rotateY(-22deg) scale(.88);margin-right:-50px;z-index:1}.ring .s5{transform:rotateY(-35deg) scale(.78);margin-right:-60px;opacity:.7}
+
+  /* S9 rating tile */
+  .tile{background:#fff;border-radius:16px;padding:40px;text-align:center}
+  .tile strong{display:block;font-size:44px;margin:6px 0}
+
+  /* S10 FAQ */
+  .faq{border-top:1px solid var(--line);padding:18px 0} .faq:first-of-type{border:0}
+  .faq summary{font-weight:700;cursor:pointer;font-size:17px} .faq p{margin-top:8px;color:var(--ink2)}
+
+  .cta{background:#fff;border-radius:16px;padding:56px;text-align:center}
+
+  /* ---------- round 2: drawn visuals + patterns (owner 2026-12-06: "needs a bit more visuals") ---------- */
+  /* sketch kit: a drawn page made of bars. i = text line, .b = block, .d = dark bar, .c = accent */
+  .sk{background:#fff;border-radius:10px;padding:10px;display:grid;gap:6px;align-content:start;box-shadow:0 8px 22px rgba(0,0,0,.07)}
+  .sk i{display:block;height:6px;border-radius:3px;background:#d4d4d4}
+  .sk i.d{background:#6f6f6f;height:8px} .sk i.b{height:34px;background:#e6e6e6} .sk i.c{background:#9a9a9a;height:14px;width:40%;border-radius:4px}
+  .sk i.s{width:60%} .sk i.xs{width:35%}
+  .sk .row{display:grid;grid-template-columns:repeat(3,1fr);gap:5px} .sk .row i{height:26px;background:#ececec}
+  /* patterns (greyscale stand-ins for app/design-pages/patterns.js) */
+  .pat{position:relative;isolation:isolate;overflow:clip}
+  .pat::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+  .pat-grid::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M56 0H0V56' fill='none' stroke='%23000' stroke-opacity='.09'/%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(90deg,#000,transparent 55%);mask-image:linear-gradient(90deg,#000,transparent 55%)}
+  .pat-dots::before{inset:32px 32px auto auto;width:200px;height:100px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Ccircle cx='2' cy='2' r='1.6' fill-opacity='.18'/%3E%3C/svg%3E")}
+  .pat-cross::before{inset:auto auto 0 0;width:46%;height:70%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 26v12M26 32h12' stroke='%23000' stroke-opacity='.15' stroke-width='1.5'/%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(45deg,#000 20%,transparent 75%);mask-image:linear-gradient(45deg,#000 20%,transparent 75%)}
+  .pat-squares::before{inset:-330px auto auto -330px;width:660px;height:660px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='660' height='660'%3E%3Crect x='270' y='270' width='120' height='120' fill='none' stroke='%23000' stroke-opacity='.12'/%3E%3Crect x='210' y='210' width='240' height='240' fill='none' stroke='%23000' stroke-opacity='.12'/%3E%3Crect x='150' y='150' width='360' height='360' fill='none' stroke='%23000' stroke-opacity='.12'/%3E%3Crect x='90' y='90' width='480' height='480' fill='none' stroke='%23000' stroke-opacity='.12'/%3E%3C/svg%3E")}
+  .navy{background:#2B2B2B;color:#fff} .navy h2{color:#fff} .navy .lead,.navy .muted{color:#cfcfcf}
+  .navy.pat-dashed::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath d='M48 0H0V48' fill='none' stroke='%23fff' stroke-opacity='.12' stroke-dasharray='4 4'/%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(#000,transparent 60%);mask-image:linear-gradient(#000,transparent 60%)}
+  .navy .sys{color:var(--ink)} .navy .sys h2{color:var(--ink)} .navy .sys .muted{color:var(--ink2)}
+  .pat-tag{position:absolute;bottom:10px;left:12px;font:600 11px Segoe UI,Arial;color:#777;background:rgba(255,255,255,.8);padding:2px 8px;border-radius:4px;z-index:5}
+  body.no-ann .pat-tag{display:none}
+
+  /* S2: two thumbnails at the column heads — ours = a layout of its own, theirs = the template everyone has */
+  .vs .thumb{display:block;width:120px;margin-bottom:10px}
+  .vs .col > div.head{flex-direction:column;align-items:flex-start;justify-content:flex-end}
+  .vs .col{grid-template-rows:auto repeat(5,minmax(64px,auto))}
+  .vs .theirs .thumb{opacity:.6} .vs .thumb.tpl3{display:flex}
+  .tpl3{display:flex;gap:4px} .tpl3 .sk{flex:1;padding:6px;gap:4px;box-shadow:none;border:1px solid var(--line)}
+  /* S3: each type gets its own drawn page beside its text */
+  .types > article{grid-template-columns:70px 1fr 150px}
+  .types .no{grid-row:span 3}
+  .types .sk{grid-column:3;grid-row:1 / span 3;align-self:center;width:150px}
+  .types h3,.types p,.types .ex{grid-column:2}
+  /* S4: a drawn booking system inside the offer half */
+  .slots{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:22px;max-width:380px}
+  .slots i{height:26px;border-radius:6px;background:#ececec} .slots i.on{background:#7a7a7a} .slots i.half{background:#bdbdbd}
+  /* S5: each plan draws its size: 1 page / a stack of 10 / 15 with a product grid */
+  .size{height:96px;position:relative;margin:6px 0 4px}
+  .size .sk{position:absolute;width:86px;height:92px;bottom:0;right:0;padding:7px;gap:4px}
+  .size.stack .sk:nth-child(2){right:14px;bottom:6px;z-index:-1;opacity:.85} .size.stack .sk:nth-child(3){right:28px;bottom:12px;z-index:-2;opacity:.7}
+  .size.stack{isolation:isolate}
+  .size .row i{height:16px}
+  .dash{display:grid;grid-template-columns:44px 1fr;gap:6px;width:200px;height:110px;padding:8px}
+  .dash .nav{background:#6f6f6f;border-radius:6px;display:grid;gap:5px;padding:6px;align-content:start} .dash .nav i{background:#999;height:5px}
+  /* S6: a phone drawn loading the site, under the side title */
+  .phone{width:170px;margin-top:30px;border-radius:26px;padding:12px;gap:7px}
+  .phone .bar{height:4px;background:#e2e2e2;border-radius:2px;overflow:hidden} .phone .bar b{display:block;width:100%;height:100%;background:#7a7a7a}
+  /* S7: each step has a tiny drawing of what you receive at that step */
+  .tl .sk{width:130px;height:84px;margin:0 0 14px;padding:8px;gap:5px}
+  .tl .sk.brief i{height:5px} .tl .sk.wf i{background:transparent;border:1.5px dashed #bdbdbd} .tl .sk.wf i.b{height:26px}
+  .code{background:#3a3a3a !important} .code i{background:#777 !important;height:5px !important}
+  .live{position:relative} .live::after{content:"";position:absolute;bottom:10px;left:14px;width:10px;height:14px;background:#555;clip-path:polygon(0 0,100% 70%,45% 65%,30% 100%)}
+
+  .rows{list-style:none;margin-top:22px} .rows li{display:grid;grid-template-columns:36px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)} .rows li:first-child{border:0}
+  .rows .n{font-weight:700;color:var(--ink3);font-size:18px} .rows b{display:block}
+  /* S10 quote tile with form */
+  .cta.qt{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;text-align:start;align-items:center}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:12px} .fld{display:block;font-size:13px;font-weight:700;padding:30px 0 0;border-bottom:44px solid #ececec;border-radius:6px;height:0;box-sizing:content-box}
+  .fld{padding:0;border:0;height:auto} .fld::after{content:"";display:block;height:42px;margin-top:6px;border-radius:8px;background:#ececec} .fld.tall::after{height:80px}
+  .full{grid-column:1/-1}
+
+  /* ---------- Online store page additions ---------- */
+  /* S2: 3 options, ours raised */
+  .vs.three{grid-template-columns:190px 1.15fr 1fr 1fr}
+  .vs.three .col{grid-template-rows:150px repeat(5,76px)}
+  .plat{display:grid;gap:4px}.plat .pbar{height:10px;border-radius:3px;background:#8a8a8a}
+  .plug{display:grid;grid-template-columns:1fr 1fr;gap:4px}.plug i{height:12px !important;border:1.5px dashed #bdbdbd;background:transparent !important}
+  /* S2 R2: three paths (no table) */
+  .paths{display:grid;gap:0;margin-top:44px;max-width:1080px;margin-inline:auto}
+  .path{display:grid;grid-template-columns:130px 1fr 1.25fr;gap:36px;align-items:center;padding:26px 30px;border-top:1px solid var(--line)}
+  .path.ours{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.08);border:0;margin-bottom:10px;padding:34px 30px}
+  .path.ours + .path{border-top:0}
+  .path:not(.ours){opacity:.85}
+  .path .pdraw{width:130px}
+  .path h3{font-size:22px} .fit{font-size:18px;font-weight:700;margin-top:6px} .fit small,.facts small{display:block;font-size:12px;font-weight:700;color:var(--ink3)}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px} .facts b{font-size:15px}
+  /* S3: the order's journey — 3 stations on one line, the order token travels along it */
+  .journey{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:52px}
+  .journey::before{content:"";position:absolute;top:104px;right:16%;left:16%;border-top:2px dashed #9a9a9a;z-index:0}
+  .journey .tok{position:absolute;top:92px;right:16%;width:26px;height:26px;border-radius:7px;background:#555;z-index:2;box-shadow:0 0 0 5px #f2f2f2}
+  .journey .tok::after{content:"→ moves to the last station on view";position:absolute;top:30px;right:0;white-space:nowrap;font:600 11px Segoe UI,Arial;color:#777;direction:ltr}
+  body.no-ann .journey .tok::after{display:none}
+  .journey article{position:relative;z-index:1}
+  .station{height:210px;margin-bottom:24px}
+  .journey .no{display:block;font-size:30px;font-weight:700;color:var(--ink3);line-height:1;margin-bottom:8px}
+  .journey .ex{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;background:#fff;border-radius:8px;padding:6px 14px}
+  .prod{display:grid;grid-template-columns:1fr 1fr;gap:8px}.prod > span{display:grid;gap:6px;align-content:start}.prod i.b{height:120px}
+  .buy{height:22px !important;background:#555 !important;border-radius:6px !important}
+  .orders{display:grid;gap:7px}.orders .o{display:grid;grid-template-columns:1fr 50px;gap:8px;align-items:center;padding:7px;border-radius:6px;background:#f4f4f4}
+  .orders .o.new{outline:2px solid #888;background:#fff}.orders .tag{height:12px;border-radius:6px;background:#bdbdbd}
+  .hubs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:center;justify-items:center;padding:18px}
+  .hubs .core{grid-column:2;grid-row:2;width:64px;height:64px;border-radius:12px;background:#6f6f6f}
+  .hubs .n{width:52px;height:40px;border-radius:8px;border:1.5px solid #9a9a9a;background:#fafafa}
+  .hubs .n.a{grid-column:2;grid-row:1}.hubs .n.b{grid-column:1;grid-row:3}.hubs .n.c{grid-column:3;grid-row:3}
+  /* S4: 2 plans */
+  .pkgs.two{grid-template-columns:1fr 1fr;max-width:920px;margin-inline:auto}
+  .branches{display:flex;align-items:flex-end;gap:10px;height:96px}
+  .branches .sk{width:84px;height:88px;padding:7px;gap:4px}
+  .branches .wh{width:44px;height:40px;border-radius:6px;border:1.5px solid #9a9a9a;background:#fafafa;position:relative}
+  .branches .wh::before{content:"";position:absolute;top:50%;right:100%;width:10px;border-top:1.5px dashed #9a9a9a}
+  .pkg .quote-price{font-size:22px;font-weight:700;color:var(--ink2)}
+  /* S5: drawn checkout on a phone (few fields, one button) */
+  .checkout{width:190px;margin-top:30px;border-radius:26px;padding:14px;gap:9px}
+  .checkout .steps2{display:flex;gap:6px}.checkout .steps2 i{flex:1;height:5px;background:#7a7a7a}.checkout .steps2 i+i{background:#d4d4d4}
+  .checkout .f{height:28px !important;border-radius:6px !important;background:#efefef !important}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .tiles > div{border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:20px 22px}
+  .navy .tiles b{color:#fff;display:block;font-size:18px;margin-bottom:4px}
+  /* S6: step drawings */
+  .tl .sk.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:7px}.tl .sk.trio > span{display:grid;gap:4px;align-content:start;border:1.5px dashed #bdbdbd;border-radius:4px;padding:4px}
+  .tl .sk.trio i{height:4px}.tl .sk.trio i.b{height:16px}
+  .linked{display:grid;grid-template-columns:1fr 26px;gap:6px;align-items:center}.linked .pay{height:18px;border-radius:4px;background:#9a9a9a}
+  .first{display:grid;gap:5px}.first .badge1{justify-self:start;width:34px;height:14px;border-radius:7px;background:#555}
+  /* ---------- Salla page additions ---------- */
+  /* S2 merchant app on a phone: a new order drops in at the top */
+  .mphone{width:220px;justify-self:center;border-radius:30px;padding:16px 14px;gap:10px}
+  .mphone .sales{height:64px !important;border-radius:10px !important;background:#e6e6e6 !important}
+  .mphone .o{display:grid;grid-template-columns:1fr 40px;gap:8px;align-items:center;padding:8px;border-radius:8px;background:#f4f4f4}
+  .mphone .o.new{outline:2px solid #888;background:#fff} .mphone .o .tag{height:12px;border-radius:6px;background:#bdbdbd}
+  /* S3 the store handed over ready: 3 layers, numbered */
+  .ready{position:relative;padding:14px;gap:12px}
+  .ready .layer{position:relative;display:grid;gap:7px;padding:10px;border-radius:8px;border:1.5px dashed #c4c4c4}
+  .ready .mk{position:absolute;top:-12px;left:-12px;width:26px;height:26px;border-radius:50%;background:#555;color:#fff;font:700 11px Segoe UI,Arial;display:flex;align-items:center;justify-content:center}
+  .ready .banner{height:70px !important;background:#e6e6e6 !important}
+  .ready .row i{height:46px}
+  .ready .chk{display:grid;grid-template-columns:1fr 1fr 90px;gap:8px} .ready .chk i{height:26px} .ready .chk i.pay{background:#555}
+  /* S4 advanced: a store + a campaign banner + a loyalty card */
+  .grow{display:flex;align-items:flex-end;gap:10px;height:96px}
+  .grow .sk{width:86px;height:90px;padding:7px;gap:4px}
+  .grow .camp{width:70px;height:40px;border-radius:8px;background:#d6d6d6} .grow .card2{width:52px;height:34px;border-radius:6px;border:1.5px solid #9a9a9a;background:#fafafa}
+  /* S5 timeline on the navy */
+  .navy .tl::before{background:rgba(255,255,255,.2)} .navy .dot{color:var(--ink)} .navy .tl b{color:#fff}
+  .acct{display:grid;gap:6px} .acct .plans3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px} .acct .plans3 i{height:18px;border-radius:4px;border:1.5px solid #cfcfcf;background:transparent} .acct .plans3 i.on{border-color:#555}
+
+  /* ---------- shared by the 3 pages below (app, marketing, hosting) ---------- */
+  .chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:22px}.chips .chip{background:#fff;border-radius:8px;padding:6px 14px;font-weight:700;font-size:14px}
+  .chips .clabel{font-weight:700;color:var(--ink2);font-size:14px}
+  .ltiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ltiles > div{border:1px solid #cfcfcf;border-radius:12px;padding:18px 20px}
+  .ltiles b{display:block;font-size:17px;margin-bottom:2px}
+  .rows.two{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.rows.two li:nth-child(2){border:0}
+  .lbl{font:600 11px Segoe UI,Arial;color:#777;direction:ltr;display:block;text-align:center;margin-top:6px} body.no-ann .lbl{display:none}
+  .navy .lbl{color:#bbb} .navy .eyebrow{color:#bdbdbd}
+  .tl.five{grid-template-columns:repeat(5,1fr)} .tl.three{grid-template-columns:repeat(3,1fr)}
+  .tl p{font-size:15px}
+  .pkg .unit{font-size:15px;color:var(--ink2);font-weight:700}
+  .wk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+  .points{list-style:none;margin-top:18px} .points li{padding:10px 0;border-top:1px solid var(--line)} .points b{display:block}
+  .opts{grid-column:1/-1;font-size:12px;color:var(--ink3)}
+  .qrow{background:#fff;border-radius:16px;padding:18px 24px;margin-bottom:12px;border:0;box-shadow:0 1px 2px rgba(0,0,0,.06),0 2px 6px rgba(0,0,0,.04)}
+  .fgrid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:16px;margin-top:36px;overflow:hidden}
+  .fgrid > div{padding:28px 24px;border-inline-start:1px solid var(--line);border-top:1px solid var(--line);display:grid;gap:6px;align-content:start}
+  .fgrid > div:nth-child(-n+4){border-top:0} .fgrid > div:nth-child(4n+1){border-inline-start:0}
+  .fgrid .ico,.pcards .ico{width:30px;height:30px;border-radius:6px;border:2px solid #888}
+  .darkband{background:#0b0b0b;color:#fff} .darkband h2{color:#fff} .darkband .lead,.darkband .small{color:#bbb} .darkband .eyebrow{color:#bbb}
+  .pband{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;align-items:center}
+  .pband .phones{display:flex;gap:10px;justify-content:center}.pband .phones .ph{width:130px;height:260px;border-radius:22px;background:#3a3a3a}
+  .pcards{display:grid;gap:12px}.pcards > div{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:center;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.15)}
+  .pcards .ico{border-color:#bbb} .pcards b{display:block}
+  /* hosting */
+  .dsearch{display:flex;gap:8px;background:#fff;border-radius:999px;padding:8px;max-width:760px;margin:34px auto 0;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .dsearch .in{flex:1;display:flex;align-items:center;padding:0 22px;color:var(--ink3);font-size:17px}
+  .dsearch .live{display:none}
+  .browser{width:100%;max-width:440px;justify-self:center;padding:12px;gap:9px}
+  .browser .bar3{display:flex;gap:5px}.browser .bar3 i{width:9px;height:9px;border-radius:50%;background:#cfcfcf}
+  .browser .load{height:4px;background:#e2e2e2;border-radius:2px}.browser .load b{display:block;width:28%;height:100%;background:#7a7a7a}
+  .browser .fade{opacity:.35;display:grid;gap:7px}
+  .spin{width:46px;height:46px;border-radius:50%;border:4px solid #ddd;border-top-color:#555;margin:6px auto}
+  .accts{display:grid;grid-template-columns:repeat(5,15px);gap:5px;height:96px;align-content:end}.accts i{height:15px;border-radius:3px;background:#d0d0d0}.accts i:first-child{background:#6f6f6f}
+  .srv{width:96px;display:grid;gap:5px;padding:8px;background:#fff;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.07);margin-top:6px}
+  .srv i{height:16px;border-radius:3px;background:#e6e6e6;position:relative}.srv i::after{content:"";position:absolute;left:6px;top:5px;width:6px;height:6px;border-radius:50%;background:#7a7a7a}
+  .move{display:grid;grid-template-columns:170px 1fr 170px;align-items:center;gap:26px;max-width:780px;margin:40px auto 0}
+  .move .srv{width:100%;margin:0}.move .old{opacity:.55}
+  .move .lane{position:relative;border-top:2px dashed rgba(255,255,255,.45)}
+  .move .tok{position:absolute;top:-14px;right:8%;width:28px;height:28px;border-radius:7px;background:#fff}
+  .move .site{grid-column:1/-1;justify-self:center;display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 16px}
+  .move .site i{width:10px;height:10px;border-radius:50%;background:#555}.move .site s{display:block;width:120px;height:8px;border-radius:4px;background:#ddd}
+  .checkcard{max-width:420px;justify-self:center;width:100%;padding:18px;gap:12px}
+  .checkcard .ck{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center}.checkcard .ck b{width:22px;height:22px;border-radius:6px;border:2px solid #9a9a9a}
+  .checkcard .ck.on b{background:#555;border-color:#555}
+  /* marketing */
+  .funnel{display:grid;gap:10px;justify-items:center;width:100%;max-width:440px;justify-self:center}
+  .funnel i{display:block;height:50px;border-radius:8px;background:#d6d6d6}.funnel i:nth-child(1){width:100%}.funnel i:nth-child(2){width:78%}.funnel i:nth-child(3){width:56%}.funnel i:nth-child(4){width:34%;background:#6f6f6f}
+  .post .b{height:110px !important}
+  .cm{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:center}.cm b{width:22px;height:22px;border-radius:50%;background:#d6d6d6}
+  .cm.reply{margin-inline-start:28px;padding:6px;border-radius:8px;outline:2px solid #888;background:#fff}
+  .report{width:100%;max-width:460px;justify-self:center;padding:18px;gap:12px}
+  .bars{display:flex;align-items:flex-end;gap:12px;height:130px;border-bottom:1px solid #ddd}.bars i{flex:1;border-radius:4px 4px 0 0;background:#cfcfcf}
+  .bars i:nth-child(1){height:70%}.bars i:nth-child(2){height:45%}.bars i:nth-child(3){height:85%;background:#7a7a7a}.bars i:nth-child(4){height:30%}
+  .report svg{width:100%;height:46px}.report .next{height:30px !important;border:1.5px dashed #bdbdbd;background:transparent !important;border-radius:6px !important}
+  .chan{display:flex;gap:6px;align-items:flex-end;height:96px}.chan i{width:30px;height:30px;border-radius:8px;background:#d6d6d6}.chan i.on{background:#6f6f6f}.chan .doc{width:56px;height:74px}
+  /* app */
+  .phn{width:96px;height:170px;border-radius:18px;padding:12px 9px;gap:6px}
+  .phn.dashed{box-shadow:none;border:1.5px dashed #bdbdbd;background:transparent}.phn.dashed i{background:transparent;border:1.5px dashed #c8c8c8}
+  .path .pdraw{display:flex;justify-content:center}
+  .plat3 .vis{height:190px;display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}
+  .plat3 .code1{width:44px;height:30px;border-radius:6px;background:#3a3a3a}
+  .morph{position:relative;width:230px;height:420px;justify-self:center}
+  .morph .phn{position:absolute;inset:0;width:100%;height:100%;border-radius:30px;padding:18px 14px;gap:10px}
+  .morph .phn.top{clip-path:inset(0 0 48% 0)}
+  .morph .phn i.b{height:90px}
+  .eq{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:34px;flex-wrap:wrap}.eq i{display:block;width:84px;height:54px;border-radius:10px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.06)}
+  .eq i.res{background:#6f6f6f;width:110px}.eq em{font-style:normal;font-weight:700;font-size:22px;color:var(--ink3)}
+  .apps{display:flex;gap:8px;align-items:flex-end;height:96px}.apps .phn{width:52px;height:92px;border-radius:10px;padding:6px;gap:4px}
+  .apps .dash2{width:96px;height:64px;padding:6px;gap:4px;border-radius:8px}
+  @media (max-width:900px){body{overflow-x:hidden}.fgrid,.pband{grid-template-columns:1fr !important}.fgrid > div{border-inline-start:0 !important;border-top:1px solid var(--line) !important}.split,.pkgs,.path,.facts,.tl,.form,.cta.qt,.move{grid-template-columns:1fr !important}.split{gap:32px}.side-title{position:static}.pkg.best{transform:none}.ring .ph{width:150px}.ring .s1,.ring .s5{display:none}.cta{padding:28px}.band h1{font-size:30px}.subnav ul{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}.subnav li{white-space:nowrap}.path .pdraw{justify-content:flex-start}.dsearch{border-radius:16px;flex-direction:column}.morph{width:200px;height:360px}.rows.two,.ltiles,.wk,.move{grid-template-columns:1fr}.tl.five,.tl.three{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">02 · PROPOSAL (new content, same design as the other service pages)</div>
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><span>مواقع ويب</span><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<!-- S1 -->
+<section class="band"><div class="wrap">
+  <div class="ann"><b>S1 · Shared service top</b>Same as the other service pages: photo band, breadcrumb, H1 (keyword first), sub, 2 buttons, 3 trust lines. Sub-nav pills below.</div>
+  <div class="crumb">الرئيسية ‹ دومين واستضافة</div>
+  <h1>استضافة مواقع سريعة وآمنة<br><span style="font-size:.62em">ودومين باسم نشاطك</span></h1>
+  <p>نوفر لك استضافة مواقع على خوادم SSD مع شهادة SSL مجانية ولوحة تحكم cPanel، ونحجز لك الدومين، وننقل موقعك من أي مستضيف آخر بدون توقف.</p>
+  <div class="ctas"><span class="btn pri">اختر باقتك</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>ضمان تشغيل 99.9%</span><span>نقل مجاني لموقعك</span><span>دعم فني متواصل</span></div>
+</div></section>
+<nav class="subnav"><ul><li class="on">حجز دومين</li><li>لماذا الاستضافة مهمة</li><li>مميزات استضافة كاتكس</li><li>الباقات</li><li>نقل الاستضافة</li><li>كيف تختار</li><li>لماذا كاتكس</li><li>الأسئلة الشائعة</li></ul></nav>
+
+<section class="sec screen pat pat-grid"><span class="pat-tag">pattern: grid lines</span><div class="wrap">
+  <div class="ann"><b>S2 · Domain search — the page's first move</b>Big search bar first (the top transactional keywords: حجز دومين / شراء دومين / البحث عن نطاق). Extensions as 8px chips. Then the 3 ways in, as 3 columns. Search = real WHMCS domain lookup (to wire).</div>
+  <div class="center"><span class="eyebrow">حجز دومين</span><h2>احجز دومين موقعك قبل أن يسبقك إليه غيرك</h2><p class="lead">الدومين، أو اسم النطاق، هو عنوان موقعك على الإنترنت مثل katechs.com. ابحث عن الاسم الذي تريده، ونسجله باسمك ونربطه بالاستضافة والبريد.</p></div>
+  <div class="dsearch"><span class="in">اكتب اسم الدومين الذي تريده</span><span class="btn pri">ابحث عن نطاق</span></div>
+  <div class="chips" style="justify-content:center"><span class="clabel">امتدادات نحجزها:</span><span class="chip">.com</span><span class="chip">.net</span><span class="chip">.org</span><span class="chip">.com.eg</span><span class="chip">.sa</span><span class="chip">.com.sa</span></div>
+  <div class="grid g3" style="margin-top:44px"><div><span class="hub-n" style="font-weight:700;color:var(--ink3)">01</span><h3>حجز دومين جديد</h3><p class="muted">نساعدك في اختيار اسم قصير وسهل التذكر، ونسجله باسمك أنت لا باسمنا.</p></div><div><span class="hub-n" style="font-weight:700;color:var(--ink3)">02</span><h3>نقل الدومين إلينا</h3><p class="muted">دومينك مسجل عند شركة أخرى؟ ننقله إلينا دون أن يتوقف موقعك أو بريدك.</p></div><div><span class="hub-n" style="font-weight:700;color:var(--ink3)">03</span><h3>ربط الدومين بكل خدماتك</h3><p class="muted">نربطه بالاستضافة والبريد الإلكتروني وشهادة SSL، وتديرها كلها من لوحة واحدة.</p></div></div>
+  <p class="note-line">تحتاج بريداً رسمياً باسم الدومين؟ اطّلع على <u>إيميل رسمي للشركات</u>.</p>
+</div></section>
+
+<section class="sec alt screen pat pat-dots"><span class="pat-tag">pattern: dot block</span><div class="wrap split">
+  <div class="ann"><b>S3 · Why hosting matters</b>4 numbered rows | a drawn browser stuck loading: the bar crawls, the page stays faded, a spinner turns. Shows the problem, no fake numbers (the sheet's 7% stat was dropped: no source).</div>
+  <div><div class=""><span class="eyebrow">لماذا الاستضافة مهمة</span><h2>الاستضافة البطيئة تكلّفك عملاء قبل أن يروا موقعك</h2><p class="lead">استضافة الويب هي المكان الذي تعمل منه ملفات موقعك. حين تكون بطيئة أو غير مستقرة، يدفع نشاطك الثمن:</p></div><ol class="rows"><li><span class="n">1</span><div><b>كل ثانية تأخير تكلّفك زواراً</b><span class="muted">الزائر الذي ينتظر تحميل الصفحة يغلقها ويذهب إلى منافسك.</span></div></li><li><span class="n">2</span><div><b>جوجل يقدّم المواقع السريعة</b><span class="muted">سرعة الصفحة من عوامل الترتيب في جوجل، والاستضافة البطيئة تُضعف نتائج <u>تحسين محركات البحث</u> مهما استثمرت فيه.</span></div></li><li><span class="n">3</span><div><b>توقف الموقع يهز الثقة</b><span class="muted">العميل الذي يجد موقعك متوقفاً قد لا يعود، خاصة وهو يقارن بينك وبين شركات أخرى.</span></div></li><li><span class="n">4</span><div><b>الاختراق يصعب محو أثره</b><span class="muted">تحذير المتصفح من موقع غير آمن يكفي ليغادر العميل، لذلك تبدأ الحماية من الخادم.</span></div></li></ol></div>
+  <span class="sk browser"><span class="bar3"><i></i><i></i><i></i></span><span class="load"><b></b></span><span class="spin"></span><span class="fade"><i class="d s"></i><i class="b"></i><span class="row"><i></i><i></i><i></i></span><i></i><i class="s"></i></span></span>
+</div></section>
+
+<section class="sec screen"><div class="wrap">
+  <div class="ann"><b>S4 · Features — the old 'مميزات استضافة KATECHS' section (owner)</b>Same look as the live hosting page: one white panel cut into cells by thin lines, each cell = line icon + title + text. Our 7 features; the 8th cell holds the 'fits' chips. The eyebrow keeps the old title.</div>
+  <div class="center"><span class="eyebrow">مميزات استضافة كاتكس</span><h2>استضافة مواقع تعمل دون أن تشغل بالك</h2><p class="lead">كل ما يحتاجه موقعك ليبقى سريعاً وآمناً ومتاحاً، في كل الباقات.</p></div>
+  <div class="fgrid"><div><span class="ico"></span><b>خوادم SSD عالية السرعة</b><span class="muted">تخزين SSD يحمّل صفحات موقعك وقاعدة بياناته بسرعة.</span></div><div><span class="ico"></span><b>شهادة SSL مجانية</b><span class="muted">يظهر موقعك آمناً (https) في المتصفح وجوجل من اليوم الأول.</span></div><div><span class="ico"></span><b>نسخ احتياطي دوري</b><span class="muted">مع إمكانية استعادة موقعك أو قاعدة بياناتك بنفسك من داخل cPanel في دقائق.</span></div><div><span class="ico"></span><b>لوحة تحكم cPanel</b><span class="muted">تدير الملفات والبريد وقواعد البيانات من لوحة سهلة متعددة اللغات، منها العربية.</span></div><div><span class="ico"></span><b>ضمان تشغيل 99.9%</b><span class="muted">خوادم مراقبة على مدار الساعة ليبقى موقعك متاحاً لعملائك.</span></div><div><span class="ico"></span><b>دعم فني متواصل</b><span class="muted">فريق يرد عليك ويتابع المشكلة معك حتى تُحل.</span></div><div><span class="ico"></span><b>ترقية سهلة في أي وقت</b><span class="muted">ابدأ بباقة صغيرة، وارفعها حين يكبر موقعك دون نقل أو توقف.</span></div><div><div class="chips"><span class="clabel">تناسب:</span><span class="chip">مواقع الشركات</span><span class="chip">استضافة ووردبريس</span><span class="chip">المتاجر الإلكترونية</span></div></div></div>
+</div></section>
+
+<section class="sec alt" id="packages"><div class="wrap">
+  <div class="ann"><b>S5 · Packages</b>3 plans, ج.م only. Each draws its size: one site / 25 client accounts / its own server. Middle raised (badge from the current page). Buttons → /hosting-order.</div>
+  <div class="center"><span class="eyebrow">الباقات</span><h2>أسعار استضافة المواقع في مصر</h2><p class="lead">اختر الباقة التي تناسب حجم موقعك اليوم، وارفعها لاحقاً متى احتجت. كل الباقات تشمل شهادة SSL مجانية ولوحة تحكم.</p></div><div class="pkgs"><div class="pkg"><div class="size"><span class="sk "><i class="d"></i><i class="b"></i><i></i><i class="s"></i></span></div><h3>استضافة أعمال</h3><span class="muted">لموقع شركة أو نشاط واحد</span><strong>1,999 <small>ج.م</small> <span class="unit">سنوياً</span></strong><span class="small">أي نحو 165 ج.م شهرياً</span><ul class="ticks"><li>موقع إلكتروني واحد</li><li>مساحة 2 جيجابايت SSD</li><li>ترافيك 5 جيجابايت</li><li>10 حسابات بريد إلكتروني</li><li>دومين مجاني</li><li>شهادة SSL مجانية</li><li>لوحة تحكم cPanel متعددة اللغات</li><li>تفعيل خلال 24 ساعة</li></ul><span class="btn sec2">اطلب الباقة</span></div><div class="pkg best"><span class="badge">الأكثر طلباً</span><div class="accts"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>استضافة الموزعين</h3><span class="muted">ابدأ نشاط استضافة باسمك</span><strong>3,249 <small>ج.م</small> <span class="unit">شهرياً</span></strong><ul class="ticks"><li>25 حساب عميل</li><li>مساحة 75 جيجابايت</li><li>ترافيك غير محدود</li><li>خوادم أسماء باسم نطاقك</li><li>شهادة SSL مجانية</li><li>نظام إدارة فواتير WHMCS</li></ul><span class="btn pri">اطلب الباقة</span></div><div class="pkg"><div class="srv"><i></i><i></i><i></i><i></i></div><h3>سيرفر VPS خاص</h3><span class="muted">سيرفرك تحت إدارتك</span><strong>3,799 <small>ج.م</small> <span class="unit">شهرياً</span></strong><ul class="ticks"><li>2 نواة و4 جيجابايت رام</li><li>مساحة 80 جيجابايت NVMe</li><li>صلاحيات كاملة ووصول SSH</li><li>لوحة تحكم WHM كاملة</li><li>نقل بيانات مجاني</li></ul><span class="btn sec2">اطلب الباقة</span></div></div><p class="note-line">تحتاج مواصفات أعلى؟ اطّلع على <u>استضافة VPS</u> أو <u>استضافة ووردبريس</u>، أو <u>تحدث معنا</u>.</p>
+</div></section>
+
+<section class="sec navy pat pat-dashed screen"><div class="wrap">
+  <div class="ann"><b>S6 · Free transfer — the page's navy section</b>The page's idea: 'your site never goes down'. A token travels from the old server to ours while the site pill below stays lit the whole time. Then the 5 steps as a timeline.</div>
+  <div class="center"><span class="eyebrow">نقل الاستضافة</span><h2>ننقل موقعك إلينا بدون توقف، ومجاناً</h2><p class="lead">منهجية واضحة تضمن انتقالاً آمناً لموقعك وبريدك، دون انقطاع يشعر به زوارك.</p></div>
+  <div class="move"><span class="srv old"><i></i><i></i><i></i></span><span class="lane"><span class="tok"></span></span><span class="srv"><i></i><i></i><i></i></span><span class="site"><i></i><s></s></span></div>
+  <span class="lbl">old host → Katechs · the site stays live</span>
+  <ol class="tl five"><li><span class="dot">1</span><b>تقييم احتياجات موقعك</b><p class="muted">نحدد حجم الزيارات والموارد المناسبة لموقعك قبل اختيار الباقة.</p></li><li><span class="dot">2</span><b>إعداد الخادم</b><p class="muted">نجهز بيئة الاستضافة وإعدادات الأمان المناسبة لموقعك.</p></li><li><span class="dot">3</span><b>نقل الموقع بدون توقف</b><p class="muted">ننقل ملفات موقعك وقاعدة بياناته دون أي انقطاع يشعر به زوارك.</p></li><li><span class="dot">4</span><b>اختبار الأداء والسرعة</b><p class="muted">نتأكد من عمل الموقع بسرعة واستقرار على الاستضافة الجديدة.</p></li><li><span class="dot">5</span><b>متابعة ودعم مستمر</b><p class="muted">نراقب أداء الخادم ونقدم دعماً فنياً فورياً عند أي مشكلة.</p></li></ol>
+</div></section>
+
+<section class="sec screen pat pat-grid"><span class="pat-tag">pattern: grid lines</span><div class="wrap split">
+  <div class="ann"><b>S7 · How to choose</b>Holds the 'أفضل شركة استضافة مواقع' keyword as a guide, not a claim. 5 rows | a drawn checklist that ticks itself on view.</div>
+  <div><div class=""><span class="eyebrow">كيف تختار</span><h2>كيف تختار أفضل شركة استضافة مواقع لنشاطك؟</h2><p class="lead">قبل أن تدفع، اسأل عن هذه النقاط الخمس. وهي نفسها ما نلتزم به:</p></div><ol class="rows"><li><span class="n">1</span><div><b>السرعة</b><span class="muted">نوع التخزين (SSD أو NVMe) وأداء الخوادم.</span></div></li><li><span class="n">2</span><div><b>الاستقرار</b><span class="muted">نسبة تشغيل مضمونة ومكتوبة، لا وعد شفهي.</span></div></li><li><span class="n">3</span><div><b>الأمان والنسخ الاحتياطي</b><span class="muted">شهادة SSL، ونسخ احتياطية تستطيع استعادتها بنفسك.</span></div></li><li><span class="n">4</span><div><b>الدعم الفني</b><span class="muted">من يرد عليك حين يتوقف موقعك، وبأي لغة.</span></div></li><li><span class="n">5</span><div><b>الترقية والملكية</b><span class="muted">أن ترقّي باقتك أو تنقل موقعك متى أردت، وأن يبقى الدومين باسمك.</span></div></li></ol></div>
+  <span class="sk checkcard"><span class="ck on"><b></b><i></i></span><span class="ck on"><b></b><i></i></span><span class="ck on"><b></b><i></i></span><span class="ck"><b></b><i></i></span><span class="ck"><b></b><i></i></span></span>
+</div></section>
+
+<section class="sec alt screen pat pat-squares"><span class="pat-tag">pattern: nested squares</span><div class="wrap split">
+  <div class="ann"><b>S8 · Why Katechs</b>Text | white rating tile (same as the other service pages).</div>
+  <div><span class="eyebrow">لماذا كاتكس</span><h2>شركة استضافة مواقع تعرف موقعك، لا رقم في طابور</h2><p class="lead">نعمل منذ 2011 مع شركات في مصر والسعودية والخليج. ولأننا نصمم المواقع ونستضيفها، نعرف ما يحتاجه موقعك ليعمل بسرعة، ونحل المشكلة بأنفسنا بدل أن نحيلك إلى جهة أخرى.</p><p class="lead">الدومين والاستضافة والبريد عندنا في مكان واحد، وكلها مسجلة باسمك.</p></div>
+  <div class="tile"><span class="eyebrow">تقييمات جوجل</span><strong>[المتوسط] ★</strong><p class="muted">من [العدد] تقييماً لعملائنا</p><span class="btn pri" style="margin-top:16px">اقرأ التقييمات على جوجل</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S9 · FAQ — the design system main FAQ (2026-12-07)</b>The old app page FAQ, now the system default: heading centred above, one column of white rows (radius 16, thin shadow) that lift on hover. The same questions feed the FAQPage JSON-LD.</div>
+  <div class="center" style="margin-bottom:36px"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تختار استضافتك</h2><p class="small">آخر تحديث: [التاريخ]</p></div>
+  <div style="max-width:820px;margin:0 auto"><details class="faq qrow" open><summary>هل يمكن نقل موقعي من استضافة أخرى؟</summary><p>نعم. ننقل ملفات موقعك وقاعدة بياناته وبريدك إلى خوادمنا دون توقف يشعر به زوارك.</p></details>
+    <details class="faq qrow"><summary>ما تكلفة نقل موقعي من مستضيف آخر؟</summary><p>النقل مجاني مع كل باقات الاستضافة.</p></details>
+    <details class="faq qrow"><summary>هل تشمل الاستضافة شهادة الأمان SSL؟</summary><p>نعم. شهادة SSL مجانية مع كل الباقات، ونفعّلها لك عند تفعيل الاستضافة.</p></details>
+    <details class="faq qrow"><summary>هل تأخذون نسخاً احتياطية بشكل دوري؟</summary><p>نعم، ويمكنك أيضاً استعادة موقعك أو قاعدة بياناتك بنفسك من داخل cPanel في دقائق.</p></details>
+    <details class="faq qrow"><summary>ما هي لوحة تحكم الاستضافة؟ وهل تتوفر بالعربية؟</summary><p>نستخدم لوحة تحكم cPanel، الأشهر لإدارة الملفات والبريد وقواعد البيانات، وتتوفر بعدة لغات منها العربية.</p></details>
+    <details class="faq qrow"><summary>هل أستطيع ترقية باقة استضافة موقعي لاحقاً أو تخفيضها؟</summary><p>نعم. ترقّي باقتك في أي وقت دون نقل أو توقف. أما التخفيض فنراجعه معك حسب مساحة موقعك الحالية.</p></details>
+    <details class="faq qrow"><summary>ماذا لو توقف موقعي فجأة؟</summary><p>نراقب الخوادم على مدار الساعة، ويتابع فريق الدعم المشكلة معك حتى يعود موقعك للعمل.</p></details>
+    <details class="faq qrow"><summary>هل تقدمون استضافة ووردبريس؟</summary><p>نعم. كل باقاتنا تدعم ووردبريس، وتثبّته بنقرة واحدة من لوحة التحكم.</p></details>
+    <details class="faq qrow"><summary>ما الفرق بين الاستضافة المشتركة وسيرفر VPS؟</summary><p>في الاستضافة المشتركة يتقاسم موقعك موارد الخادم مع مواقع أخرى، وهي الأنسب لأغلب مواقع الشركات. أما سيرفر VPS فموارده مخصصة لك وحدك مع صلاحيات كاملة، ويناسب المواقع كثيرة الزيارات والمتاجر الكبيرة.</p></details>
+    <details class="faq qrow"><summary>ما هو الدومين؟ وهل يكون باسمي؟</summary><p>الدومين هو اسم موقعك على الإنترنت. نسجله باسمك أنت، فيبقى ملكك حتى لو نقلت الاستضافة.</p></details>
+    <details class="faq qrow"><summary>كم يستغرق تفعيل الاستضافة؟</summary><p>تُفعّل باقة استضافة أعمال خلال 24 ساعة من الطلب.</p></details></div>
+</div></section>
+
+<section style="padding:0 0 96px"><div class="wrap"><div class="cta qt" style="position:relative">
+  <div class="ann"><b>S10 · CTA (#quote)</b>White tile with the short form (as on the other pages): text + WhatsApp | form. Labels = Manager draft.</div>
+  <div><h2>ثقة عملائك تبدأ من موقع يُعتمد عليه</h2><p class="muted" style="margin:10px 0 22px">أخبرنا عن موقعك، ونرشح لك الباقة المناسبة وننقله لك مجاناً.</p><span class="btn sec2">تواصل مع فريق الدعم</span></div>
+  <div class="form"><span class="fld">الاسم</span><span class="fld">رقم الجوال أو واتساب</span><span class="fld">البريد الإلكتروني</span><span class="fld">الباقة</span><span class="fld full tall">رابط موقعك الحالي إن وجد</span><span class="opts">استضافة أعمال · استضافة الموزعين · سيرفر VPS خاص · لم أحدد بعد</span><span class="btn pri full">أرسل الطلب</span></div>
+</div></div></section>
+
+<footer><div class="wrap grid g4"><div><b style="color:#fff">KATECHS</b></div><div></div><div></div><div></div></div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

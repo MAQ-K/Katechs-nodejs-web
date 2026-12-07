@@ -96,22 +96,24 @@ for 600 renders 700.
 ## 4. Depth: the soft-emboss tile
 
 The signature of the system: **a white tile with no border and a slightly thicker lip along the
-bottom**, like a key cap. It has four layers:
+bottom**, like a key cap. It has four layers. **Thin since 2026-12-07 (owner):**
 
 ```css
-0 7.77px 16px rgba(15,23,42,.06),     /* soft drop: lifts it off the ground */
-0 3px 3px     rgba(15,23,42,.08),     /* contact shadow under the edge */
-inset 0 -8px 0 rgba(0,0,0,.03),       /* the bottom lip */
-inset 0 4px 0  rgba(255,255,255,.6)   /* top highlight */
+0 1px 2px     rgba(15,23,42,.07),     /* contact line under the edge */
+0 2px 6px     rgba(15,23,42,.05),     /* short soft spread */
+inset 0 -3px 0 rgba(0,0,0,.025),      /* the bottom lip (was 8px) */
+inset 0 1.5px 0 rgba(255,255,255,.6)  /* top highlight */
 ```
+The previous, deeper shadow (`0 7.77px 16px … inset 0 -8px 0 …`) is kept as `--eds-raise-old` (and
+`-old-hover`, `-old-light`); only the saved old FAQ uses it.
 
 **Strengths** (depth follows importance):
 
 | Token | Use | Value |
 |---|---|---|
 | `--eds-raise` | **Standard:** cards, plans, feature cards, FAQ rows, forms, CTA | above |
-| `--eds-raise-hover` | Standard on hover | `0 18px 30px -12px rgba(15,23,42,.14), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)` |
-| `--eds-raise-light` | **Light:** pill tabs, tags, page numbers, small controls | `0 5px 11px rgba(15,23,42,.055), 0 2px 2px rgba(15,23,42,.09), inset 0 -5px 0 rgba(0,0,0,.03), inset 0 2.5px 0 rgba(255,255,255,.55)` |
+| `--eds-raise-hover` | Standard on hover | `0 1px 2px rgba(15,23,42,.07), 0 8px 18px -8px rgba(15,23,42,.14), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)` |
+| `--eds-raise-light` | **Light:** pill tabs, tags, page numbers, small controls | `0 1px 2px rgba(15,23,42,.06), 0 1px 4px rgba(15,23,42,.04), inset 0 -2px 0 rgba(0,0,0,.025), inset 0 1px 0 rgba(255,255,255,.55)` |
 | _pressed_ | **Inputs** (the inverse of raised) | `inset 0 2px 4px rgba(15,23,42,.08), inset 0 -1px 0 rgba(255,255,255,.7)` |
 | _modal_ | Floating dialog | `0 30px 60px -20px rgba(10,31,68,.45), inset 0 -8px 0 rgba(0,0,0,.03)` |
 
@@ -235,12 +237,17 @@ Standard tiles, padding 36/30, **no borders inside** (no bordered rings or boxes
 a big stat (40px), a title and text, or a small line chart (navy line, 6% navy fill) above the
 title.
 
-### 9.6 FAQ
-- Each row is a standard tile (radius 16, `overflow:hidden`). **White**, with no border around the
-  list. Gap 14px, max 800px, centred.
+### 9.6 FAQ (main since 2026-12-07: the old app page FAQ)
+- Section: the heading (eyebrow, title, optional date) **centred above** the list (`.eds-faq-head`,
+  max 640px, 40px below). One column, max 820px, centred. No side title.
+- Each row: **white**, radius 16, `overflow:hidden`, a **thin shadow without the lip**
+  (0 1px 2px / 0 2px 6px), and it **lifts 3px on hover** (none with reduced motion). Gap 14px. No border
+  around the list.
 - Question: 700 16px, padding 22/26. The "+" sits in a 32px cyan-tint circle and rotates 45° to ×
   when open.
-- The answer opens with a height + fade (0.35s).
+- The answer opens with a height + fade (0.35s). Answers stay in the HTML when closed.
+- **Old FAQ (saved, not used):** title on the side, rows = standard tiles with the lip, no lift.
+  Class `.eds-faq.old`; shown as 9b on the lab page.
 
 ### 9.7 Form fields
 - Label: 700 14px heading colour.
@@ -348,6 +355,8 @@ framer-motion; translate any GSAP references to it.
 | 2026-11-22 | **Images = borderless screen**, 6px, no border, no shadow (inspo1). |
 | 2026-11-22 | **Mustard spice `#E0A82E`**: badge, marks, step numbers. |
 | 2026-11-22 | CTA rebuilt as a white tile. |
+| 2026-12-07 | **Card shadows thin** (owner): `--eds-raise` = `0 1px 2px rgba(15,23,42,.07), 0 2px 6px rgba(15,23,42,.05), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)`; hover and light thinned the same way (1px contact + short spread, 3px lip). Old values kept as `--eds-raise-old*`. |
+| 2026-12-07 | **FAQ = the old app page FAQ** (centred heading, soft rows that lift). The side-title FAQ is saved as "old FAQ". |
 | 2026-11-22 | **Approved as THE design system.** |
 
 **Open**

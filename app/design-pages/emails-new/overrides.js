@@ -1,9 +1,12 @@
 // Design-system layer on top of the ORIGINAL new email page (owner, 2026-11-30). Scoped under .epo;
 // !important because the page's own CSS (team markup + emails theme) must lose without being edited.
+// thin shadow (design system update 2026-12-07; old: 0 7.77px 16px …, 0 3px 3px …, inset 0 -8px …, inset 0 4px …)
 const RAISE =
-  "0 7.77px 16px rgba(15,23,42,.06), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)";
+  "0 1px 2px rgba(15,23,42,.07), 0 2px 6px rgba(15,23,42,.05), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)";
 
 export const EPO_CSS = `
+/* 0. one currency, ج.م (owner 2026-12-06): the team markup's ج.م / ر.س switch is hidden; ج.م is its default */
+.epo .cn-root .cn-cur { display: none !important; }
 /* 1. grey / light-grey section backgrounds, alternating (the hero keeps its photo) */
 .epo, .epo .cn-root { background: #F2F2F2; }
 .epo .cn-root > #cn-s0, .epo .cn-root > #plans, .epo .cn-root > #cn-s4, .epo .cn-root > #cn-s6 { background: #F2F2F2 !important; }

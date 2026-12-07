@@ -1,7 +1,20 @@
 # Manager memory
 
 ## Where we left off
-_Updated 2026-12-05_
+_Updated 2026-12-07_
+- **2026-12-07: app, marketing, hosting pages built (R1, in review, T-061)** at `/lab/pages/app-development/`,
+  `/lab/pages/digital-marketing/`, `/lab/pages/hosting/`. Content was written by the Manager from the keyword sheets
+  (`content/App-Services/`, `content/Digital-Marketing-Services/`, `content/Hosting-Services/`, each with SEO-NOTES.md
+  of facts to confirm). Single text source `new-design-system/wireframes/_gen/data.js` → `gen.js` (content +
+  wireframes) and `gen-design.js` (design-page data.js/head.js). Shared parts in `app/design-pages/svc-kit/`.
+  Waiting for the owner to review all three.
+- **2026-12-07 design system:** main FAQ = the old app page's FAQ (centred head, one column of white rows that lift);
+  the previous one kept as "old FAQ" (`.eds-faq.old`). Card shadows are thinner (`--eds-raise*`; old values kept as
+  `--eds-raise-old*`).
+- **2026-12-07 homepage R16 (in review):** marketing/SEO section: R16 navy drawn-results idea rejected ("really bad"); R17 = #030916 +
+  "3 steps as big numbers", thin shadows, bottom sections (logos, testimonials, FAQ) finished. Responsive tablet pass (T-058) still open.
+- **One currency rule applies to every service page** (owner reminded 2026-12-07): the ج.م/ر.س switch was removed
+  from emails-new (hidden in overrides) and the hub (data + the "Gulf prices" FAQ question).
 - **REMIND THE OWNER AT THE START OF THE NEXT SESSION (owner asked, 2026-12-05):** use the **wireframe
   method** (see "How we work") for the other pages, and tell them we already did the SEO page with it.
 - **2026-12-05: SEO page R1 + R2 done with the wireframe method (owner: "good result").** Content =

@@ -2,6 +2,21 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-12-07
+- Wrote SEO content for the app, marketing and hosting pages from the keyword sheets, then wireframes (owner: "great").
+- Owner asked: reuse the old hosting feature grid and the old app "المنصات" band; make the old app page's FAQ the
+  main FAQ (keep the current one as "old FAQ"); thinner card shadows; remove ج.م/ر.س from all service pages.
+- Built the 3 design pages on a shared kit (`svc-kit`); text script 0 missing; screenshots at 1440 and 390.
+- Files: `content/{App-Services,Digital-Marketing-Services,Hosting-Services}/**`, `new-design-system/wireframes/{_gen,app-development,digital-marketing,hosting}/**`,
+  `app/design-pages/{svc-kit,hosting,digital-marketing,app-development}/**`, `app/pages/lab/pages/{hosting,digital-marketing,app-development}.js`,
+  `app/design-pages/system.js`, `app/pages/lab/design-system.js`, `new-design-system/DESIGN-SYSTEM.md`,
+  FAQ components in `app/design-pages/{custom-website,hub,seo}/sections/Faq.js` + `hub/styles.js`, `seo/styles.js`,
+  `custom-website/sections/Why.js`, `hub/data.js`, `emails-new/overrides.js`, `docs/visuals/NEEDED.md`,
+  `agents/manager/{MEMORY.md,log.md,planner.json}`.
+- Open: owner review of the 3 pages; facts in each SEO-NOTES.md; domain search endpoint; real visuals.
+- Homepage R16: marketing/SEO section redesigned on flat navy (drawn results page, your result climbs on scroll),
+  thin shadows, the 3 bottom sections finished. Files: `app/design-pages/homepage-original/{index.js,overrides.js,NOTES.md,sections/Marketing.js}`.
+
 ## 2026-12-05
 - Confirmed this machine was up to date with GitHub; listed the working and next page links.
 - SEO page with the new **wireframe method**: content reference = quote V2. Wireframes (current +

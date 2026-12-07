@@ -22,9 +22,14 @@ export const EDS_CSS = `
           --eds-r-pill: 100px;
           --eds-r-media: 6px;
           --eds-spice: #e0a82e;
-          --eds-raise: 0 7.77px 16px rgba(15, 23, 42, 0.06), 0 3px 3px rgba(15, 23, 42, 0.08), inset 0 -8px 0 rgba(0, 0, 0, 0.03), inset 0 4px 0 rgba(255, 255, 255, 0.6);
-          --eds-raise-hover: 0 18px 30px -12px rgba(15, 23, 42, 0.14), 0 3px 3px rgba(15, 23, 42, 0.08), inset 0 -8px 0 rgba(0, 0, 0, 0.03), inset 0 4px 0 rgba(255, 255, 255, 0.6);
-          --eds-raise-light: 0 5px 11px rgba(15, 23, 42, 0.055), 0 2px 2px rgba(15, 23, 42, 0.09), inset 0 -5px 0 rgba(0, 0, 0, 0.03), inset 0 2.5px 0 rgba(255, 255, 255, 0.55);
+          /* card shadows — THIN since 2026-12-07 (owner: "reduce it to be thin"): a 1px contact line + a short soft
+             spread, a 3px lip (was 8px). The old, deeper values are kept as --eds-raise-old* below. */
+          --eds-raise: 0 1px 2px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.05), inset 0 -3px 0 rgba(0, 0, 0, 0.025), inset 0 1.5px 0 rgba(255, 255, 255, 0.6);
+          --eds-raise-hover: 0 1px 2px rgba(15, 23, 42, 0.07), 0 8px 18px -8px rgba(15, 23, 42, 0.14), inset 0 -3px 0 rgba(0, 0, 0, 0.025), inset 0 1.5px 0 rgba(255, 255, 255, 0.6);
+          --eds-raise-light: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 4px rgba(15, 23, 42, 0.04), inset 0 -2px 0 rgba(0, 0, 0, 0.025), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+          --eds-raise-old: 0 7.77px 16px rgba(15, 23, 42, 0.06), 0 3px 3px rgba(15, 23, 42, 0.08), inset 0 -8px 0 rgba(0, 0, 0, 0.03), inset 0 4px 0 rgba(255, 255, 255, 0.6);
+          --eds-raise-old-hover: 0 18px 30px -12px rgba(15, 23, 42, 0.14), 0 3px 3px rgba(15, 23, 42, 0.08), inset 0 -8px 0 rgba(0, 0, 0, 0.03), inset 0 4px 0 rgba(255, 255, 255, 0.6);
+          --eds-raise-old-light: 0 5px 11px rgba(15, 23, 42, 0.055), 0 2px 2px rgba(15, 23, 42, 0.09), inset 0 -5px 0 rgba(0, 0, 0, 0.03), inset 0 2.5px 0 rgba(255, 255, 255, 0.55);
           --eds-ease: cubic-bezier(0.22, 1, 0.36, 1);
           font-family: "Almarai", sans-serif;
           color: var(--eds-body);
@@ -302,9 +307,23 @@ export const EDS_CSS = `
         .eds-spark polyline { fill: none; stroke: var(--eds-heading); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         .eds-spark .area { fill: rgba(10, 31, 68, 0.06); }
 
-        /* FAQ — FIX: no wrapper border, white rows on the standard tile */
-        .eds-faq { max-width: 800px; margin: 0 auto; display: grid; gap: 14px; }
+        /* FAQ — MAIN since 2026-12-07 (owner: the old app page's FAQ): heading centred above, one column,
+           white rows with a soft shadow (no lip), radius 16, each row lifts 3px on hover.
+           .eds-faq-head = the centred heading; .eds-faq.old = the previous FAQ (saved, see below). */
+        .eds-faq-head { text-align: center; max-width: 640px; margin: 0 auto 40px; display: grid; gap: 10px; justify-items: center; }
+        .eds-faq { max-width: 820px; margin: 0 auto; display: grid; gap: 14px; }
         .eds-faq-row { padding: 0; overflow: hidden; }
+        .eds-faq .eds-faq-row {
+          background: var(--eds-surface);
+          border-radius: 16px;
+          box-shadow: 0 1px 2px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.05);
+          transition: transform 0.2s var(--eds-ease);
+        }
+        .eds-faq .eds-faq-row:hover { transform: translateY(-3px); }
+        /* OLD FAQ (2026-11-22 → 2026-12-06, saved): title on the side, rows = standard tiles with the lip, no lift */
+        .eds-faq.old { max-width: 800px; }
+        .eds-faq.old .eds-faq-row { border-radius: var(--eds-r-card); box-shadow: var(--eds-raise-old); transform: none; }
+        @media (prefers-reduced-motion: reduce) { .eds-faq .eds-faq-row { transition: none; } .eds-faq .eds-faq-row:hover { transform: none; } }
         .eds-faq-q {
           width: 100%;
           display: flex;

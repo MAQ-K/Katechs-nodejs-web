@@ -26,7 +26,7 @@ import Stores from "../../components/HpNew/Stores";
 // Marketing is a FORK of components/Common/SeoShowcase.js, not that component.
 // pages/index.js renders the shared one and is frozen (T-018), so the design
 // pass could not restyle it in place — see the header of Marketing.js.
-import Marketing from "../../components/HpNew/Marketing";
+import Marketing from "./sections/Marketing"; // fork 2026-12-07: flat navy, drawn results page (owner redesign)
 import Partner from "../../components/Common/Partner";
 import TrustedCustomers from "../../components/Common/TrustedCustomers";
 import FaqHorizontal from "../../components/Common/FaqHorizontal";

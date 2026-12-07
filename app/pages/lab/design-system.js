@@ -43,9 +43,10 @@ const TOKENS = {
 
 const SHADOWS = [
   ["--eds-raise-heavy", "Heavy", "Hero media", "0 24px 48px -20px rgba(15,23,42,.18), 0 8px 16px -10px rgba(15,23,42,.12), inset 0 -10px 0 rgba(0,0,0,.03), inset 0 6px 0 rgba(255,255,255,.55)"],
-  ["--eds-raise", "Standard", "Cards, plans, feature cards, FAQ rows", "0 7.77px 16px rgba(15,23,42,.06), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)"],
-  ["--eds-raise-light", "Light", "Pill tabs, small controls", "0 5px 11px rgba(15,23,42,.055), 0 2px 2px rgba(15,23,42,.09), inset 0 -5px 0 rgba(0,0,0,.03), inset 0 2.5px 0 rgba(255,255,255,.55)"],
-  ["--eds-raise-hover", "Hover", "Standard on hover (+ lift 6px, once)", "0 18px 30px -12px rgba(15,23,42,.14), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)"],
+  ["--eds-raise", "Standard (thin, 2026-12-07)", "Cards, plans, feature cards", "0 1px 2px rgba(15,23,42,.07), 0 2px 6px rgba(15,23,42,.05), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)"],
+  ["--eds-raise-light", "Light (thin)", "Pill tabs, small controls", "0 1px 2px rgba(15,23,42,.06), 0 1px 4px rgba(15,23,42,.04), inset 0 -2px 0 rgba(0,0,0,.025), inset 0 1px 0 rgba(255,255,255,.55)"],
+  ["--eds-raise-hover", "Hover (thin)", "Standard on hover (+ lift 6px, once)", "0 1px 2px rgba(15,23,42,.07), 0 8px 18px -8px rgba(15,23,42,.14), inset 0 -3px 0 rgba(0,0,0,.025), inset 0 1.5px 0 rgba(255,255,255,.6)"],
+  ["--eds-raise-old", "Old standard (saved)", "Before 2026-12-07; the old FAQ", "0 7.77px 16px rgba(15,23,42,.06), 0 3px 3px rgba(15,23,42,.08), inset 0 -8px 0 rgba(0,0,0,.03), inset 0 4px 0 rgba(255,255,255,.6)"],
 ];
 
 const TYPE = [
@@ -293,10 +294,43 @@ const DesignSystem = () => {
         </div>
       </div>
 
-      <h2 className="lab-h">9. FAQ <span className="tag fix">FIX: no wrapper border, white rows</span></h2>
+      <h2 className="lab-h">9. FAQ <span className="tag fix">MAIN since 2026-12-07: the old app page&apos;s FAQ</span></h2>
+      <p className="lab-note">Heading centred above the list, one column (820px), white rows with a soft shadow and no lip, radius 16, each row lifts 3px on hover. Answers stay in the HTML when closed.</p>
       <div className="eds" dir="rtl">
         <div className="eds-stage">
+          <div className="eds-faq-head">
+            <span className="eds-eyebrow">الأسئلة الشائعة</span>
+            <h2 className="eds-h2">أسئلة يطرحها عملاؤنا قبل البدء</h2>
+          </div>
           <div className="eds-faq">
+            {FAQ.map(([q, a], i) => (
+              <div className="eds-tile eds-faq-row" key={q}>
+                <button className="eds-faq-q" onClick={() => setOpen(open === i ? -1 : i)} aria-expanded={open === i}>
+                  <span>{q}</span>
+                  <i className={open === i ? "on" : ""}>+</i>
+                </button>
+                <AnimatePresence initial={false}>
+                  {open === i && (
+                    <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.35, ease: EASE }} style={{ overflow: "hidden" }}>
+                      <p className="eds-p eds-faq-a">{a}</p>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <h2 className="lab-h">9b. Old FAQ <span className="tag">saved, not used (2026-11-22 → 2026-12-06)</span></h2>
+      <p className="lab-note">Title on the side, rows = standard tiles with the lip, no lift. Class: <code>.eds-faq.old</code>.</p>
+      <div className="eds" dir="rtl">
+        <div className="eds-stage" style={{ display: "grid", gridTemplateColumns: "0.7fr 1.3fr", gap: 48, alignItems: "start" }}>
+          <div style={{ display: "grid", gap: 10 }}>
+            <span className="eds-eyebrow">الأسئلة الشائعة</span>
+            <h2 className="eds-h2">أسئلة يطرحها عملاؤنا قبل البدء</h2>
+          </div>
+          <div className="eds-faq old">
             {FAQ.map(([q, a], i) => (
               <div className="eds-tile eds-faq-row" key={q}>
                 <button className="eds-faq-q" onClick={() => setOpen(open === i ? -1 : i)} aria-expanded={open === i}>

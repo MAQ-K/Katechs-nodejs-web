@@ -172,3 +172,29 @@ Keep in mind for later:
   - **The plan tabs sit on one line** (no wrap, 10/14px padding, 14px text).
   - **WhatsApp is back in the bottom corner** (16px from the bottom right). The R13 lift to 96px is
     undone.
+- **R16, 2026-12-07 (owner: "I don't like التسويق الرقمي والسيو — redesign it on the dark navy and finish the page"):**
+  - **Marketing / SEO redesigned** (owner picked "one story, one big visual"): fork `sections/Marketing.js`
+    (the shared `components/HpNew/Marketing.js` is untouched). Flat navy `#0a1f44` with faint grid lines, no
+    photo, no fake rank card. Same copy word for word on the right; on the left a drawn Google results page
+    where "your" result climbs 4th → 1st as you scroll through the section (reduced motion: shown at 1st).
+    Fills one screen below the sticky bars on desktop; stacked on ≤991px.
+  - **Thin shadows** (design system update): `RAISE` / `RAISE_HOVER` in `overrides.js`, plus the original
+    components' own thick shadows (custom-project form, plan "المزيد", why-us skip + highlight, mail tabs).
+    Images (mail figure, why-us box) lost their drop shadow (images = borderless screen).
+  - **Finished the 3 bottom sections** (they only had backgrounds + white cards before): section titles =
+    cyan eyebrow + bold 34px title; tech logos grey until hover; testimonials as quote tiles (mustard stars
+    and quote mark, navy initials, the row fades at the edges, lift on hover); FAQ = the main FAQ look (rows
+    lift, round chevron, body-grey answers).
+  - Checked at 1440 and 390; no sideways scroll.
+- **R17, 2026-12-07 (owner: R16's SEO section "really bad", use #030916 + another idea):** owner picked
+  "3 steps as big numbers" from 3 concepts. `sections/Marketing.js` rewritten: background `#030916`; title +
+  text with the button at the far end; the 3 points as 3 columns with huge outlined mustard numbers 01 02 03
+  under a thin line that fills from the right and lights each dot as you scroll; the quote at the bottom.
+  Title key words in mustard text (no highlight block on the dark). Phones: vertical line, stacked steps.
+  Checked at 1440 and 390.
+- **R18, 2026-12-07 (owner: "add anything that makes you think it's SEO services"):** a Google results card
+  next to the title (search bar with magnifier + blinking caret, "your" result at #1 in cyan); a drawing per
+  step that lights when the scroll line reaches it — keywords (magnifier slides over keyword chips),
+  technical SEO (speed gauge, needle swings to fast), reports (bars + a rising mustard line). No words, no
+  numbers. Spacing tightened: the section is exactly one screen below the sticky bars (782px at 1440×900,
+  962px at 1920×1080). Phones checked at 390.

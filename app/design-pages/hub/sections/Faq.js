@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import Rich from "../../seo/rich";
 import { faq } from "../data";
 
-// S6 FAQ: title fixed on the side, questions as design-system FAQ rows (same as the SEO page).
+// S6 FAQ: the design system main FAQ (2026-12-07): heading centred above, one column of rows.
 export default function Faq() {
   const [open, setOpen] = useState(0);
   return (
     <section className="hub-sec hub-faq">
-      <div className="hub-wrap hub-split top hub-cols-faq">
-        <div className="hub-head hub-sticky">
+      <div className="hub-wrap">
+        <div className="hub-head eds-faq-head">
           <span className="eds-eyebrow">{faq.eyebrow}</span>
           <h2 className="eds-h2"><Rich text={faq.title} /></h2>
           <p className="eds-small">{faq.updated}</p>

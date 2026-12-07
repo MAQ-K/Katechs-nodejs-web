@@ -59,6 +59,17 @@ Status: `needed` · `requested` (brief written) · `in work` · `delivered` · `
 | O6 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
 | O7 | أعمالنا | Already real: the project carousel (store projects to be added) | — | — | placed |
 
+## Salla store — `/lab/pages/salla-store/` (design done 2026-12-07, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| A1 | لماذا سلة | The Salla merchant app on a phone: following orders and sales from your phone | Drawn phone app, a new order drops in | Phone mockup with a real app screen (client's or a demo store) | needed |
+| A2 | ماذا نقدم | A real Salla store we set up: the look (banner + theme), the products, the checkout — ready to sell | Drawn store in 3 numbered layers | Screenshot of a real project, keep the 3 numbered markers on top | needed |
+| A3 | الباقات — متجر سلة متقدم | Marketing and loyalty apps / launch campaigns on a bigger store | Drawn store + banner + loyalty card | Keep drawn | needed (owner: keep drawn?) |
+| A4 | طريقة العمل — step 1 | The Salla account opened in the client's name | Drawn account + plan choice | Keep drawn | needed (owner: keep drawn?) |
+| A5 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
+| A6 | أعمالنا | Already real: the project carousel (Salla projects to be added) | — | — | placed |
+
 ## SEO — `/lab/pages/seo/` (design done 2026-12-05)
 
 | # | Section | The visual must express | Now (stand-in) | Kind | Status |
@@ -79,3 +90,29 @@ discussion, `docs/video/EML-V01/brief.md`). Add the other sections here when the
 
 New visuals are coming for almost the whole page through the Designer Brief (Art Director). List them here
 section by section when that brief starts.
+
+## Hosting — `/lab/pages/hosting/` (R1 built 2026-12-07, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| H1 | لماذا الاستضافة مهمة | A visitor leaving a slow site for a competitor's | Drawn page stuck loading | Keep drawn or short loop | needed (owner: keep drawn?) |
+| H2 | نقل الاستضافة | The site moving to our server while it stays online | Drawn old server → our server, site lit | Keep drawn | needed (owner: keep drawn?) |
+| H3 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
+
+## Digital marketing — `/lab/pages/digital-marketing/` (R1 built 2026-12-07, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| M1 | إدارة السوشيال ميديا | A real page we manage: a post, comments, our reply | Drawn phone, reply drops in | Real screenshot (client OK) | needed |
+| M2 | التقارير | A real monthly report page (numbers blurred if needed) | Drawn report | Real screenshot | needed |
+| M3 | أعمالنا | 3 campaigns: client, sector, result | 3 empty slots | Real campaign images | needed |
+| M4 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |
+
+## App development — `/lab/pages/app-development/` (R1 built 2026-12-07, in review)
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| P1 | المنصات | Our apps running on Android and iPhone | Old orbit with the homepage app screens | Real app screens | placed (screens are homepage ones) |
+| P2 | ماذا نقدم | The client sees the designed screens before code | Drawn phone, design wipes over the wireframe | Keep drawn or short loop | needed (owner: keep drawn?) |
+| P3 | أعمالنا | 3 apps: name, sector, platform | 3 empty slots | Real app screenshots | needed |
+| P4 | لماذا كاتكس | Google rating (number + count) | "[المتوسط] / [العدد]" | Real numbers + link | needed |

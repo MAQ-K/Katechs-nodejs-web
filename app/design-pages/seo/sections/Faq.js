@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import Rich from "../rich";
 import { faq, hero } from "../data";
 
-// S10: title fixed on the side, the questions as design-system FAQ rows. The button reuses the hero's text.
+// S10: the design system main FAQ (2026-12-07): heading centred above, one column of rows. The button reuses the hero's text.
 export default function Faq() {
   const [open, setOpen] = useState(0);
   return (
     <section className="seo-faq seo-sec band">
-      <div className="seo-wrap seo-split top seo-cols-faq">
-        <div className="seo-head seo-sticky">
+      <div className="seo-wrap">
+        <div className="seo-head eds-faq-head">
           <span className="eds-eyebrow">{faq.eyebrow}</span>
           <h2 className="eds-h2"><Rich text={faq.title} /></h2>
           <p className="eds-small">{faq.updated}</p>

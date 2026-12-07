@@ -13,6 +13,13 @@ export default function Why({ data = why }) {
           <span className="eds-eyebrow">{w.eyebrow}</span>
           <h2 className="eds-h2"><Rich text={w.title} /></h2>
           {w.text.map((t) => <p key={t} className="hub-lead">{t}</p>)}
+          {w.points && (
+            <ol className="hub-rows kit-rows">
+              {w.points.map((p, i) => (
+                <li key={p.title}><span className="hub-n">{i + 1}</span><h3 className="eds-h3">{p.title}</h3><p className="eds-p">{p.text}</p></li>
+              ))}
+            </ol>
+          )}
         </div>
         <div className="eds-tile hub-rating">
           <span className="eds-eyebrow">{r.label}</span>

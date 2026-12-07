@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe · Salla store · 01 current layout</title>
+<link rel="stylesheet" href="../wf.css">
+<style>
+  .hero{padding:100px 0 80px;text-align:center;background:#D0D0D0}
+  .crumb{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border:1px solid var(--ink3);border-radius:999px;margin-bottom:18px}
+  .ctas{display:flex;gap:14px;justify-content:center;margin-top:28px}
+  .trust{display:flex;gap:28px;justify-content:center;margin-top:22px;font-size:14px;color:var(--ink2)} .trust span::before{content:"✓ "}
+  .head{max-width:800px;margin:0 auto 40px;text-align:center}
+  .note-line{text-align:center;margin-top:24px;color:var(--ink2)}
+  .card{background:#fff;border-radius:8px;padding:24px}
+  .card .ic{font-weight:700;color:var(--ink3);font-size:22px} .card h3{margin:8px 0}
+  .ex{display:block;margin-top:12px;font-size:14px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px}
+  .ticks li{list-style:none;margin:6px 0} .ticks li::before{content:"✓  ";font-weight:700}
+  .cur{display:inline-flex;gap:4px;margin-top:16px;background:#fff;border-radius:999px;padding:4px}
+  .cur span{padding:6px 16px;border-radius:999px;font-weight:700;font-size:14px} .cur span:first-child{background:var(--ink);color:#fff}
+  .pkg{display:flex;flex-direction:column;gap:10px} .pkg.best{outline:3px solid var(--ink)} .badge{font-size:12px;font-weight:700;background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px;align-self:flex-start}
+  .pkg strong{font-size:28px} details summary{cursor:pointer;font-weight:700;font-size:14px}
+  .feat b{display:block}
+  .steps{list-style:none} .steps li span{font-weight:700;font-size:22px;color:var(--ink3)}
+  .why{display:grid;grid-template-columns:2fr 1fr;gap:28px;align-items:center}
+  .rating{background:#3A3A3A;color:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:6px}
+  .faq{background:#fff;border-radius:8px;padding:18px 22px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer} .faq p{margin-top:8px;color:var(--ink2)}
+  .cta{background:#3A3A3A;color:#fff;border-radius:12px;padding:56px;text-align:center}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:80px;right:16px;z-index:50;background:#2B2B2B;color:#fff;padding:6px 12px;border-radius:6px;font:600 12px Segoe UI,Arial">01 · CURRENT layout (/web-design-new/salla-store/)</div>
+<header class="top"><div class="wrap">
+  <span class="logo">KATECHS <small style="font-weight:400;font-size:11px">WEBSITE SOLUTIONS</small></span>
+  <nav class="nav"><span>عن الشركة</span><span>دومين واستضافة</span><span>بريد إلكتروني</span><b>مواقع ويب</b><span>تطبيقات الموبايل</span><span>سيو</span><span>تسويق إلكتروني</span></nav>
+  <span class="btn pri" style="min-height:40px">الدعم الفني</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="ann"><b>S1 · Hero</b>Centred text on a dark gradient. 2 buttons + 3 trust lines (the first is the price).</div>
+  <div class="crumb">الرئيسية ‹ تصميم مواقع الويب ‹ متجر سلة</div>
+  <h1>تصميم متجر سلة جاهز للبيع من اليوم الأول</h1>
+  <p class="lead" style="max-width:660px;margin-inline:auto">نصمم متجرك على منصة سلة ونجهزه بالكامل: الواجهة والمنتجات والدفع والشحن، لتستقبل أول طلب بأسرع وقت.</p>
+  <div class="ctas"><span class="btn pri">اطلب عرض سعر</span><span class="btn sec2">تحدث معنا على واتساب</span></div>
+  <div class="trust"><span>يبدأ من <b>4,999 ج.م</b></span><span>الاشتراك في سلة باسمك وتحت ملكيتك</span><span>تجهيز المنتجات والدفع والشحن</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S2 · Why Salla</b>Centred intro, 4 cards, a link line.</div>
+  <div class="head"><span class="eyebrow">لماذا سلة</span><h2>لماذا تبدأ متجرك على سلة؟</h2><p class="lead">سلة منصة سعودية للتجارة الإلكترونية، تمنحك متجراً يعمل خلال أيام دون تكلفة برمجة كبيرة.</p></div>
+  <div class="grid g4">
+    <div class="card feat"><b>بداية سريعة</b><span class="muted">متجرك جاهز للبيع خلال أيام، لا أشهر.</span></div>
+    <div class="card feat"><b>دفع وشحن جاهزان</b><span class="muted">بوابات دفع وشركات شحن مربوطة بالمنصة.</span></div>
+    <div class="card feat"><b>تكلفة أقل في البداية</b><span class="muted">لا تدفع تكلفة برمجة متجر من الصفر.</span></div>
+    <div class="card feat"><b>تطبيق للتاجر</b><span class="muted">تتابع الطلبات والمبيعات من جوالك.</span></div>
+  </div>
+  <p class="note-line">تحتاج خصائص لا تتيحها سلة، أو تريد متجراً دون اشتراك شهري؟ اطّلع على <u>تصميم متجر إلكتروني</u> مخصص.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S3 · What we offer</b>Centred intro, 3 cards with a number, text and an example line.</div>
+  <div class="head"><span class="eyebrow">ماذا نقدم</span><h2>ماذا يشمل تصميم متاجر سلة لدينا؟</h2><p class="lead">نتسلّم المتجر من الصفر، ونسلّمه لك جاهزاً لاستقبال الطلبات.</p></div>
+  <div class="grid g3">
+    <article class="card"><div class="ic">01</div><h3>واجهة بهوية علامتك</h3><p class="muted">نختار الثيم الأنسب لمنتجاتك، ونخصص ألوانه وخطوطه وبنراته وصفحاته.</p><span class="ex">تصميم بنرات وصفحات تعريفية للمتجر</span></article>
+    <article class="card"><div class="ic">02</div><h3>تجهيز المنتجات</h3><p class="muted">رفع المنتجات بالصور والأوصاف والأسعار، وترتيبها في تصنيفات واضحة.</p><span class="ex">حتى [عدد] منتج في الباقة</span></article>
+    <article class="card"><div class="ic">03</div><h3>ربط الدفع والشحن</h3><p class="muted">تفعيل بوابات الدفع وشركات الشحن وإعداد سياسات المتجر.</p><span class="ex">وتفعيل التطبيقات التي يحتاجها متجرك</span></article>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S4 · Packages</b>Currency switch (ج.م / ر.س) + 2 equal cards. The advanced plan has no price.</div>
+  <div class="head"><span class="eyebrow">الباقات</span><h2>باقات متجر سلة وأسعارها</h2><p class="lead">باقة بسعر ثابت لإطلاق متجرك، وباقة متقدمة بسعر حسب متطلباتك. الأسعار حسب بلد نشاطك، واشتراك سلة يُدفع للمنصة مباشرة.</p><div class="cur"><span>ج.م</span><span>ر.س</span></div></div>
+  <div class="grid g2">
+    <article class="card pkg"><h3>إطلاق متجر سلة</h3><p class="muted">متجر جاهز للبيع بأقل تكلفة</p><strong>4,999 ج.م</strong><ul class="ticks"><li>تخصيص ثيم المتجر بهويتك</li><li>رفع المنتجات وتصنيفها</li><li>ربط الدفع والشحن</li></ul><details><summary>كل المواصفات</summary><ul class="ticks"><li>رفع حتى [عدد] منتج</li><li>تصميم بنرات المتجر</li><li>إعداد صفحات السياسات والتواصل</li><li>تهيئة المتجر لمحركات البحث</li><li>دومين وبريد إلكتروني لأول سنة</li><li>[عدد] حسابات بريد إلكتروني</li><li>تدريب على لوحة سلة</li><li>التنفيذ خلال [المدة]</li></ul></details><span class="btn pri">اطلب الباقة</span></article>
+    <article class="card pkg"><h3>متجر سلة متقدم</h3><p class="muted">لمتجر بحجم أكبر واحتياجات خاصة</p><ul class="ticks"><li>تصميم واجهة أكثر تخصيصاً</li><li>عدد منتجات أكبر</li><li>تفعيل تطبيقات التسويق والولاء</li><li>تجهيز حملات الإطلاق</li></ul><span class="btn pri">اطلب عرض سعر</span></article>
+  </div>
+  <p class="note-line">تقارن بين المنصات قبل أن تختار؟ اقرأ <u>أفضل موقع لإنشاء متجر الكتروني</u>.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="ann"><b>S5 · How we work</b>Centred intro, 4 numbered cards.</div>
+  <div class="head"><span class="eyebrow">طريقة العمل</span><h2>من فتح الحساب حتى أول طلب</h2><p class="lead">أربع مراحل بمواعيد مكتوبة، وتراجع كل مرحلة قبل أن ننتقل إلى التالية.</p></div>
+  <ol class="steps grid g4">
+    <li class="card"><span>1</span><h3>نفتح متجرك</h3><p class="muted">إنشاء حسابك على سلة باسمك واختيار الخطة المناسبة.</p></li>
+    <li class="card"><span>2</span><h3>نصمم الواجهة</h3><p class="muted">تخصيص الثيم والبنرات بهويتك لتعتمدها.</p></li>
+    <li class="card"><span>3</span><h3>نجهز المنتجات</h3><p class="muted">رفع المنتجات وربط الدفع والشحن واختبار الطلب.</p></li>
+    <li class="card"><span>4</span><h3>نطلق وندرّب</h3><p class="muted">إطلاق المتجر وتدريبك على لوحة سلة، ثم دعم لمدة [المدة].</p></li>
+  </ol>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="ann"><b>S6 · Our work</b>3 empty project cards (placeholders).</div>
+  <div class="head"><span class="eyebrow">أعمالنا</span><h2>متاجر سلة جهزناها لعملائنا</h2></div>
+  <div class="grid g3">
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 1]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر سلة</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 2]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر سلة</span></figcaption></figure>
+    <figure class="card"><div class="ph" style="aspect-ratio:4/3"><span>[صورة مشروع 3]</span></div><figcaption><b>[اسم العميل]</b> <span class="muted">[القطاع] · متجر سلة</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap why">
+  <div class="ann"><b>S7 · Why Katechs</b>Text + dark rating box.</div>
+  <div><span class="eyebrow">لماذا كاتكس</span><h2>متجرك باسمك، ونحن نجهزه</h2>
+    <p class="lead">الاشتراك في سلة يكون باسمك وتحت ملكيتك منذ اليوم الأول، فلا ترتبط بنا لتدير متجرك. دورنا أن نختصر عليك أسابيع من التجربة والخطأ.</p>
+    <p class="lead">ونعمل منذ 2011 مع عملاء في السعودية والخليج ومصر. فإن احتاج متجرك لاحقاً إلى خصائص أكبر من المنصة، ننقله معك إلى متجر مخصص.</p></div>
+  <div class="rating"><span>تقييمات جوجل</span><strong style="font-size:36px">[المتوسط] ★</strong><span>من [العدد] تقييماً لعملائنا</span><span class="btn sec2" style="border-color:#fff;color:#fff;margin-top:12px">اقرأ التقييمات على جوجل</span></div>
+</div></section>
+
+<section class="sec"><div class="wrap" style="max-width:924px">
+  <div class="ann"><b>S8 · FAQ</b>One column of cards, the update date under them.</div>
+  <div class="head"><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة قبل أن تطلب متجرك</h2></div>
+  <details class="faq" open><summary>كم سعر تصميم متجر سلة لدى كاتكس؟</summary><p>يبدأ من 4,999 ج.م في مصر و1,499 ر.س في السعودية والخليج لباقة إطلاق المتجر. أما المتجر المتقدم فنحدد سعره بعد معرفة متطلباتك.</p></details>
+  <details class="faq"><summary>هل اشتراك سلة ضمن السعر؟</summary><p>لا. اشتراك سلة يُدفع للمنصة مباشرة حسب الخطة التي تختارها، وسعر الباقة مقابل التصميم والتجهيز.</p></details>
+  <details class="faq"><summary>هل المتجر ملكي؟</summary><p>نعم. الحساب على سلة باسمك، والمنتجات وبيانات العملاء ملكك.</p></details>
+  <details class="faq"><summary>كم يستغرق تجهيز المتجر؟</summary><p>باقة إطلاق المتجر خلال [المدة] من استلام المنتجات والصور.</p></details>
+  <details class="faq"><summary>هل تناسب سلة نشاطي في مصر؟</summary><p>سلة منصة سعودية تخدم التجار في السعودية والخليج بالأساس. إن كان نشاطك في مصر، نرشّح لك الحل الأنسب لبوابات الدفع والشحن المحلية، سواء متجراً مخصصاً أو متجر ووردبريس.</p></details>
+  <details class="faq"><summary>هل يمكن نقل المتجر من سلة لاحقاً؟</summary><p>نعم. إن احتجت خصائص أكبر من المنصة، ننقل منتجاتك وبيانات عملائك إلى متجر مخصص.</p></details>
+  <p class="small center" style="margin-top:8px">آخر تحديث: [التاريخ]</p>
+</div></section>
+
+<section style="padding:0 0 96px"><div class="wrap"><div class="cta" style="position:relative">
+  <div class="ann"><b>S9 · CTA (#quote)</b>Dark slab, 2 buttons, no form (the source button points to "[نموذج طلب عرض السعر]").</div>
+  <h2>ابدأ متجرك على سلة الآن</h2>
+  <p style="margin:10px auto 26px;max-width:560px;color:#ccc">أخبرنا عن منتجاتك، ونرسل لك الباقة المناسبة وعرض السعر خلال [مدة الرد].</p>
+  <span class="btn pri" style="background:#fff;color:#000;border-color:#fff">اطلب عرض سعر</span> <span class="btn sec2" style="border-color:#fff;color:#fff">تحدث معنا على واتساب</span>
+</div></div></section>
+
+<footer><div class="wrap grid g4"><div><b style="color:#fff">KATECHS</b></div><div></div><div></div><div></div></div></footer>
+<span class="wa">WA</span>
+<button class="ann-toggle" onclick="document.body.classList.toggle('no-ann')">Notes on / off</button>
+</body>
+</html>

@@ -32,6 +32,8 @@ const KINDS = {
   // Online store page: S6 steps (3 screens to approve / store linked to payment / the first order arrives)
   trio: <>{[0, 1, 2].map((k) => <span key={k} className="cw-trio"><i className="s" /><i className="b" /><i /></span>)}</>,
   linked: <><span className="cw-linked"><i className="d" /><i className="pay" /></span><Row /><i className="s" /></>,
+  // Salla page: S5 step 1 (an account in your name, one plan picked)
+  account: <><i className="d s" /><i className="field" /><span className="cw-plans3"><i /><i className="on" /><i /></span></>,
   first: <><i className="note1" /><i className="d s" /><i /><i className="xs" /></>,
 };
 

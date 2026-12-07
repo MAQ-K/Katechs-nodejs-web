@@ -193,7 +193,6 @@ export const HUB_CSS = `
 .hub-sheet .eds-small { margin-top: 12px; }
 
 /* S6 FAQ */
-.hub-faq .eds-faq { max-width: none; margin: 0; }
 .hub-faq .eds-faq-a { color: var(--eds-body); line-height: 1.85; }
 .hub-acc { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s var(--eds-ease); }
 .hub-acc.open { grid-template-rows: 1fr; }
