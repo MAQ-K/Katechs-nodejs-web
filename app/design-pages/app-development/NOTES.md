@@ -29,3 +29,9 @@ Page idea: "see it before it is built".
 - Stack + store account questions in `content/App-Services/SEO-NOTES.md`; app screenshots for أعمالنا.
 - The phone screens are drawn stand-ins until we have real app screenshots.
 - Google rating numbers + link. Form endpoint.
+
+## Owner notes — 2026-12-08 (phone/tablet)
+- Custom vs ready-made: the drawn phone sits beside the name, facts in two columns.
+- Phone ring slides on after a swipe (`components/AppDev/AppOrbit.js`, shared with homepage and the live app page).
+- "طريقة العمل" on phones: number beside the step (`../custom-website/styles.js`, all timeline pages).
+- Sub-nav below 992px = shared bottom bar (`../section-bar.js`).

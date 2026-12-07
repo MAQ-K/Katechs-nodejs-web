@@ -198,3 +198,12 @@ Keep in mind for later:
   technical SEO (speed gauge, needle swings to fast), reports (bars + a rising mustard line). No words, no
   numbers. Spacing tightened: the section is exactly one screen below the sticky bars (782px at 1440×900,
   962px at 1920×1080). Phones checked at 390.
+
+## Responsive pass — 2026-12-08 (planner T-058)
+Checked at 360/390/768/1024 (no sideways overflow) and 1440.
+- Below 992px the top tabs are replaced by the shared bottom bar `../section-bar.js` (owner's idea): previous ·
+  current section (tap = full list) · next.
+- `overrides.js`: menu button without box, 44px taps, bigger small text, store drawings moved under the card text,
+  domain search clear of the WhatsApp button with the full placeholder.
+- `components/AppDev/AppOrbit.js`: the phone ring now slides on after a swipe (also on the live app page).
+- Left as is: footer links 27px / social icons 30px (live-site Layouts), slide dots 26px wide, small labels at 1024.

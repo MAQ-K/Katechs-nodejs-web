@@ -173,6 +173,16 @@ export const CW_CSS = `
   .cw-form { grid-template-columns: 1fr; }
 }
 @media (max-width: 575px) { .cw-tl { grid-template-columns: 1fr; } }
+/* phones (owner 2026-12-07): number beside the step, joined by a line */
+@media (max-width: 575px) {
+  .cw-tl { gap: 26px; margin-top: 36px; }
+  .cw-tl li { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 14px; justify-items: start; align-content: start; }
+  .cw-tl li > .cw-dot { grid-column: 1; grid-row: 1 / span 3; align-self: start; width: 44px; height: 44px; margin: 0; font-size: 18px; }
+  .cw-tl li > :not(.cw-dot) { grid-column: 2; }
+  .cw-tl li .cw-step-draw { margin-bottom: 10px; }
+  .cw-tl li:not(:last-child)::after { content: ""; position: absolute; right: 21px; top: 50px; bottom: -20px; width: 2px; background: rgba(15,23,42,.14); }
+  .pat-navy .cw-tl li:not(:last-child)::after { background: rgba(255,255,255,.2); }
+}
 /* responsive pass 2026-12-07 (T-067), shared by every kit page: */
 @media (min-width: 576px) and (max-width: 991px) {
   /* tablet: plans two per row instead of one half-empty card per row; an odd last one sits centred */

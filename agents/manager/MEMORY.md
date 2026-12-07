@@ -1,12 +1,15 @@
 # Manager memory
 
 ## Where we left off
-_Updated 2026-12-07_
+_Updated 2026-12-08_
+- **2026-12-08: homepage responsive + owner's responsive notes done, in review (T-058, T-065…T-067).** Below 992px
+  every design page's section tabs = bottom previous/next bar (`app/design-pages/section-bar.js`, owner's idea).
+  Waiting: phone check; pick an idea for text-heavy tiles (T-069); Emails/Hosting headings in the note were empty.
 - **2026-12-07 responsive pass 1 (T-065…T-068, review):** SEO, email, the other 8 service pages, 4 sub pages. Tool:
   `app/scripts/responsive-check.mjs` (run with `node --experimental-websocket`, Node 20). Per-page fixes live in
   `<page>/responsive.js` (seo, emails-new) or the shared kit styles. **Open for the owner:** shared navbar is cramped
   at 768–1199 (2-line menu), footer links 27px tall, WhatsApp/back-to-top buttons cover text on phones (all
-  Layouts = live site); long plan stacks on phone (carousel?); privacy contents box on phone. Homepage (T-058) not done.
+  Layouts = live site); long plan stacks on phone (carousel?); privacy contents box on phone.
 - **Owner note (2026-12-07): each service page needs a breadcrumb image** (T-063, list in `docs/visuals/NEEDED.md`).
 - **2026-12-07: about-us, contact, privacy-policy, jobs built (R1, in review, T-062)** at `/lab/pages/<key>/`, shared
   shell `app/design-pages/company/`. Waiting on the owner: review, privacy-policy approval, open points in NOTES.md.
@@ -23,7 +26,7 @@ _Updated 2026-12-07_
   the previous one kept as "old FAQ" (`.eds-faq.old`). Card shadows are thinner (`--eds-raise*`; old values kept as
   `--eds-raise-old*`).
 - **2026-12-07 homepage R16 (in review):** marketing/SEO section: R16 navy drawn-results idea rejected ("really bad"); R17 = #030916 +
-  "3 steps as big numbers", thin shadows, bottom sections (logos, testimonials, FAQ) finished. Responsive tablet pass (T-058) still open.
+  "3 steps as big numbers", thin shadows, bottom sections (logos, testimonials, FAQ) finished.
 - **One currency rule applies to every service page** (owner reminded 2026-12-07): the ج.م/ر.س switch was removed
   from emails-new (hidden in overrides) and the hub (data + the "Gulf prices" FAQ question).
 - **REMIND THE OWNER AT THE START OF THE NEXT SESSION (owner asked, 2026-12-05):** use the **wireframe

@@ -283,6 +283,28 @@ export const HPO_CSS = `
   .hpo .hp-plans-tabs button { padding: 10px 14px !important; font-size: 14px !important; white-space: nowrap; }
 }
 
+/* ---------- responsive pass 2026-12-07 (T-058) ---------- */
+@media (max-width: 1199px) {
+  /* menu button without its light box */
+  .hpo .hp-topnav-toggle { background: transparent !important; border: 0 !important; min-width: 44px; min-height: 44px; }
+}
+@media (max-width: 991px) {
+  .hpo .default-btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .hpo .hp-plan-more { min-width: 44px; }
+  .hpo .hp-plan-badge, .hpo .trusted-customer-role, .hpo .hp-store-box-tag { font-size: 13px !important; }
+  .hpo #web-services span, .hpo #stores .hp-store-box p, .hpo #why-us p, .hpo #why-us .hp-why-num { font-size: 14px !important; }
+  /* store cards: the drawings lay on top of the text; they now sit under it */
+  .hpo #stores .hp-store-slot.is-bg, .hpo #stores .hp-store-slot.is-pair { position: static; display: flex; width: 100%; height: 120px; margin-top: 14px; }
+  .hpo #stores .hp-store-box p { max-width: none; }
+}
+@media (max-width: 767px) {
+  /* first screen: the domain search button sat under the WhatsApp button */
+  .hpo .hp-domain-inner { padding-inline-start: 62px !important; }
+  /* keep the whole placeholder visible in the narrower field */
+  .hpo .hp-domain-input { padding-inline: 12px !important; }
+  .hpo .hp-domain-input::placeholder { font-size: 13px; }
+}
+
 /* ---------- thin shadows everywhere on the light sections (design system update, owner 2026-12-07) ---------- */
 .hpo .hp-custom, .hpo .hp-plan-more, .hpo .hp-why-skip, .hpo .hp-why-step-highlight, .hpo .hp-mail-tabs button {
   box-shadow: ${RAISE} !important;

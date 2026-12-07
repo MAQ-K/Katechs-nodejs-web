@@ -100,5 +100,22 @@ export default function AppDevelopmentDesign() {
 const AD_CSS = `
 .ad .ad-platforms { scroll-margin-top: var(--wsv-nav-h); }
 .ad .ad-platforms #app-dev { background: var(--eds-ground); }
+@media (max-width: 991px) {
+  .ad .os-path-list { margin-top: 28px; }
+  .ad .os-path-list > li, .ad .os-path-list > li.ours { grid-template-columns: 88px minmax(0, 1fr); gap: 18px 16px; align-items: center; padding: 20px 16px; }
+  .ad .os-path-list .os-path-draw { width: 88px; }
+  .ad .os-path-list .os-facts { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; gap: 14px 16px; padding-top: 16px; border-top: 1px solid rgba(15,23,42,.08); }
+  .ad .os-path-list .eds-h3 { font-size: 19px; }
+  .ad .kit-real { width: 88px; padding: 4px; border-radius: 18px; }
+  .ad .kit-real .scr { border-width: 2px; border-radius: 15px; }
+  .ad .kit-real .isl { top: 9px; width: 24px; height: 7px; margin-left: -12px; }
+  .ad .kit-real::before { top: 34px; height: 16px; box-shadow: 0 22px 0 #7d828a; }
+  .ad .kit-real::after { top: 46px; height: 26px; }
+  .ad .kit-real .tpl { gap: 5px; padding: 20px 6px 7px; }
+  .ad .kit-real .tpl i { height: 5px; }
+  .ad .kit-real .tpl i.b { height: 40px; }
+  .ad .kit-real .tpl span i { height: 26px; }
+  .ad .kit-real .tpl i.c { height: 13px; }
+}
 .ad .ad-platforms .hp-app, .ad .ad-platforms .hp-app :is(h2, h3, p, span, a) { font-family: "Almarai", system-ui, sans-serif; }
 `;

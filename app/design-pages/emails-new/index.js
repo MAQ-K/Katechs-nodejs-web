@@ -7,6 +7,7 @@ import { EPO_CSS } from "./overrides";
 import { AIR_CSS } from "./air";
 import { RESP_CSS } from "./responsive";
 import useMarks from "../marks";
+import SectionBar from "../section-bar";
 import { TOP_CSS, useHeroGlide } from "./top";
 
 // DESIGN COPY of /services/emails-new/ (app/design-pages/emails-new). Owner, 2026-11-30: next page after the
@@ -31,6 +32,7 @@ export default function EmailsNewDesign() {
     <div className={air ? "epo epo-air" : "epo"}>
       <style dangerouslySetInnerHTML={{ __html: EPO_CSS + AIR_CSS + TOP_CSS + RESP_CSS }} />
       <ContentPage page={page} theme={theme} />
+      <SectionBar />
     </div>
   );
 }

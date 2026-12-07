@@ -3,6 +3,7 @@
 // ContentPage), then SEO, web services…  The sub-nav itself is ContentPage's, reused as-is.
 import React, { useEffect, useState } from "react";
 import { arrive, SubNav } from "../components/ContentNew/ContentPage";
+import SectionBar, { BURGER_CSS } from "./section-bar";
 
 // Hero links to "#id" glide there (eased scroll + arrive animation), only if that section exists.
 export function useHeroGlide(heroSelector) {
@@ -52,12 +53,17 @@ export function ServiceSubNav({ sections, eyebrow }) {
       .filter(Boolean);
     setItems(list.length ? list : null);
   }, [sections, eyebrow]);
-  return <div className="svc-subnav">{items && <SubNav items={items} />}</div>;
+  return (
+    <>
+      <div className="svc-subnav">{items && <SubNav items={items} />}</div>
+      <SectionBar />
+    </>
+  );
 }
 
 // Looks like the email page's sub-nav with the design system on top: grey-tinted bar, no line,
 // cyan active pill with navy text. Navbar + sub-nav heights feed the anchor landing line (--wsv-nav-h).
-export const SERVICE_TOP_CSS = `
+export const SERVICE_TOP_CSS = BURGER_CSS + `
 html { --wsv-nav-h: 138px; }
 @media (min-width: 992px) { html { --wsv-nav-h: 172px; } }
 .svc-subnav { position: sticky; top: var(--cn-nav, 76px); z-index: 20; min-height: 59px;

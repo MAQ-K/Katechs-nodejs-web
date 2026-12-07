@@ -113,21 +113,22 @@ const AppOrbit = ({ screenImage, radius = RADIUS } = {}) => {
   const endDrag = (e) => {
     if (gesture.current.id !== e.pointerId) return;
 
-    const { velocity } = gesture.current;
+    // a finger that rested before lifting is not a flick
+    const velocity = e.timeStamp - gesture.current.time > 100 ? 0 : gesture.current.velocity;
     gesture.current.id = null;
     setDragging(false);
     e.currentTarget.releasePointerCapture?.(e.pointerId);
 
     // A flick keeps spinning and decays to a stop; a slow release just stops.
     if (!reduced && Math.abs(velocity) > 20) {
-      // Inertia projects its own endpoint from velocity and power, so the
-      // second argument is just the current value — there is no fixed target
-      // to land on, and the ring is free to keep turning past any angle.
-      animate(dragRotate, dragRotate.get(), {
-        type: "inertia",
-        velocity,
-        power: 0.6,
-        timeConstant: 420,
+      // A small glide (owner, 2026-12-07): further for a faster flick, never
+      // more than two phones' worth. The "inertia" type used before never
+      // moved: its target was the current value.
+      const glide = Math.max(-120, Math.min(120, velocity * 0.16));
+      animate(dragRotate, dragRotate.get() + glide, {
+        type: "tween",
+        ease: [0.22, 1, 0.36, 1],
+        duration: 0.9,
       });
     }
   };

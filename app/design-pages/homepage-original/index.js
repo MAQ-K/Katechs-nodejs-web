@@ -15,6 +15,7 @@ import { webServices } from "../../data/home-new/data";
 import { HPO_CSS } from "./overrides";
 import useMarks from "./marks";
 import usePhones3d from "./phones3d";
+import SectionBar from "../section-bar";
 import AppServices from "../../components/HpNew/AppServices";
 import EmailServices from "../../components/HpNew/EmailServices";
 import Stores from "../../components/HpNew/Stores";
@@ -380,6 +381,7 @@ export default function HomepageOriginal() {
       </main>
 
       <Footer />
+      <SectionBar />
       </div>
 
       <style jsx global>{`

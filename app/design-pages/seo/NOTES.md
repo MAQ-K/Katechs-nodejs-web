@@ -78,3 +78,7 @@ Checked by `app/scripts/responsive-check.mjs` (360/390/768/1024: sideways overfl
 - Fixed (`./responsive.js`): cases heading/lead gap on phone+tablet (84px → 44px); services two per row on tablet (576–991).
 - Shared: sub-nav pills 41 → 44px tall on touch (`../service-top.js`, every service page).
 - Left as is: 12–13px tags/labels (badges, metric labels); 8 service tiles stack long on phone.
+
+## Owner notes — 2026-12-08
+- Phone/tablet: the results card in the first section is compact (`./responsive.js`).
+- Below 992px the sub-nav is the shared bottom bar (`../section-bar.js`); menu button box removed.

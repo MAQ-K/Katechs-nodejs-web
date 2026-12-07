@@ -957,12 +957,12 @@
     },
     "T-058": {
       "title": "6b · Homepage: responsive (tablet + phone)",
-      "status": "doing",
+      "status": "review",
       "priority": "high",
       "plan": "qs41u8zpugmwngldiz",
       "agent": "atlas",
       "due": "",
-      "notes": "Owner, 2026-11-30: the homepage design (/lab/pages/homepage-original/) was done on desktop only; tablet and phone layouts still need a pass. Check every section at 768 and 390, incl. the R1–R12 changes (app-dev 2-col grid, 3D phones, why-us pin, curved app section, section tabs). 2026-11-30 pass 1: compact scrollable tab bar with the active pill centred, smaller app phones on mobile, WhatsApp lifted off the search button (NOTES R13). Next: tablet 768 review, plans side tab on phones, overall spacing. R14: phones get a one-pill section nav with a dropdown list (owner pick). R14 reverted (owner: bad). Section tabs on phones still open."
+      "notes": "Owner, 2026-11-30: the homepage design (/lab/pages/homepage-original/) was done on desktop only; tablet and phone layouts still need a pass. Check every section at 768 and 390, incl. the R1–R12 changes (app-dev 2-col grid, 3D phones, why-us pin, curved app section, section tabs). 2026-11-30 pass 1: compact scrollable tab bar with the active pill centred, smaller app phones on mobile, WhatsApp lifted off the search button (NOTES R13). Next: tablet 768 review, plans side tab on phones, overall spacing. R14: phones get a one-pill section nav with a dropdown list (owner pick). R14 reverted (owner: bad). Section tabs on phones still open. 2026-12-08: responsive pass done, section tabs below 992px are now the bottom previous/next bar (owner idea). Waiting: owner phone check."
     },
     "T-059": {
       "title": "Quill: which visuals the new email page needs",
@@ -1026,7 +1026,7 @@
       "due": "",
       "title": "R · Responsive: SEO page",
       "status": "review",
-      "notes": "Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+      "notes": "Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision. 2026-12-08: owner notes applied (bottom section bar, menu button; per-page items in NOTES.md)."
     },
     "T-066": {
       "priority": "high",
@@ -1035,7 +1035,7 @@
       "due": "",
       "title": "R · Responsive: new email page",
       "status": "review",
-      "notes": "Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+      "notes": "Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision. 2026-12-08: owner notes applied (bottom section bar, menu button; per-page items in NOTES.md)."
     },
     "T-067": {
       "priority": "high",
@@ -1044,7 +1044,7 @@
       "due": "",
       "title": "R · Responsive: other service pages (hosting, app, marketing, hub, salla, custom, store, wordpress)",
       "status": "review",
-      "notes": "Shared svc-kit + service-top first. Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+      "notes": "Shared svc-kit + service-top first. Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision. 2026-12-08: owner notes applied (bottom section bar, menu button; per-page items in NOTES.md)."
     },
     "T-068": {
       "priority": "high",
@@ -1054,6 +1054,15 @@
       "title": "R · Responsive: sub pages (about, contact, jobs, privacy)",
       "status": "review",
       "notes": "Shared company/ shell first. Method (owner, 2026-12-07): sizes 360/390/768/1024/1440; one-screen sections on desktop only. Per page: script sweep (overflow, text<14px, taps<44px, stretched images) + screenshots per section, issue table in NOTES.md, fix, before/after, owner checks on a real phone. Done = empty issue list + owner saw it on phone. 2026-12-07 pass 1 done: script sweep + screenshots, fixes in place, see page NOTES.md. Waiting: owner phone check; shared navbar/footer/floating buttons decision."
+    },
+    "T-069": {
+      "title": "R · Idea: make text-heavy tiles less boring on phones",
+      "status": "todo",
+      "priority": "low",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "atlas",
+      "due": "",
+      "notes": "Owner, 2026-12-08: not essential. Options to pick from: tap a title to open its text; swipeable cards for long plan/service stacks; show the first few + \"more\"."
     }
   },
   "notes": {
@@ -1108,8 +1117,8 @@
   "agents": {
     "atlas": {
       "file": "MANAGER.md",
-      "lastUsed": "Built the four company pages (about, contact, privacy, jobs)",
-      "lastUsedOn": "2026-12-07",
+      "lastUsed": "Homepage responsive pass + owner responsive notes",
+      "lastUsedOn": "2026-12-08",
       "md": "# Manager\n\nThe one you talk to every time you start work. Every Claude Code session in this repo starts as the Manager.\n\n## Files (source of truth, in the repo)\n- `agents/manager/MANAGER.md` — role and session routine\n- `agents/manager/MEMORY.md` — its own memory, loaded automatically\n- `agents/manager/log.md` — one entry per session\n\n## Owns\n- The plan, priorities and deadlines\n- This planner (`agents/manager/planner.json`): keeps tasks, notes and agents true\n- The team: briefs each agent, reviews the work, records what they did\n\n## Every session\n- **Start:** reads memory + planner, tells you where you left off in 5 lines or less\n- **End:** updates the planner, its memory and the log, and lists files for you to push\n\n## Never\n- Runs git\n- Marks work done before you've seen it\n- Builds a guess from an unclear sketch without asking\n",
       "name": "Manager",
       "order": 1,

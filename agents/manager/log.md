@@ -2,6 +2,14 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-12-08 (homepage responsive + owner notes)
+- Homepage responsive pass; bottom section bar on small screens; menu button box removed; SEO results card compact;
+  app page first comparison and timeline layouts; phone ring slides after a swipe (shared, live app page too).
+- Files: app/design-pages/{section-bar.js (new), service-top.js}, homepage-original/{index.js, overrides.js, NOTES.md},
+  emails-new/index.js, seo/{responsive.js, NOTES.md}, app-development/{index.js, NOTES.md}, custom-website/styles.js,
+  app/components/AppDev/AppOrbit.js, agents/manager/{planner.json, MEMORY.md, log.md}.
+- Open: owner phone check; T-069; footer/navbar decision; marketing note cut off; T-064 reCAPTCHA.
+
 ## 2026-12-07 (responsive pass)
 - Owner: check responsive on all finished pages; method agreed (360/390/768/1024/1440, one-screen rule desktop only,
   script sweep + screenshots + fixes + owner phone check). Done: SEO, email, 8 other service pages, 4 sub pages.
