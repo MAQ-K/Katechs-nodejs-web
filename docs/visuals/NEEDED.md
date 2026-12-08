@@ -112,13 +112,31 @@ gets any video (e.g. a hero loop).
 
 ## New email page — `/lab/pages/emails-new/`
 
-Detailed by Quill in `docs/content-review/visuals/emails-new-needs.md` (section 1 approved; video EML-V01 in
-discussion, `docs/video/EML-V01/brief.md`). Add the other sections here when the page design is final.
+Full brief: `briefs/emails-new.md`.
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| E1 | لماذا بريد باسم شركتك؟ | Three email problems and their fixes: free address vs company address, mail staying when an employee leaves, offers reaching the inbox | Gmail promo photo (must not be reused) | Video | needed |
+| E2 | مميزات خدمة البريد | One panel where a company adds an account, stops one or changes its password | Line chart, user panel and icons | Real screenshot of the panel | needed (optional) |
+| E3 | بخطوات بسيطة | Adding the company email on a phone is easy | Video slot | Video (screen recording) | needed |
+| E4 | شركات تراسل عملاءها ببريد كاتكس | Real companies trust us with their email | Logo slots | Logos (files from the owner) | needed |
+| E5 | قصة عميل | A real person says what changed after the company email | Client card | Video or a written quote | needed |
+| E6 | Shared link (not on the page) | A business email service from Katechs, seen when the link is shared | None | Image (1200 × 630) | needed |
 
 ## Homepage — `/lab/pages/homepage-original/` (design done 2026-11-30)
 
-New visuals are coming for almost the whole page through the Designer Brief (Art Director). List them here
-section by section when that brief starts.
+Draft: the text will change. Full brief: `briefs/homepage.md`.
+
+| # | Section | The visual must express | Now (stand-in) | Kind | Status |
+|---|---------|-------------------------|----------------|------|--------|
+| HP1 | Hero | We build sites made for one company: a calm, confident opening | Blurred photo with a drawn chart | Image (or a quiet loop) | needed |
+| HP2 | خدمات الويب | A site shaped around one company, not a template | 3D-style illustration | Image | needed |
+| HP3 | تطبيقات الجوال | One app on iPhone and Android, with a dashboard behind it | Ring of phones with app screens | Device mockup of app screens | needed |
+| HP4 | البريد الإلكتروني | A company email is a different thing from a free one | Big black envelope | Image | needed |
+| HP5 | المتاجر | Three ways to get a store: built for you, run for you, a landing page | Line drawings | Three illustrations or store mockups | needed |
+| HP6 | التسويق والسيو | Results at the top of Google, delivered continuously | Photo + a drawn "100%" card | Image | needed |
+| HP7 | لماذا كاتكس | Our reasons, shown with a real client project | Laptop and phone with a client site | Device mockup of real projects | needed |
+| HP8 | ثقة العملاء | Long relationships with real clients | Quote cards with initials | Logos and real photos | needed |
 
 ## Hosting — `/lab/pages/hosting/` (R1 built 2026-12-07, in review)
 

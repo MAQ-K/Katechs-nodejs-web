@@ -51,7 +51,7 @@ export default function HostingDesign() {
         <RowsSection d={choose} pattern="pat pat-grid" visualFirst><Checklist n={choose.items.length} /></RowsSection>
         <Why data={why} />
         <Faq data={faq} />
-        <Quote data={quote} />
+        <Quote data={quote} service="hosting" />
       </main>
       <Footer />
     </>

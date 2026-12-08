@@ -57,7 +57,7 @@ export default function SallaStoreDesign() {
         <Work data={work} />
         <Why data={why} />
         <Faq data={faq} />
-        <Quote data={quote} />
+        <Quote data={quote} service="salla-store" />
       </main>
       <Footer />
     </>

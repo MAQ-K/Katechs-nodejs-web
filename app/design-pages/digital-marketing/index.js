@@ -50,7 +50,7 @@ export default function DigitalMarketingDesign() {
         <Slots d={work} />
         <Why data={why} />
         <Faq data={faq} />
-        <Quote data={quote} />
+        <Quote data={quote} service="digital-marketing" />
       </main>
       <Footer />
     </>

@@ -226,6 +226,17 @@
         ]
       },
       "updated": "2026-11-30T13:37:26.371Z"
+    },
+    "fr": {
+      "title": "Functional requirements",
+      "code": "FR",
+      "status": "paused",
+      "start": "2026-12-08",
+      "deadline": "",
+      "summary": "Owner 2026-12-08: parked, we talk about them later.\n1 Forms per service (built, waiting on owner)\n2 Pricing by visitor country (demo prices first)\n3 English version + language button",
+      "order": 2,
+      "created": "2026-12-08T00:37:20.913Z",
+      "updated": "2026-12-08T00:37:20.913Z"
     }
   },
   "tasks": {
@@ -1012,12 +1023,12 @@
     },
     "T-064": {
       "title": "Contact form cannot be sent: reCAPTCHA 'Invalid key type'",
-      "status": "todo",
+      "status": "review",
       "priority": "high",
       "plan": "qs41u8zpugmwngldiz",
       "agent": "Manager",
       "due": "",
-      "notes": "Seen 2026-12-07 on local /contact/ and the new design. Needs a v2 checkbox key from the owner; check the live site."
+      "notes": "Seen 2026-12-07 on local /contact/ and the new design. Needs a v2 checkbox key from the owner; check the live site. 2026-12-08: design pages switched to invisible reCAPTCHA v3 (the key behaves like a v3 key). Owner: set RECAPTCHA_SECRET_KEY; the live /contact/ still uses the old v2 widget until the new pages ship."
     },
     "T-065": {
       "priority": "high",
@@ -1063,6 +1074,42 @@
       "agent": "atlas",
       "due": "",
       "notes": "Owner, 2026-12-08: not essential. Options to pick from: tap a title to open its text; swipeable cards for long plan/service stacks; show the first few + \"more\"."
+    },
+    "T-070": {
+      "title": "Forms · Intake form per service (what we need before purchase)",
+      "status": "blocked",
+      "priority": "high",
+      "plan": "fr",
+      "agent": "Manager",
+      "due": "",
+      "notes": "Owner 2026-12-08: form per service, 'do what you need, I want it finished'. Built R1: design-pages/intake/ (IntakeForm, questions.js, NOTES.md) + pages/api/order.js, on all 9 service pages' #quote. Walked through to 'sent' at 1440/390. Owner: approve the Arabic questions; set SENDGRID_API_KEY, RECAPTCHA_SECRET_KEY, ORDER_TO on the server. Owner 2026-12-08: can't approve the questions yet; server env keys saved for later. REMIND the owner."
+    },
+    "T-071": {
+      "title": "Pricing by visitor country (Egypt ج.م / KSA ر.س / Syria SYP / others USD)",
+      "status": "todo",
+      "priority": "high",
+      "plan": "fr",
+      "agent": "Manager",
+      "due": "",
+      "notes": "Owner 2026-12-08: separate price list per country (owner assigns the amounts); each country sees only its own prices, no switcher; other countries see USD. Replaces the 'ج.م only' rule. Checked 2026-12-08: NOT behind Cloudflare (nameservers ns1/ns2.knoztech.com, LiteSpeed server) → country by a server-side GeoIP lookup (offline IP database in server.js/middleware). Order agreed: forms → pricing → English. Owner 2026-12-08: build with DEMO prices first; the real price list comes later."
+    },
+    "T-072": {
+      "title": "English version of all pages + language button",
+      "status": "todo",
+      "priority": "medium",
+      "plan": "fr",
+      "agent": "Manager",
+      "due": "",
+      "notes": "Owner 2026-12-08. Proposal: /en/ URLs with hreflang (indexable), LTR layout pass, Quill drafts English, owner approves. Do after Arabic pages are final (last in the agreed order)."
+    },
+    "T-073": {
+      "title": "Visuals plan screen /lab/visuals/ (from docs/visuals/NEEDED.md)",
+      "status": "review",
+      "priority": "medium",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "Built 2026-12-08 (earlier session; memory called it T-070 but the task was never written; re-filed 2026-12-08). Keep NEEDED.md true."
     }
   },
   "notes": {
@@ -1117,7 +1164,7 @@
   "agents": {
     "atlas": {
       "file": "MANAGER.md",
-      "lastUsed": "Homepage responsive pass + owner responsive notes",
+      "lastUsed": "Intake forms per service + form API protection",
       "lastUsedOn": "2026-12-08",
       "md": "# Manager\n\nThe one you talk to every time you start work. Every Claude Code session in this repo starts as the Manager.\n\n## Files (source of truth, in the repo)\n- `agents/manager/MANAGER.md` — role and session routine\n- `agents/manager/MEMORY.md` — its own memory, loaded automatically\n- `agents/manager/log.md` — one entry per session\n\n## Owns\n- The plan, priorities and deadlines\n- This planner (`agents/manager/planner.json`): keeps tasks, notes and agents true\n- The team: briefs each agent, reviews the work, records what they did\n\n## Every session\n- **Start:** reads memory + planner, tells you where you left off in 5 lines or less\n- **End:** updates the planner, its memory and the log, and lists files for you to push\n\n## Never\n- Runs git\n- Marks work done before you've seen it\n- Builds a guess from an unclear sketch without asking\n",
       "name": "Manager",

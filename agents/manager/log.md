@@ -2,12 +2,27 @@
 
 Newest first. One entry per session: what we did, files touched, what's open.
 
+## 2026-12-08 (functional requirements: forms built)
+- Owner gave 3 requirements (English, pricing by IP country, forms). Answers: Syria = SYP, others = USD, separate price
+  lists, one form per service; order forms → pricing → English. Tasks T-070, T-071, T-072.
+- Built the intake form per service on the 9 service pages + `/api/order/`; reCAPTCHA v3 invisible; escaping, validation,
+  honeypot and rate limit on the form APIs (T-037/T-038/T-064). All 9 forms walked through to "sent" at 1440 and 390.
+- Files: app/design-pages/intake/{IntakeForm.js, questions.js, recaptcha.js, styles.js, NOTES.md} (new),
+  app/pages/api/order.js (new), app/utils/formGuard.js (new), app/pages/api/{contact.js, web.js},
+  app/design-pages/custom-website/sections/Quote.js, seo/sections/Quote.js, emails-new/index.js, contact/Form.js,
+  {online-store, salla-store, wordpress, app-development, digital-marketing, hosting}/index.js,
+  agents/manager/{planner.json, MEMORY.md, log.md}.
+- Open: owner approves the questions + sets server env keys; T-071 prices from the owner.
+- Later: the owner parked all 3 under a new planner plan "Functional requirements" (FR, paused) to talk about later.
+  T-070 blocked (approval + env keys, remind each session); T-071 = demo prices first. Site is not behind Cloudflare.
+
 ## 2026-12-08 (homepage responsive + owner notes)
 - Homepage responsive pass; bottom section bar on small screens; menu button box removed; SEO results card compact;
   app page first comparison and timeline layouts; phone ring slides after a swipe (shared, live app page too).
 - Files: app/design-pages/{section-bar.js (new), service-top.js}, homepage-original/{index.js, overrides.js, NOTES.md},
   emails-new/index.js, seo/{responsive.js, NOTES.md}, app-development/{index.js, NOTES.md}, custom-website/styles.js,
   app/components/AppDev/AppOrbit.js, agents/manager/{planner.json, MEMORY.md, log.md}.
+- Visuals plan screen: app/pages/lab/visuals.js (new), app/pages/lab/index.js.
 - Open: owner phone check; T-069; footer/navbar decision; marketing note cut off; T-064 reCAPTCHA.
 
 ## 2026-12-07 (responsive pass)

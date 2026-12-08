@@ -58,7 +58,7 @@ export default function OnlineStoreDesign() {
         <Work data={work} />
         <Why data={why} />
         <Faq data={faq} />
-        <Quote data={quote} />
+        <Quote data={quote} service="online-store" />
       </main>
       <Footer />
     </>

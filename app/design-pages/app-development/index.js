@@ -89,7 +89,7 @@ export default function AppDevelopmentDesign() {
         <Slots d={work} />
         <Why data={why} />
         <Faq data={faq} />
-        <Quote data={quote} />
+        <Quote data={quote} service="app-development" />
       </main>
       <Footer />
     </>

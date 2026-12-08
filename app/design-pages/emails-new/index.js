@@ -1,4 +1,7 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
+import { EDS_CSS } from "../system";
+import IntakeForm from "../intake/IntakeForm";
 import { useRouter } from "next/router";
 import ContentPage from "../../components/ContentNew/ContentPage";
 import page from "../../data/content-new/emails";
@@ -24,6 +27,34 @@ const KEY_WORDS = [
   "بريد شركتك اليوم", // ابدأ بريد شركتك اليوم
 ];
 
+// The team's form in #quote (data-cn-unwired) is replaced by the email intake form (design-pages/intake/,
+// owner 2026-12-08). Its own fields are kept in the intake questions. Hidden, not deleted, so the HTML stays the team's.
+function EmailIntake() {
+  const [host, setHost] = useState(null);
+  useEffect(() => {
+    const old = document.querySelector(".epo #quote form.cn-qform");
+    if (!old) return;
+    const el = document.createElement("div");
+    el.className = "eds cn-card epo-intake";
+    old.after(el);
+    old.style.display = "none";
+    setHost(el);
+    return () => { el.remove(); old.style.display = ""; };
+  }, []);
+  // The page resets form elements inside .cn-root (ContentPage RESET, emitted after our <style>), so the design
+  // system CSS is emitted again here, after it, where equal specificity wins. It only styles .eds-* classes.
+  const css = EDS_CSS + ".epo-intake{padding:32px;min-width:0}@media(max-width:767px){.epo-intake{padding:24px 18px}}";
+  return host
+    ? createPortal(
+        <>
+          <style dangerouslySetInnerHTML={{ __html: css }} />
+          <IntakeForm service="emails" submit="اطلب الخدمة" note="نتواصل معك خلال 24 إلى 48 ساعة من استلام طلبك." />
+        </>,
+        host
+      )
+    : null;
+}
+
 export default function EmailsNewDesign() {
   useMarks(".epo .cn-root h2", KEY_WORDS);
   useHeroGlide(".epo");
@@ -33,6 +64,7 @@ export default function EmailsNewDesign() {
       <style dangerouslySetInnerHTML={{ __html: EPO_CSS + AIR_CSS + TOP_CSS + RESP_CSS }} />
       <ContentPage page={page} theme={theme} />
       <SectionBar />
+      <EmailIntake />
     </div>
   );
 }

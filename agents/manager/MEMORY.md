@@ -2,6 +2,18 @@
 
 ## Where we left off
 _Updated 2026-12-08_
+- **Functional requirements (planner plan "FR", paused 2026-12-08: owner "we will talk about them later").**
+  Agreed order: forms → pricing by country → English.
+  1. **Forms (T-070, blocked on owner):** intake form per service built on all 9 service pages
+     (`app/design-pages/intake/`, API `app/pages/api/order.js`, NOTES.md there). reCAPTCHA v3 invisible (T-064).
+     **REMIND THE OWNER at the start of each session until done:** (a) approve the Arabic questions (can't yet);
+     (b) set server env `SENDGRID_API_KEY` / `RECAPTCHA_SECRET_KEY` / `ORDER_TO`; (c) check the reCAPTCHA key is v3.
+  2. **Pricing by country (T-071, todo):** Egypt ج.م, KSA ر.س, Syria SYP, everyone else USD; separate price lists; a
+     visitor sees only their country's prices (no switcher). **Build with demo prices; the owner sends the real list
+     later.** Not behind Cloudflare (checked 2026-12-08: knoztech nameservers, LiteSpeed) → server-side GeoIP.
+  3. **English (T-072, todo):** all pages + language button; proposal `/en/` URLs + hreflang, after Arabic is final.
+- **Visuals plan screen:** `/lab/visuals/` (T-073, review), built from `docs/visuals/NEEDED.md`; keep that file true.
+  Owner rejected the stats / "who acts" version: they want plainly each page and what it needs.
 - **2026-12-08: homepage responsive + owner's responsive notes done, in review (T-058, T-065…T-067).** Below 992px
   every design page's section tabs = bottom previous/next bar (`app/design-pages/section-bar.js`, owner's idea).
   Waiting: phone check; pick an idea for text-heavy tiles (T-069); Emails/Hosting headings in the note were empty.
@@ -126,7 +138,7 @@ _Updated 2026-12-08_
      2026-12-06): "in the page … / in the section … / a visual that expresses …" + the stand-in now.
 - **Section patterns (owner 2026-12-06):** shared `app/design-pages/patterns.js` (flat navy lines, no glow or
   gradient; some sections yes, some no; one navy section allowed). Reuse on other pages.
-- One currency on service pages: ج.م only (owner 2026-12-06).
+- Currency: ج.م only on service pages for now (owner 2026-12-06); to be replaced by pricing by country (T-071, 2026-12-08).
 - **Think with the user, don't jump to execution** (2026-11-19, user correction). When they share a plan
   or a problem, help figure out the solution: ask, lay out options and trade-offs, point out gaps. Don't
   answer with a schedule or start building unless they ask for that.

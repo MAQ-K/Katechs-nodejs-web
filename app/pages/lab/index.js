@@ -16,6 +16,12 @@ const DOORS = [
       "Plans, tasks, sticky notes, week, timeline, the design system, content folders, agents and the archive. Saves to agents/manager/planner.json.",
   },
   {
+    href: "/lab/visuals/",
+    icon: "bx-image",
+    title: "Visuals plan",
+    body: "Each page and the pictures and videos it still needs. Reads docs/visuals/NEEDED.md.",
+  },
+  {
     href: "/lab/motion/",
     icon: "bx-run",
     title: "Motion lab",
