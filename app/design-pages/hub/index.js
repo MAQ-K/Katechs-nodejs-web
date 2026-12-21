@@ -1,4 +1,5 @@
 import React from "react";
+import { useSimple, SIMPLE_KIT_CSS } from "../simple";
 import Head from "next/head";
 import { useRouter } from "next/router";
 import Navbar from "../../components/Layouts/Navbar";
@@ -34,6 +35,7 @@ const REVEAL =
 const [Custom, Wp, Store, Salla] = [SvcCustom, SvcWordpress, SvcStore, SvcSalla];
 
 export default function HubDesign() {
+  const simple = useSimple(); // simpler design (../simple.js); ?s=0 = without
   useReveal("main.hub", REVEAL);
   useHeroGlide("main.hub"); // every in-page link (hero, index 01–04, "احجز استشارة مجانية") glides
   const read = useReadProgress();
@@ -49,10 +51,10 @@ export default function HubDesign() {
           <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: j }} />
         ))}
       </Head>
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + (simple ? SIMPLE_KIT_CSS : "") }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className={"eds hub" + pat} dir="rtl">
+      <main className={"eds hub" + pat + (simple ? " svc-simple" : "")} dir="rtl">
         <Hero />
         <ServiceSubNav sections="main.hub > section" eyebrow=".eds-eyebrow" />
         <Work />
@@ -64,7 +66,7 @@ export default function HubDesign() {
         <Why />
         <Audit />
         <Faq />
-        <Cta />
+        {!simple && <Cta />}
       </main>
       <Footer />
     </>

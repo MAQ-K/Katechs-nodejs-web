@@ -3,7 +3,7 @@ import Rich from "../rich";
 import { faq, hero } from "../data";
 
 // S10: the design system main FAQ (2026-12-07): heading centred above, one column of rows. The button reuses the hero's text.
-export default function Faq() {
+export default function Faq({ only } = {}) {
   const [open, setOpen] = useState(0);
   return (
     <section className="seo-faq seo-sec band">
@@ -15,7 +15,7 @@ export default function Faq() {
           <div><a className="eds-btn" href={hero.primary.href}>{hero.primary.label}</a></div>
         </div>
         <div className="eds-faq">
-          {faq.items.map((f, i) => (
+          {(only ? only.map((k) => faq.items[k]) : faq.items).map((f, i) => (
             <div key={f.q} className="eds-tile eds-faq-row">
               <button
                 type="button"

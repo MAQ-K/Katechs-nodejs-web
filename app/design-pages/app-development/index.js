@@ -11,6 +11,10 @@ import { KIT_CSS } from "../svc-kit/styles";
 import { HPO_CSS } from "../homepage-original/overrides";
 import usePhones3d from "../homepage-original/phones3d";
 import head from "./head";
+import { useRouter } from "next/router";
+import { SIMPLE_CSS, SIMPLE_FIX_CSS, usePauseOffscreen } from "./simple";
+
+
 import { hero, custom, platforms, services, process, cost, packages, work, why, faq, quote } from "./data";
 import Hero from "../custom-website/sections/Hero";
 import Why from "../custom-website/sections/Why";
@@ -31,7 +35,10 @@ const REVEAL =
   ".kit-slot-list > li, .hub-rating, .eds-faq-row, .cw-quote-tile";
 
 const DRAWS = { one: <Apps />, two: <Apps two />, corp: <Apps two dash /> };
-const STEP_DRAWS = [<Step kind="brief" />, <Step kind="wire" />, <Step kind="code" />, <Step kind="live" />];
+// simpler page: package buttons → WhatsApp (no form; payment comes later); the 5 FAQs that stop a purchase
+const SIMPLE_PACKAGES = { ...packages, plans: packages.plans.map((p) => ({ ...p, cta: { ...p.cta, href: quote.secondary.href } })) };
+const SIMPLE_FAQ = { ...faq, items: faq.items.filter((_, i) => [2, 4, 5, 6, 7].includes(i)) };
+const STEP_DRAWS =[<Step kind="brief" />, <Step kind="wire" />, <Step kind="code" />, <Step kind="live" />];
 const PLATFORM_ICONS = ["bxl-android bx", "bxl-apple bx", "bx bx-devices"];
 
 // the six orbit slots (keys are AppOrbit's labels) with this page's drawn screens
@@ -40,8 +47,8 @@ const SCREENS = Object.fromEntries(Object.entries({
   "توصيل وتتبّع": "tracking", "لوحة تحكم": "courses", "تواصل ودعم": "chat",
 }).map(([label, file]) => [label, "/images/design/app-screens/" + file + ".svg"]));
 
-function Platforms({ d }) {
-  const content = { eyebrow: d.eyebrow, heading: d.title, body: d.lead, points: [], cta: { label: hero.primary.label, href: "#quote" }, secondary: hero.secondary };
+function Platforms({ d, cta }) {
+  const content = { eyebrow: d.eyebrow, heading: d.title, body: d.lead, points: [], cta: cta || { label: hero.primary.label, href: "#quote" }, secondary: hero.secondary };
   const features = d.items.map((it, i) => ({ icon: PLATFORM_ICONS[i], title: it.title, meta: it.text }));
   return (
     <section className="ad-platforms hpo" data-subnav={d.eyebrow}>
@@ -71,15 +78,30 @@ export default function AppDevelopmentDesign() {
   useHeroGlide("main.cw");
   usePhones3d();
   const read = useReadProgress();
+  const simple = useRouter().query.s !== "0"; // email-page design + less content (simple.js); ?s=0 = the original
+  usePauseOffscreen(simple);
   return (
     <>
       <PageHead head={head} />
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + OS_CSS + KIT_CSS + HPO_CSS + AD_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + OS_CSS + KIT_CSS + HPO_CSS + AD_CSS + (simple ? SIMPLE_CSS + SIMPLE_FIX_CSS : "") }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds hub cw kit ad pat-bold" dir="rtl">
+      <main className={"eds hub cw kit ad pat-bold" + (simple ? " ad-s" : "")} dir="rtl">
         <Hero data={hero} />
         <ServiceSubNav sections="main.cw > section" eyebrow=".eds-eyebrow" />
+        {simple ? (
+          // simpler page (owner 2026-12-21): first section + platforms kept (owner), then steps, then packages (buttons → WhatsApp until payment),
+          // steps, why, 5 FAQs. Platforms kept (owner 2026-12-21). Cut: services (= steps), cost (packages lead
+          // says it), our work (placeholders), the form.
+          <>
+            <Paths d={custom} drawFor={(o) => <RealPhone screen={o.draw === "template" ? null : "/images/design/app-screens/store.svg"} />} />
+            <Platforms d={platforms} cta={{ label: packages.eyebrow, href: "#packages" }} />
+            <Steps d={process} draws={STEP_DRAWS} pattern="" />
+            <Plans3 d={SIMPLE_PACKAGES} draws={DRAWS} pattern="" />
+            <Why data={why} />
+            <Faq data={SIMPLE_FAQ} />
+          </>
+        ) : (<>
         <Paths d={custom} drawFor={(o) => <RealPhone screen={o.draw === "template" ? null : "/images/design/app-screens/store.svg"} />} />
         <Platforms d={platforms} />
         <RowsSection d={services} pattern="pat pat-cross" two visualFirst><Morph /></RowsSection>
@@ -90,6 +112,7 @@ export default function AppDevelopmentDesign() {
         <Why data={why} />
         <Faq data={faq} />
         <Quote data={quote} service="app-development" />
+        </>)}
       </main>
       <Footer />
     </>

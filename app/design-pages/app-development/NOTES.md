@@ -35,3 +35,45 @@ Page idea: "see it before it is built".
 - Phone ring slides on after a swipe (`components/AppDev/AppOrbit.js`, shared with homepage and the live app page).
 - "طريقة العمل" on phones: number beside the step (`../custom-website/styles.js`, all timeline pages).
 - Sub-nav below 992px = shared bottom bar (`../section-bar.js`).
+
+## Simpler design S1 — 2026-12-21 (boss: "site too full"; owner: same as the email page)
+- `simple.js` (default on, `?s=0` = without): greys #F5F4F2 / #ECEBE8 alternating, no white sections; flat cards
+  (no shadow/border, 12px; buttons 10px); breadcrumb band = photo under a full navy shade, trail + title + sub on
+  the right flush with the logo, no pill/buttons/ticks, line kept; floating pill sub-nav; 96px section tops; tabs
+  land at 109px (checked: every tab, heading under the pill, active tab right); our-work images = navy boxes.
+- No content cut yet: waiting for the owner's section analysis. Patterns (dots/grid lines) left as they are.
+- S2 (owner agreed the cuts, chose "Pick your app" as the creative first section): `pick.js`. Order now: band →
+  pick → packages → steps → why → FAQ (5: cost by OS, timeline, design first, publishing, after launch). Cut
+  (not rendered with the simple layer, back with `?s=0`): custom vs ready, platforms, services, cost, our work,
+  the form. Package buttons → WhatsApp until the payment system. Pick logic only from the package lists: one
+  platform → الانطلاق, both → النمو, dashboard or link to systems/payments → الشركات; "شاهد الباقة" glides to
+  packages and rings that card. **New UI text in pick.js needs owner approval.**
+- S3 (owner: "dont like the 1st section, add my floating phones section"): first section = the floating phones
+  (Platforms / AppServices), its button now "الباقات" → #packages. pick.js kept on disk, not used.
+- S4 (owner: phones-with-platforms first was wrong, "create a creative 1st section"): `idea.js` = "from idea to
+  store": type an app name, one phone plays the 4 steps with it (sketch → grey design → working app → store
+  listing), auto-advancing, tap a step to hold it. Texts = the page's process data, so the separate steps section
+  is gone. Order: band → idea → packages → why → FAQ. New UI text to approve: "اكتب اسم تطبيقك", "تطبيقك",
+  "تثبيت". pick.js unused.
+- S5 (owner: "dont remove the المنصات section"): platforms (floating phones) back, second, button → packages.
+  Order: band → idea-to-store → platforms → packages → why → FAQ.
+- S6 (owner: idea-to-store "really bad"; chose "Big message + app wall"): `wall.js`. Services title + lead, the
+  hero's 3 promises, buttons الباقات / WhatsApp, beside 3 columns of the drawn app screens drifting (pause on
+  hover, still with reduced motion). No new text. Order: band → wall → platforms → packages → why → FAQ.
+  idea.js and pick.js unused.
+- 2026-12-21 owner: "revert this page to the original". Default is the original page again (10 sections, old
+  band and sub-nav, form). The simpler try stays on disk, off: only with `?s=1` (simple.js, wall.js; idea.js and
+  pick.js unused).
+- S7 (owner: email-page design + breadcrumb + sub-nav, cut the unneeded content but keep the first section and
+  المنصات): default on again (`?s=0` = original). Order: band → قبل أن تبدأ → المنصات → طريقة العمل → الباقات
+  (buttons → WhatsApp) → لماذا كاتكس → FAQ (5). Cut: services, cost, our work, form. No creative section.
+  wall.js, idea.js, pick.js unused.
+- S8 (owner: "page feels heavy and loads slow" + "center the progress bar in طريقة العمل"), in simple.js
+  SIMPLE_FIX_CSS + usePauseOffscreen:
+  - steps: list padding removed (it pushed the group 32px off centre), each step centred, the bar runs dot centre
+    to dot centre (checked: dots 270…1155 = bar 270…1155, group centre 713 vs page 712.5).
+  - heavy = the phones section (hiding it: scroll 11 → 55 fps headless). Now: sub-nav pill has no backdrop blur
+    (it re-blurred the moving streaks every frame), the glow ring no longer pulses a blurred layer, the 5 faint
+    streaks are gone, and the whole section (streaks, haze, 3D orbit) pauses when off screen.
+  - band photo: light copy `public/images/cta-bg-band.jpg` (83 KB vs 296 KB; it sits under a 90% navy shade).
+  - Dev server bundles are ~1 MB each (dev mode); real load speed needs a production build check.

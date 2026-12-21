@@ -1110,6 +1110,33 @@
       "agent": "Manager",
       "due": "",
       "notes": "Built 2026-12-08 (earlier session; memory called it T-070 but the task was never written; re-filed 2026-12-08). Keep NEEDED.md true."
+    },
+    "T-074": {
+      "title": "Simpler email page (boss: site too full): lighter design + less content, 2 versions",
+      "status": "review",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "2026-12-21. Current: /lab/pages/emails-new/ (old design + theme ground #F5F4F2/#ECEBE8 + flat cards with big corners, content trimmed, images = navy boxes). Modern: /lab/pages/emails-modern/ (KaTechs flat theme from new-new-design/theme/). Rounds R4-R7 in design-pages/emails-new/NOTES.md. Open: owner review; template comparison (themeforest Cybergurd page blocked by Cloudflare, need screenshots)."
+    },
+    "T-075": {
+      "title": "Simpler app page: email-page design + content analysis with owner",
+      "status": "review",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "2026-12-21. simple.js on (?s=0 = original): email-page design, band, floating sub-nav. Kept: before-you-start, platforms, steps, packages (WhatsApp buttons), why, 5 FAQs. Cut: services, cost, work, form. Waiting: owner review."
+    },
+    "T-076": {
+      "title": "Simpler design on the other 8 service pages + content cuts after owner approval",
+      "status": "review",
+      "priority": "high",
+      "plan": "qs41u8zpugmwngldiz",
+      "agent": "Manager",
+      "due": "",
+      "notes": "2026-12-21. Design on 8 pages (app/design-pages/simple.js, ?s=0 compares). Cuts applied as approved (see CONTENT-CUTS.md): seo, hub (CTA only), online-store, salla, wordpress, digital-marketing, hosting (form only). Custom website: waiting for the owner. #quote links → WhatsApp. Fix: former navy sections (pat-navy: hub audit, Salla/DM steps, hosting transfer) had white text on the new grey → dark text (simple.js 1b)."
     }
   },
   "notes": {

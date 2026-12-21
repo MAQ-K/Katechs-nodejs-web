@@ -1,4 +1,5 @@
 import React from "react";
+import { useSimple, SIMPLE_KIT_CSS } from "../simple";
 import Head from "next/head";
 import Navbar from "../../components/Layouts/Navbar";
 import Footer from "../../components/Layouts/Footer";
@@ -31,6 +32,7 @@ const REVEAL =
   ".hub-ring, .hub-rating, .eds-faq-row, .cw-quote-tile";
 
 export default function CustomWebsiteDesign() {
+  const simple = useSimple(); // simpler design (../simple.js); ?s=0 = without
   useReveal("main.cw", REVEAL);
   useHeroGlide("main.cw"); // every "#quote" / "#packages" link glides
   const read = useReadProgress();
@@ -44,10 +46,10 @@ export default function CustomWebsiteDesign() {
           <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: j }} />
         ))}
       </Head>
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + (simple ? SIMPLE_KIT_CSS : "") }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds hub cw pat-bold" dir="rtl">
+      <main className={"eds hub cw pat-bold" + (simple ? " svc-simple" : "")} dir="rtl">
         <Hero />
         <ServiceSubNav sections="main.cw > section" eyebrow=".eds-eyebrow" />
         <Compare />

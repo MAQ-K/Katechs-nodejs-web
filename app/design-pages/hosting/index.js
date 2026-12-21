@@ -1,4 +1,5 @@
 import React from "react";
+import { useSimple, SIMPLE_KIT_CSS } from "../simple";
 import Navbar from "../../components/Layouts/Navbar";
 import Footer from "../../components/Layouts/Footer";
 import { EDS_CSS } from "../system";
@@ -31,16 +32,17 @@ const REVEAL =
 const DRAWS = { site: <Size size="one" />, accounts: <Accounts />, server: <Server /> };
 
 export default function HostingDesign() {
+  const simple = useSimple(); // simpler design (../simple.js); ?s=0 = without
   useReveal("main.cw", REVEAL);
   useHeroGlide("main.cw");
   const read = useReadProgress();
   return (
     <>
       <PageHead head={head} />
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + KIT_CSS + HS_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + KIT_CSS + HS_CSS + (simple ? SIMPLE_KIT_CSS : "") }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds hub cw kit hs pat-bold" dir="rtl">
+      <main className={"eds hub cw kit hs pat-bold" + (simple ? " svc-simple" : "")} dir="rtl">
         <Hero data={hero} />
         <ServiceSubNav sections="main.cw > section" eyebrow=".eds-eyebrow" />
         <Domain d={domain} />
@@ -51,7 +53,7 @@ export default function HostingDesign() {
         <RowsSection d={choose} pattern="pat pat-grid" visualFirst><Checklist n={choose.items.length} /></RowsSection>
         <Why data={why} />
         <Faq data={faq} />
-        <Quote data={quote} service="hosting" />
+        {!simple && <Quote data={quote} service="hosting" />}
       </main>
       <Footer />
     </>

@@ -1,4 +1,5 @@
 import React from "react";
+import { useSimple, SIMPLE_KIT_CSS } from "../simple";
 import Head from "next/head";
 import Navbar from "../../components/Layouts/Navbar";
 import Footer from "../../components/Layouts/Footer";
@@ -31,6 +32,7 @@ const REVEAL =
   ".hub-ring, .hub-rating, .eds-faq-row, .cw-quote-tile";
 
 export default function SallaStoreDesign() {
+  const simple = useSimple(); // simpler design (../simple.js); ?s=0 = without
   useReveal("main.cw", REVEAL);
   useHeroGlide("main.cw");
   const read = useReadProgress();
@@ -44,10 +46,10 @@ export default function SallaStoreDesign() {
           <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: j }} />
         ))}
       </Head>
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + OS_CSS + SL_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + HUB_CSS + SERVICE_TOP_CSS + PATTERN_CSS + CW_CSS + OS_CSS + SL_CSS + (simple ? SIMPLE_KIT_CSS : "") }} />
       <div className="hub-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds hub cw sl pat-bold" dir="rtl">
+      <main className={"eds hub cw sl pat-bold" + (simple ? " svc-simple" : "")} dir="rtl">
         <Hero data={hero} />
         <ServiceSubNav sections="main.cw > section" eyebrow=".eds-eyebrow" />
         <Reasons />
@@ -56,8 +58,8 @@ export default function SallaStoreDesign() {
         <Process data={process} pattern="sl-process pat pat-navy pat-dashed" />
         <Work data={work} />
         <Why data={why} />
-        <Faq data={faq} />
-        <Quote data={quote} service="salla-store" />
+        <Faq data={simple ? { ...faq, items: [0, 1, 2, 3, 5].map((i) => faq.items[i]) } : faq} />
+        {!simple && <Quote data={quote} service="salla-store" />}
       </main>
       <Footer />
     </>

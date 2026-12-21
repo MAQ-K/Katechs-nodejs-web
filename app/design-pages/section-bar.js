@@ -4,7 +4,13 @@
 import React, { useEffect, useState } from "react";
 
 const SOURCES = ".svc-subnav a, .cn-subnav a, .hp-nav-item";
-const links = () => Array.from(document.querySelectorAll(SOURCES));
+// skip tabs whose section is hidden (e.g. emails-new trim.js, 2026-12-21); no effect where nothing is hidden
+const shownTarget = (a) => {
+  const id = (a.getAttribute("href") || "").split("#")[1];
+  const t = id && document.getElementById(id);
+  return !t || getComputedStyle(t).display !== "none";
+};
+const links = () => Array.from(document.querySelectorAll(SOURCES)).filter(shownTarget);
 
 // The menu button on the site's navbar had a light grey box (owner: remove it). Design pages only.
 export const BURGER_CSS = `

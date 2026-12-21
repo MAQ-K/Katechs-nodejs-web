@@ -1,4 +1,5 @@
 import React from "react";
+import { useSimple, SIMPLE_KIT_CSS } from "../simple";
 import Head from "next/head";
 import Navbar from "../../components/Layouts/Navbar";
 import Footer from "../../components/Layouts/Footer";
@@ -39,6 +40,7 @@ const SEO_TOP_CSS = `
 `;
 
 export default function SeoDesign() {
+  const simple = useSimple(); // simpler design (../simple.js); ?s=0 = without
   useReveal("main.seo", REVEAL);
   useHeroGlide("main.seo .svc-band");
   useHeroGlide("main.seo .seo-hero"); // the intro's buttons too
@@ -53,23 +55,23 @@ export default function SeoDesign() {
           <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: j }} />
         ))}
       </Head>
-      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + SEO_CSS + SERVICE_TOP_CSS + SEO_TOP_CSS + SEO_RESP_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: EDS_CSS + SEO_CSS + SERVICE_TOP_CSS + SEO_TOP_CSS + SEO_RESP_CSS + (simple ? SIMPLE_KIT_CSS : "") }} />
       <div className="seo-progress" style={{ transform: `scaleX(${read})` }} aria-hidden="true" />
       <Navbar theme="navy" />
-      <main className="eds seo" dir="rtl">
+      <main className={"eds seo" + (simple ? " svc-simple" : "")} dir="rtl">
         <Hero />
         <ServiceSubNav sections="main.seo > section" eyebrow=".eds-eyebrow" />
         <Intro />
-        <Problems />
-        <Benefits />
+        {!simple && <Problems />}
+        {!simple && <Benefits />}
         <Services />
-        <Cases />
+        {!simple && <Cases />}
         <Process />
         <Why />
-        <Measure />
+        {!simple && <Measure />}
         <Geo />
-        <Faq />
-        <Quote />
+        <Faq only={simple ? [3, 4, 5, 6, 7] : undefined} />
+        {!simple && <Quote />}
       </main>
       <Footer />
     </>

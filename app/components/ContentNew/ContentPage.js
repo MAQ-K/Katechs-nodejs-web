@@ -255,7 +255,8 @@ export function SubNav({ items }) {
       let cur = items[0].id;
       items.forEach((it) => {
         const el = document.getElementById(it.id);
-        if (el && el.getBoundingClientRect().top <= top + 90) cur = it.id;
+        // skip sections a page hides (display:none has no box, so its top reads 0 and would always win)
+        if (el && el.getClientRects().length && el.getBoundingClientRect().top <= top + 90) cur = it.id;
       });
       setActive(cur);
     };
