@@ -7,6 +7,9 @@ Each line: **in the page … / in the section … / I need a visual that express
 What the visitor must see, not how to make it: style and production belong to the Art Director (images) and the
 Video Producer (video). Quill's detailed requests, when written, are linked.
 
+**Images only, service pages after the 2026-12-21 cuts: see `IMAGES-SERVICES.md`.** Rows for removed
+sections below no longer apply.
+
 Status: `needed` · `requested` (brief written) · `in work` · `delivered` · `placed`
 
 ---
