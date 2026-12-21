@@ -1077,12 +1077,12 @@
     },
     "T-070": {
       "title": "Forms · Intake form per service (what we need before purchase)",
-      "status": "blocked",
+      "status": "done",
       "priority": "high",
       "plan": "fr",
       "agent": "Manager",
       "due": "",
-      "notes": "Owner 2026-12-08: form per service, 'do what you need, I want it finished'. Built R1: design-pages/intake/ (IntakeForm, questions.js, NOTES.md) + pages/api/order.js, on all 9 service pages' #quote. Walked through to 'sent' at 1440/390. Owner: approve the Arabic questions; set SENDGRID_API_KEY, RECAPTCHA_SECRET_KEY, ORDER_TO on the server. Owner 2026-12-08: can't approve the questions yet; server env keys saved for later. REMIND the owner."
+      "notes": "DROPPED 2026-12-22 (owner): no forms on service pages; orders will connect to a whole system later. Built intake code stays in app/design-pages/intake/ unused. Owner 2026-12-08: form per service, 'do what you need, I want it finished'. Built R1: design-pages/intake/ (IntakeForm, questions.js, NOTES.md) + pages/api/order.js, on all 9 service pages' #quote. Walked through to 'sent' at 1440/390. Owner: approve the Arabic questions; set SENDGRID_API_KEY, RECAPTCHA_SECRET_KEY, ORDER_TO on the server. Owner 2026-12-08: can't approve the questions yet; server env keys saved for later. REMIND the owner."
     },
     "T-071": {
       "title": "Pricing by visitor country (Egypt ج.م / KSA ر.س / Syria SYP / others USD)",

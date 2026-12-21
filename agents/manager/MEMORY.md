@@ -1,17 +1,18 @@
 # Manager memory
 
 ## Where we left off
-_Updated 2026-12-08_
+_Updated 2026-12-22_
+- **2026-12-21/22: simpler site (boss: "site is full").** All 10 service pages have the simpler design
+  (`app/design-pages/simple.js` shared; email + app have their own layers), cuts per `app/design-pages/CONTENT-CUTS.md`.
+  Custom website cuts still waiting for the owner. Images list: `visuals/<page>/IMAGES.md` (root folder, one per service page; files get delivered there).
+- **NO FORMS on service pages, ever (owner 2026-12-22):** orders will connect to a whole system later. Order /
+  quote / plan buttons open WhatsApp until then. T-070 intake forms dropped (code left unused in `design-pages/intake/`).
 - **Functional requirements (planner plan "FR", paused 2026-12-08: owner "we will talk about them later").**
-  Agreed order: forms → pricing by country → English.
-  1. **Forms (T-070, blocked on owner):** intake form per service built on all 9 service pages
-     (`app/design-pages/intake/`, API `app/pages/api/order.js`, NOTES.md there). reCAPTCHA v3 invisible (T-064).
-     **REMIND THE OWNER at the start of each session until done:** (a) approve the Arabic questions (can't yet);
-     (b) set server env `SENDGRID_API_KEY` / `RECAPTCHA_SECRET_KEY` / `ORDER_TO`; (c) check the reCAPTCHA key is v3.
-  2. **Pricing by country (T-071, todo):** Egypt ج.م, KSA ر.س, Syria SYP, everyone else USD; separate price lists; a
+  Order now: pricing by country → English.
+  1. **Pricing by country (T-071, todo):** Egypt ج.م, KSA ر.س, Syria SYP, everyone else USD; separate price lists; a
      visitor sees only their country's prices (no switcher). **Build with demo prices; the owner sends the real list
      later.** Not behind Cloudflare (checked 2026-12-08: knoztech nameservers, LiteSpeed) → server-side GeoIP.
-  3. **English (T-072, todo):** all pages + language button; proposal `/en/` URLs + hreflang, after Arabic is final.
+  2. **English (T-072, todo):** all pages + language button; proposal `/en/` URLs + hreflang, after Arabic is final.
 - **Visuals plan screen:** `/lab/visuals/` (T-073, review), built from `docs/visuals/NEEDED.md`; keep that file true.
   Owner rejected the stats / "who acts" version: they want plainly each page and what it needs.
 - **2026-12-08: homepage responsive + owner's responsive notes done, in review (T-058, T-065…T-067).** Below 992px
